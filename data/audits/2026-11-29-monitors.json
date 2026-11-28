@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-29",
+  "checkedAt": "2026-11-29T07:03:09+09:00",
+  "windowStart": "2026-11-26T07:09:39+09:00",
+  "publicationWindowStart": "2026-11-28T07:09:39+09:00",
+  "publicationWindowEnd": "2026-11-29T06:59:45+09:00",
+  "collectionComplete": true,
+  "routes": {
+    "codexOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+        "https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets",
+        "https://help.openai.com/en/articles/20001516-managing-gpt-6-astra-usage-in-codex",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://learn.chatgpt.com/docs/changelog",
+        "https://developers.openai.com/api/docs/changelog",
+        "https://status.openai.com/",
+        "https://github.com/openai/codex/releases"
+      ],
+      "queries": [
+        "usage limit rate limit 5-hour weekly limit reset banked reset global reset purchased reset credits plan limits usage meter limit bug compensation reset Codex Cloud CLI app model change"
+      ]
+    },
+    "codexXCommunity": {
+      "status": "complete",
+      "sources": [
+        "https://x.com/thsottiaux/status/2125784147889393806",
+        "https://x.com/thsottiaux/status/2125853628250599730",
+        "https://x.com/search?q=%22Codex%20reset%22&src=typed_query",
+        "https://community.openai.com/"
+      ],
+      "queries": [
+        "reset Codex",
+        "Codex limits reset",
+        "weekly reset 5 hour reset",
+        "banked reset global reset rate limit usage limit limits restored reset ticket Tibo reset Codex reset today"
+      ]
+    },
+    "aiOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://support.claude.com/en/articles/12138966-release-notes",
+        "https://platform.claude.com/docs/en/release-notes/overview",
+        "https://gemini.google/ge/release-notes/?hl=en"
+      ]
+    },
+    "residencyOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://www.immigration.govt.nz/visas/permanent-resident-visa/",
+        "https://www.make-it-in-germany.com/en/visa-residence/types/permanent-residence",
+        "https://www.canada.ca/en/services/immigration-citizenship.html",
+        "https://immi.homeaffairs.gov.au/visas/permanent-resident",
+        "https://www.gov.uk/browse/visas-immigration/settle-in-the-uk",
+        "https://www.uscis.gov/green-card",
+        "https://www.mom.gov.sg/passes-and-permits/permanent-residence"
+      ]
+    }
+  },
+  "rawCandidates": [
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-gpt6-2-usage-billing-correction-banked-reset-2026-11-26",
+      "sourceUrl": "https://x.com/thsottiaux/status/2125784147889393806",
+      "evidenceUrls": [
+        "https://x.com/thsottiaux/status/2125853628250599730",
+        "https://www.techradar.com/ai-platforms-assistants/chatgpt/weve-fixed-this-now-so-the-same-work-will-use-more-of-your-plans-usage-allowance-openai-admits-it-made-a-mistake-when-launching-gpt-6-2-and-now-paying-chatgpt-users-could-hit-their-usage-limits-up-to-40-percent-faster"
+      ],
+      "publishedAt": "2026-11-26T11:50:00+09:00",
+      "updatedAt": "2026-11-26T16:26:00+09:00",
+      "firstSeenAt": "2026-11-29T07:03:09+09:00",
+      "observedAt": "2026-11-29T07:03:09+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "score": 96,
+      "scoreBreakdown": {
+        "userImpact": 35,
+        "novelty": 20,
+        "technicalImportance": 18,
+        "specificityAvailability": 15,
+        "industryImpact": 8
+      },
+      "reason": "OpenAI/Codex関係者本人の投稿と独立報道で、GPT-6.2利用量計算の修正、Astraは従来週比40%・Solは25%早く上限へ達する変更、Go/Plus/Pro/Businessへのbanked reset付与と稼働を確認。公開は通常掲載窓より前のため今日へ混入させず監査のみ"
+    },
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-shared-chatgpt-codex-usage-repeat-2026-11-29",
+      "sourceUrl": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "firstSeenAt": "2026-11-29T07:03:09+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 95,
+      "reason": "ChatGPTとCodexの共有利用枠は11月1日に掲載済みで、更新表示に実質的な新変更なし"
+    },
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-pro-tier-allowance-repeat-2026-11-29",
+      "sourceUrl": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+      "firstSeenAt": "2026-11-29T07:03:09+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 90,
+      "reason": "Pro 500とPro各プランのWork/Codex枠変更は11月16日に掲載済み"
+    },
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-codex-reset-scan-no-new-event-2026-11-29",
+      "sourceUrl": "https://x.com/search?q=%22Codex%20reset%22&src=typed_query",
+      "firstSeenAt": "2026-11-29T07:03:09+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 0,
+      "reason": "公式経路とX経路の双方で11月28日07:09:39 JST以降の新規リセットを裏付ける根拠なし"
+    },
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-dot-github-saved-rule-read-issue-64461",
+      "sourceUrl": "https://github.com/openai/codex/issues/64461",
+      "publishedAt": "2026-11-28",
+      "firstSeenAt": "2026-11-29T07:03:09+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 38,
+      "reason": "単一ユーザーのGitHub issueであり、OpenAI公式確認・複数独立報告・再現条件が不足"
+    },
+    {
+      "monitor": "Permanent Residency",
+      "eventKey": "new-zealand-pr-investment-business-commitment-routes-suspension-2027-05-30",
+      "sourceUrl": "https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-showing-your-commitment-for-permanent-resident-visa-to-be-suspended-from-30-may-2027/",
+      "publishedAt": "2026-11-27",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "observedAt": "2026-11-29T07:03:09+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 88,
+      "reason": "11月28日の日別掲載済みで新規変更なし"
+    }
+  ]
+}
