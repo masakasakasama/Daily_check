@@ -1,0 +1,496 @@
+{
+  "date": "2026-11-29",
+  "checkedAt": "2026-11-29T07:03:09+09:00",
+  "windowStart": "2026-11-26T07:09:39+09:00",
+  "windowEnd": "2026-11-29T06:59:45+09:00",
+  "publicationWindowStart": "2026-11-28T07:09:39+09:00",
+  "publicationWindowEnd": "2026-11-29T06:59:45+09:00",
+  "collectionComplete": true,
+  "completedAt": "2026-11-29T07:03:09+09:00",
+  "anomaly": false,
+  "candidateCount": 12,
+  "deepScanPerformed": false,
+  "deepScanReason": "raw候補12件、6 funnelすべて候補あり、前日はSDV掲載1件のためDeep Scan条件に非該当",
+  "deepScanQueries": [],
+  "funnels": [
+    {
+      "name": "OEM",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "OEM vehicle OS central compute zonal controller OTA November 28 2026 BMW Mercedes Toyota Honda Nissan",
+          "sourceUrl": "https://global.nissannews.com/en/channels/news-releases",
+          "sourceFamily": "OEM fixed official newsrooms",
+          "rawHitCount": 5,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "OEM E/E architecture HPC automotive software November 2026 official",
+          "sourceUrl": "https://newsroom.bmwgroup.com/",
+          "sourceFamily": "OEM architecture",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "OEM vehicle API SDK cockpit software November 2026",
+          "sourceUrl": "https://global.honda/en/newsroom/",
+          "sourceFamily": "OEM software and cockpit",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Cross software-defined vehicle connected vehicle November 28 2026 OEM",
+          "sourceUrl": "https://www.volkswagen-group.com/en/press-releases",
+          "sourceFamily": "OEM cross-search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 16,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "pendingCount": 0
+    },
+    {
+      "name": "Platform/ecosystem",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "Eclipse SDV COVESA SOAFEE AUTOSAR Adaptive November 2026 release",
+          "sourceUrl": "https://www.autosar.org/standards/adaptive-platform/",
+          "sourceFamily": "Platform fixed official standards",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive middleware hypervisor QNX Alloy Kore November 2026",
+          "sourceUrl": "https://qnx.com/developers/docs/relnotes8.0/com.qnx.doc.release_notes/topic/qnxcloud_list.html",
+          "sourceFamily": "Middleware and hypervisor",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle API SDK SDV platform ecosystem November 2026 official",
+          "sourceUrl": "https://sdv.eclipse.org/",
+          "sourceFamily": "Open ecosystem and SDK",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Cross automotive platform ecosystem vehicle OS November 28 2026",
+          "sourceUrl": "https://www.covesa.global/",
+          "sourceFamily": "Platform cross-search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 14,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 2,
+      "duplicateCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Tier1/semiconductor",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "Tier1 semiconductor central compute automotive November 28 2026 Bosch Continental Qualcomm Nvidia NXP",
+          "sourceUrl": "https://www.qualcomm.com/news/releases",
+          "sourceFamily": "Tier1 semiconductor fixed officials",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "zonal ECU controller in-vehicle Ethernet Tier1 November 2026",
+          "sourceUrl": "https://www.microchip.com/en-us/about/news-releases",
+          "sourceFamily": "Zonal and Ethernet",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive virtual ECU SIL HIL semiconductor November 2026",
+          "sourceUrl": "https://www.infineon.com/cms/en/about-infineon/press/press-releases/",
+          "sourceFamily": "Virtual validation and semiconductor",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Cross SDV Tier1 semiconductor automotive software November 28 2026",
+          "sourceUrl": "https://www.bosch-presse.de/pressportal/de/en/",
+          "sourceFamily": "Tier1 cross-search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 15,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cloud/OS/development",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "automotive cloud OS CI/CD AAOS development platform November 28 2026 AWS Microsoft Google",
+          "sourceUrl": "https://cloud.google.com/solutions/automotive",
+          "sourceFamily": "Cloud OS fixed officials",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "virtual ECU automotive CI/CD cloud November 2026 official",
+          "sourceUrl": "https://aws.amazon.com/blogs/industries/ai-enabled-ecu-validation-on-aws-using-corellium-atlas-virtual-ecus/",
+          "sourceFamily": "Virtual ECU and CI/CD",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AAOS automotive middleware developer SDK November 2026",
+          "sourceUrl": "https://source.android.com/docs/automotive",
+          "sourceFamily": "AAOS and SDK",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Cross SDV Cloud OS development platform November 28 2026",
+          "sourceUrl": "https://learn.microsoft.com/azure/architecture/industries/automotive/software-defined-vehicle-reference-architecture",
+          "sourceFamily": "Cloud cross-search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 15,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "pendingCount": 0
+    },
+    {
+      "name": "Regulation/Security",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "UNECE R155 R156 ISO 21434 ISO 24089 November 28 2026 automotive cybersecurity",
+          "sourceUrl": "https://unece.org/transport/vehicle-regulations/wp29-introduction",
+          "sourceFamily": "Regulation fixed officials",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle cybersecurity connected vehicle regulation November 2026 official",
+          "sourceUrl": "https://www.iso.org/standard/83188.html",
+          "sourceFamily": "Cybersecurity standards",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive OTA security vulnerability November 28 2026",
+          "sourceUrl": "https://source.android.com/docs/security/bulletin/aaos/2026/2026-11-01",
+          "sourceFamily": "OTA and AAOS security",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Cross SDV regulation security November 28 2026",
+          "sourceUrl": "https://www.vehicle-certification-agency.gov.uk/connected-and-automated-vehicles/cyber-security-and-software-updating/",
+          "sourceFamily": "Security cross-search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 15,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cross",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "software defined vehicle November 28 2026 OEM vehicle OS zonal OTA",
+          "sourceUrl": "https://newsroom.bmwgroup.com/",
+          "sourceFamily": "Cross OEM and OTA",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive platform ecosystem AAOS AUTOSAR Adaptive Eclipse SDV COVESA November 2026",
+          "sourceUrl": "https://sdv.eclipse.org/",
+          "sourceFamily": "Cross platform ecosystem",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive semiconductor Tier1 central compute zonal controller November 28 2026",
+          "sourceUrl": "https://www.qualcomm.com/news/releases",
+          "sourceFamily": "Cross compute and Tier1",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle cybersecurity UNECE R155 R156 ISO 21434 ISO 24089 November 28 2026",
+          "sourceUrl": "https://www.iso.org/standard/83188.html",
+          "sourceFamily": "Cross regulation and security",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 16,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "pendingCount": 0
+    }
+  ],
+  "rawCandidates": [
+    {
+      "funnel": "OEM",
+      "eventKey": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27",
+      "primaryUrl": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 76,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 18,
+        "scale": 12,
+        "specificity": 14,
+        "novelty": 10
+      },
+      "reason": "11月28日の日別掲載済みで実質的な新変更なし",
+      "publishedAt": "2026-11-27",
+      "observedAt": "2026-11-29T07:03:09+09:00",
+      "duplicateOf": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27"
+    },
+    {
+      "funnel": "OEM",
+      "eventKey": "bmw-software-update-repeat-2026-11-28",
+      "primaryUrl": "https://newsroom.bmwgroup.com/global/16-million-bmw-vehicles-in-88-countries-capable-of-over-the-air-updates/",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 82,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 21,
+        "scale": 17,
+        "specificity": 13,
+        "novelty": 7
+      },
+      "reason": "BMW OTA更新11/2026.3は11月26日の日別掲載済みで新規変更なし",
+      "duplicateOf": "bmw-software-update-11-2026-3-24-functions-2026-11-25",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Platform/ecosystem",
+      "eventKey": "autosar-adaptive-r26-11-current-scan-2026-11-28",
+      "primaryUrl": "https://www.autosar.org/standards/adaptive-platform/",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 39,
+      "scoreBreakdown": {
+        "sdvDirectness": 16,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 4
+      },
+      "reason": "R26-11がCurrent Releaseと表示されるが対象窓内の公開時刻と確定変更本文を検証できない",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Platform/ecosystem",
+      "eventKey": "android-aaos-sdv-cloud-workstation-current-scan-2026-11-28",
+      "primaryUrl": "https://source.android.com/docs/automotive/sdv",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 58,
+      "scoreBreakdown": {
+        "sdvDirectness": 20,
+        "practicalImpact": 14,
+        "scale": 9,
+        "specificity": 10,
+        "novelty": 5
+      },
+      "reason": "Android 17 dual-VMのクラウド開発手順を本文確認したが追加日は月単位で対象窓内の新規性を確定できない",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Tier1/semiconductor",
+      "eventKey": "microchip-lan9324x-repeat-2026-11-28",
+      "primaryUrl": "https://www.microchip.com/en-us/about/news-releases/products/microchip-introduces-advanced-scalable-self-managed-automotive-ethernet-switch-families",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 78,
+      "scoreBreakdown": {
+        "sdvDirectness": 23,
+        "practicalImpact": 20,
+        "scale": 14,
+        "specificity": 13,
+        "novelty": 8
+      },
+      "reason": "LAN9324x・LAN9322xは11月18日の日別掲載済み",
+      "duplicateOf": "microchip-lan9324x-lan9322x-automotive-ethernet-switches-2026-11-17",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Tier1/semiconductor",
+      "eventKey": "infineon-aurix-rc1-repeat-2026-11-28",
+      "primaryUrl": "https://www.infineon.com/press-release/2026/infpr202611-026",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 84,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 21,
+        "scale": 16,
+        "specificity": 13,
+        "novelty": 10
+      },
+      "reason": "AURIX RC1は11月4日公表の既出イベントで新規変更なし",
+      "duplicateOf": "infineon-aurix-rc1-risc-v-sdv-2026-11-04",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Cloud/OS/development",
+      "eventKey": "qnx-cloud-release-notes-repeat-2026-11-28",
+      "primaryUrl": "https://qnx.com/developers/docs/relnotes8.0/com.qnx.doc.release_notes/topic/qnxcloud_list.html",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 45,
+      "scoreBreakdown": {
+        "sdvDirectness": 18,
+        "practicalImpact": 10,
+        "scale": 7,
+        "specificity": 6,
+        "novelty": 4
+      },
+      "reason": "QNXクラウド製品一覧の更新日は11月19日で対象窓より前、現在窓の新規リリースなし",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Cloud/OS/development",
+      "eventKey": "aws-corellium-atlas-virtual-ecu-repeat-2026-11-28",
+      "primaryUrl": "https://aws.amazon.com/blogs/industries/ai-enabled-ecu-validation-on-aws-using-corellium-atlas-virtual-ecus/",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 63,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 16,
+        "scale": 10,
+        "specificity": 10,
+        "novelty": 5
+      },
+      "reason": "AWS上のCorellium Atlas仮想ECU検証は過去監査で確認済みの10月26日公開記事",
+      "duplicateOf": "aws-corellium-atlas-virtual-ecu-validation-2026-10-26",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Regulation/Security",
+      "eventKey": "iso-sae-tr-8477-repeat-2026-11-28",
+      "primaryUrl": "https://www.iso.org/standard/83188.html",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 67,
+      "scoreBreakdown": {
+        "sdvDirectness": 18,
+        "practicalImpact": 18,
+        "scale": 12,
+        "specificity": 12,
+        "novelty": 7
+      },
+      "reason": "ISO/SAE TR 8477:2026は11月6日公開の既出規格で新規変更なし",
+      "duplicateOf": "iso-sae-tr-8477-cybersecurity-verification-validation-2026-11-06",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Regulation/Security",
+      "eventKey": "unece-grva-r155-r156-amendment-scan-2026-11-28",
+      "primaryUrl": "https://unece.org/sites/default/files/2026-11/ECE-TRANS-WP29-GRVA-26e.pdf",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 57,
+      "scoreBreakdown": {
+        "sdvDirectness": 16,
+        "practicalImpact": 15,
+        "scale": 11,
+        "specificity": 10,
+        "novelty": 5
+      },
+      "reason": "GRVA第26回会合報告の採択案を確認したが会合は9月、文書公開も対象窓より前で当日の新規確定変更ではない",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "dongfeng-nissan-nx7-cross-2026-11-28",
+      "primaryUrl": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 76,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 18,
+        "scale": 12,
+        "specificity": 14,
+        "novelty": 10
+      },
+      "reason": "OEM funnelで採用した同一NX7イベントへeventKey統合",
+      "duplicateOf": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "bmw-software-update-cross-repeat-2026-11-28",
+      "primaryUrl": "https://newsroom.bmwgroup.com/global/16-million-bmw-vehicles-in-88-countries-capable-of-over-the-air-updates/",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 82,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 21,
+        "scale": 17,
+        "specificity": 13,
+        "novelty": 7
+      },
+      "reason": "OEM funnelと過去日掲載の同一BMW OTAイベントへ統合",
+      "duplicateOf": "bmw-software-update-11-2026-3-24-functions-2026-11-25",
+      "observedAt": "2026-11-29T07:03:09+09:00"
+    }
+  ]
+}
