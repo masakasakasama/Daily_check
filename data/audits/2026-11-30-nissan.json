@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "checkedAt": "2026-11-30T07:05:55+09:00",
+  "collectionComplete": true,
+  "scope": "日産独自の新車、技術、リコール、生産、経営、人事、販売など。SDV関連性は必須ではない。",
+  "sourcesChecked": [
+    "https://global.nissannews.com/en/channels/news-releases",
+    "https://global.nissannews.com/ja-JP/channels/news-releases",
+    "https://usa.nissannews.com/en-US/",
+    "https://europe.nissannews.com/en-GB/",
+    "https://www.nhtsa.gov/recalls",
+    "https://www.mlit.go.jp/jidosha/carinf/rcl/recall.html",
+    "https://www.reuters.com/business/autos-transportation/"
+  ],
+  "searches": [
+    {
+      "query": "site:global.nissannews.com/en/releases November 29 2026 Nissan new",
+      "recordedAt": "2026-11-30T07:05:55+09:00"
+    },
+    {
+      "query": "site:usa.nissannews.com/en-US/releases November 29 2026 Nissan",
+      "recordedAt": "2026-11-30T07:05:55+09:00"
+    },
+    {
+      "query": "site:europe.nissannews.com/en-GB/releases November 29 2026 Nissan",
+      "recordedAt": "2026-11-30T07:05:55+09:00"
+    },
+    {
+      "query": "Nissan November 29 2026 production recall technology management Reuters",
+      "recordedAt": "2026-11-30T07:05:55+09:00"
+    }
+  ],
+  "candidates": [
+    {
+      "eventKey": "nissan-october-2026-global-sales-production-results-2026-11-27",
+      "sourceUrl": "https://global.nissannews.com/en/releases/nissan-production-sales-exports-oct-2026?origin=channel-NNG244",
+      "publishedAt": "2026-11-27",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "observedAt": "2026-11-30T07:05:55+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "nissan-october-2026-global-sales-production-results-2026-11-27",
+      "reason": "11月28日の日別掲載済みで新規変更なし"
+    },
+    {
+      "eventKey": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27",
+      "sourceUrl": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china",
+      "publishedAt": "2026-11-27",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "observedAt": "2026-11-30T07:05:55+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27",
+      "reason": "11月28日の日別掲載済みで新規変更なし"
+    }
+  ]
+}
