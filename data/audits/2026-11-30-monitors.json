@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-30",
+  "checkedAt": "2026-11-30T07:05:55+09:00",
+  "windowStart": "2026-11-27T07:07:19+09:00",
+  "publicationWindowStart": "2026-11-29T07:07:19+09:00",
+  "publicationWindowEnd": "2026-11-30T07:01:42+09:00",
+  "collectionComplete": true,
+  "routes": {
+    "codexOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+        "https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets",
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+        "https://learn.chatgpt.com/docs/changelog",
+        "https://status.openai.com/",
+        "https://github.com/openai/codex/releases"
+      ],
+      "queries": [
+        "usage limit rate limit 5-hour weekly limit reset banked reset global reset purchased paid reset credits plan limits usage meter limit bug compensation reset Codex Cloud CLI app model change"
+      ]
+    },
+    "codexXCommunity": {
+      "status": "complete",
+      "sources": [
+        "https://x.com/OpenAI",
+        "https://x.com/OpenAIDevs",
+        "https://x.com/thsottiaux",
+        "https://x.com/search?q=%22Codex%20reset%22&src=typed_query",
+        "https://community.openai.com/"
+      ],
+      "queries": [
+        "reset Codex",
+        "Codex limits reset",
+        "weekly reset 5 hour reset",
+        "banked reset global reset rate limit usage limit limits restored reset ticket Tibo reset Codex reset today"
+      ]
+    },
+    "aiOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://support.claude.com/en/articles/12138966-release-notes",
+        "https://platform.claude.com/docs/en/release-notes/overview",
+        "https://gemini.google/ge/release-notes/?hl=en"
+      ]
+    },
+    "residencyOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://www.immigration.govt.nz/visas/permanent-resident-visa/",
+        "https://www.make-it-in-germany.com/en/visa-residence/types/permanent-residence",
+        "https://www.canada.ca/en/services/immigration-citizenship.html",
+        "https://immi.homeaffairs.gov.au/visas/permanent-resident",
+        "https://www.gov.uk/browse/visas-immigration/settle-in-the-uk",
+        "https://www.uscis.gov/green-card",
+        "https://www.mom.gov.sg/passes-and-permits/permanent-residence"
+      ]
+    }
+  },
+  "rawCandidates": [
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-codex-five-hour-weekly-independent-reset-clarification-2026-11-25",
+      "sourceUrl": "https://community.openai.com/t/title-codex-plus-5-hour-usage-limit-does-not-reset-when-the-weekly-allowance-resets/1418158",
+      "publishedAt": "2026-11-25T19:00:00",
+      "firstSeenAt": "2026-11-30T07:05:55+09:00",
+      "observedAt": "2026-11-30T07:05:55+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "score": 84,
+      "scoreBreakdown": {
+        "userImpact": 32,
+        "novelty": 16,
+        "technicalImportance": 15,
+        "specificityAvailability": 15,
+        "industryImpact": 6
+      },
+      "reason": "OpenAI_Supportが5時間枠と週次枠は独立してリセットされると本文で確認。公開は通常掲載窓より前のため今日へ混入させず監査のみ"
+    },
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-codex-reset-scan-no-new-event-2026-11-30",
+      "sourceUrl": "https://x.com/search?q=%22Codex%20reset%22&src=typed_query",
+      "firstSeenAt": "2026-11-30T07:05:55+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 0,
+      "reason": "公式経路とX・コミュニティ経路の双方で通常掲載窓内の新規リセットを裏付ける根拠なし"
+    },
+    {
+      "monitor": "Permanent Residency",
+      "eventKey": "new-zealand-pr-investment-business-commitment-routes-suspension-2027-05-30",
+      "sourceUrl": "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-41.pdf",
+      "publishedAt": "2026-11-26",
+      "firstSeenAt": "2026-11-30T07:05:55+09:00",
+      "observedAt": "2026-11-30T07:05:55+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "score": 88,
+      "reason": "11月28日の日別掲載済み。公式Amendment Circularで既報内容を再確認したが実質的な新変更なし"
+    }
+  ]
+}
