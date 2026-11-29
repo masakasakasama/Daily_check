@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "alerts": [],
+  "references": [],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "clear",
+      "summary": "主要AI公式を確認し当日掲載対象の実利用変更なし",
+      "checkedAt": "2026-11-30T07:05:55+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "clear",
+      "summary": "公式経路とX経路を確認し当日掲載対象の利用枠変更・リセット・障害なし",
+      "checkedAt": "2026-11-30T07:05:55+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "clear",
+      "summary": "6 funnelとDeep Scanを完了し当日掲載対象の新規SDV情報なし",
+      "checkedAt": "2026-11-30T07:05:55+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "主要7か国の公式条件を確認し当日掲載対象の変更なし",
+      "checkedAt": "2026-11-30T07:05:55+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "clear",
+      "summary": "各地域公式と報道を確認し当日掲載対象の新規情報なし",
+      "checkedAt": "2026-11-30T07:05:55+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    }
+  ]
+}
