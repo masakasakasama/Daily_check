@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-01",
+  "alerts": [
+    {
+      "id": "openai-work-codex-resume-errors-20261201",
+      "eventKey": "openai-work-codex-resume-loading-errors-2026-11-30",
+      "category": "Codex",
+      "topics": [
+        "Codex Web",
+        "ChatGPT Work",
+        "Service incident"
+      ],
+      "score": 82,
+      "scoreBreakdown": {
+        "userImpact": 31,
+        "novelty": 18,
+        "technicalImportance": 14,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "ChatGPT Work・Codexで会話の読み込み／再開エラー、一時障害は復旧",
+      "summary": "OpenAIはChatGPT WorkとCodex Webで会話の読み込み・再開時のエラー増加を確認し、調査開始から59分後に全影響サービスの復旧を発表した。利用枠リセットや障害補償リセットの告知は確認されていない",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "OpenAI Statusの履歴で2026年11月30日の障害と59分の継続時間を確認。表示時刻は閲覧環境で変動するため推測せず日付のみ保存",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "claude-unified-plugins-page-20261201",
+      "eventKey": "anthropic-claude-unified-plugins-page-team-rollout-2026-11-30",
+      "category": "AI",
+      "topics": [
+        "Claude",
+        "Plugins",
+        "Skills",
+        "Connectors"
+      ],
+      "score": 72,
+      "scoreBreakdown": {
+        "userImpact": 25,
+        "novelty": 18,
+        "technicalImportance": 10,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "Claude、プラグイン・スキル・コネクターを1つのPlugins画面へ統合",
+      "summary": "ClaudeはCustomizeをPluginsへ改称し、別々だったPlugins・Skills・Connectorsを1画面へ統合。Teamは11月30日から段階展開、Enterpriseは今後数週間で展開する。Team／EnterpriseでSkillsを無効にしている組織はClaude Desktop・Cowork・Codeタブのプラグインも停止するため、継続利用には設定確認が必要",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date-from-official-rollout",
+      "publicationDateNote": "公式Help本文にTeam展開開始日と管理設定変更の発効日として2026年11月30日を明記",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+      }
+    },
+    {
+      "id": "nissan-latin-america-ev-lineup-20261201",
+      "eventKey": "nissan-latin-america-primera-arizon-electrified-lineup-2026-11-30",
+      "category": "Nissan",
+      "topics": [
+        "Electric vehicles",
+        "Latin America",
+        "Product strategy"
+      ],
+      "score": 62,
+      "title": "日産、中南米へ電動車「Primera」「Arizon」を2027年投入",
+      "summary": "日産は中南米向けに、ミッドサイズセダンPrimeraとファミリーSUV Arizonの2電動モデルを2027年に投入すると発表した。中国を開発・輸出拠点として活用し、2027年までに電動技術3種・新型6車種で地域ラインアップを刷新する計画の一環",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models?origin=channel-NNG244"
+      }
+    },
+    {
+      "id": "agl-amm-europe-sodev-architecture-20261201",
+      "eventKey": "agl-amm-europe-2026-sodev-virtualization-safety-recap-2026-11-30",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "AGL SoDeV",
+        "Virtualization",
+        "Functional safety"
+      ],
+      "score": 55,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 13,
+        "scale": 7,
+        "specificity": 8,
+        "novelty": 5
+      },
+      "title": "AGL、SoDeVの仮想化・機能安全・動的ワークロード実装を公開",
+      "summary": "Automotive Grade LinuxはAMM Europe 2026の実装セッションを公開。SoDeVのR-Car V4HからRaspberry Pi 5への移植手順、ELISA機能安全、Eclipse Ankaiosによる動的ワークロード管理、Xenの安全認証対応、VirtIO・Unified HMI・参照基盤のロードマップを整理した",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "AGL公式ブログの公開日を確認",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Automotive Grade Linux",
+        "url": "https://www.automotivelinux.org/blog/virtualization-safety-and-sodev-five-sessions-redefining-automotive-platform-architecture-at-agl-amm-europe-2026/"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "update",
+      "summary": "ClaudeのPlugins画面統合と管理設定変更を確認",
+      "checkedAt": "2026-12-01T07:06:16+09:00",
+      "alertCount": 0,
+      "referenceCount": 1
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "update",
+      "summary": "公式経路とX経路を確認し、会話読み込み・再開エラーの一時障害を確認",
+      "checkedAt": "2026-12-01T07:06:16+09:00",
+      "alertCount": 1,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "update",
+      "summary": "6 funnelとDeep Scanを完了し、AGL SoDeVの実装更新を確認",
+      "checkedAt": "2026-12-01T07:06:16+09:00",
+      "alertCount": 0,
+      "referenceCount": 1
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "主要7か国の公式条件を確認し当日掲載対象の変更なし",
+      "checkedAt": "2026-12-01T07:06:16+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "update",
+      "summary": "各地域公式と報道を確認し、中南米向け電動2車種の投入計画を確認",
+      "checkedAt": "2026-12-01T07:06:16+09:00",
+      "alertCount": 0,
+      "referenceCount": 1
+    }
+  ]
+}
