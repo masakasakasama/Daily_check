@@ -1,0 +1,431 @@
+{
+  "start": "2026-11-25",
+  "end": "2026-12-01",
+  "generatedAt": "2026-12-01T07:06:16+09:00",
+  "headline": "期間内の重要更新・参考情報",
+  "counts": {
+    "important": 9,
+    "reference": 5
+  },
+  "categories": [
+    {
+      "name": "AI",
+      "summary": "重要0件・参考1件"
+    },
+    {
+      "name": "Codex",
+      "summary": "重要4件・参考0件"
+    },
+    {
+      "name": "SDV",
+      "summary": "重要1件・参考2件"
+    },
+    {
+      "name": "Permanent Residency",
+      "summary": "重要2件・参考0件"
+    },
+    {
+      "name": "Nissan",
+      "summary": "重要2件・参考2件"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "openai-codex-cli-0172-20261125",
+      "eventKey": "openai-codex-cli-0-172-0-2026-11-24",
+      "category": "Codex",
+      "topics": [
+        "Codex CLI",
+        "Codex app",
+        "MCP",
+        "Session resume"
+      ],
+      "score": 88,
+      "scoreBreakdown": {
+        "userImpact": 32,
+        "novelty": 20,
+        "technicalImportance": 18,
+        "specificityAvailability": 14,
+        "industryImpact": 4
+      },
+      "title": "OpenAI、Codex CLI 0.172.0で会話リンク・MCP遅延起動・再開復元を強化",
+      "summary": "OpenAIがCodex CLI 0.172.0を公開。検索結果や履歴から保存済み会話・子エージェントを開ける機能、スラッシュコマンド引数のTab補完、MCPサーバーの初回ツール呼出時起動、接続アプリ単位の承認レビュアー設定を追加した。codex exec resumeで作業ディレクトリ、workspace roots、sandbox権限を復元する修正も含む",
+      "publishedAt": "2026/11/24",
+      "sourcePublishedAt": "2026-11-24T00:03:55Z",
+      "sourcePublishedAtPrecision": "datetime",
+      "publicationDateNote": "GitHub Releasesのpublished_at 2026年11月24日00:03:55 UTCを日本時間同日09:03:55へ換算",
+      "firstSeenAt": "2026-11-25T07:10:19.829+09:00",
+      "verifiedAt": "2026-11-25T07:10:19.829+09:00",
+      "source": {
+        "label": "OpenAI Codex GitHub Releases",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0"
+      }
+    },
+    {
+      "id": "openai-chatgpt-work-codex-cloud-errors-20261126",
+      "eventKey": "openai-chatgpt-work-codex-cloud-elevated-errors-2026-11-25",
+      "category": "Codex",
+      "topics": [
+        "Codex Cloud",
+        "ChatGPT Work",
+        "Service incident"
+      ],
+      "score": 84,
+      "scoreBreakdown": {
+        "userImpact": 32,
+        "novelty": 18,
+        "technicalImportance": 15,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "ChatGPT・Work・Codex Cloudで会話エラー、一時障害は復旧",
+      "summary": "OpenAIはChatGPT、ChatGPT Work、Codex Cloudのスレッドで会話エラー率が上昇した障害を確認。緩和策を適用し、11月26日02:12（日本時間）に全サービスの正常化を発表した。利用枠リセットや補償リセットの告知は確認されていない",
+      "publishedAt": "2026/11/26",
+      "sourcePublishedAt": "2026-11-25T12:48:00Z",
+      "sourcePublishedAtPrecision": "minute",
+      "publicationDateNote": "OpenAI Statusの開始時刻をUTCから日本時間2026年11月25日21:48へ換算。解決時刻は2026年11月26日02:12",
+      "firstSeenAt": "2026-11-26T07:04:49.069+09:00",
+      "verifiedAt": "2026-11-26T07:04:49.069+09:00",
+      "source": {
+        "label": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8"
+      }
+    },
+    {
+      "id": "openai-codex-github-review-errors-20261126",
+      "eventKey": "openai-codex-github-review-merge-errors-2026-11-25",
+      "category": "Codex",
+      "topics": [
+        "Codex GitHub",
+        "Pull request review",
+        "Service incident"
+      ],
+      "score": 79,
+      "scoreBreakdown": {
+        "userImpact": 29,
+        "novelty": 18,
+        "technicalImportance": 14,
+        "specificityAvailability": 15,
+        "industryImpact": 3
+      },
+      "title": "CodexのGitHubレビュー・PRマージ障害が復旧",
+      "summary": "OpenAIはGitHub側のサービス障害により、Codexの自動プルリクエストレビューが届かない、またはCodexからのPRマージでエラーになる事象を確認した。GitHub側の緩和後に安定性を監視し、Codexレビューとマージ操作の正常化を確認して障害を解決済みとした",
+      "publishedAt": "2026/11/25",
+      "sourcePublishedAt": "2026-11-25T10:27:00Z",
+      "sourcePublishedAtPrecision": "minute",
+      "publicationDateNote": "OpenAI Statusの開始時刻をUTCから日本時間2026年11月25日19:27へ換算",
+      "firstSeenAt": "2026-11-26T07:04:49.069+09:00",
+      "verifiedAt": "2026-11-27T07:03:51+09:00",
+      "source": {
+        "label": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H"
+      }
+    },
+    {
+      "id": "bmw-software-update-1120263-20261126",
+      "eventKey": "bmw-software-update-11-2026-3-24-functions-2026-11-25",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "OTA",
+        "BMW Operating System",
+        "Driver assistance"
+      ],
+      "score": 82,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 21,
+        "scale": 17,
+        "specificity": 13,
+        "novelty": 7
+      },
+      "title": "BMW、OTA更新11/2026.3で24機能を追加・強化",
+      "summary": "BMWがSoftware Update 11/2026.3を発表。OS 8.5・9・Xの対象車へ、信号での自動停止・再発進、AI音声、Prime Video、3Dナビ、充電器混雑予測など5件の新機能と19件の改善を12月から配信する。対象市場・車種・装備により利用可否が異なる",
+      "publishedAt": "2026/11/25",
+      "sourcePublishedAt": "2026-11-25T00:01:00+01:00",
+      "sourcePublishedAtPrecision": "minute",
+      "publicationDateNote": "BMW公式のEurope/Amsterdam 2026年11月25日00:01を日本時間同日08:01へ換算",
+      "firstSeenAt": "2026-11-26T07:04:49.069+09:00",
+      "verifiedAt": "2026-11-26T07:04:49.069+09:00",
+      "source": {
+        "label": "BMW Group",
+        "url": "https://newsroom.bmwgroup.com/global/16-million-bmw-vehicles-in-88-countries-capable-of-over-the-air-updates/"
+      }
+    },
+    {
+      "id": "nz-smc-prioritisation-20261127",
+      "eventKey": "new-zealand-smc-application-prioritisation-change-2026-11-26",
+      "category": "Permanent Residency",
+      "score": 86,
+      "scoreBreakdown": {
+        "userImpact": 32,
+        "novelty": 19,
+        "technicalImportance": 17,
+        "specificityAvailability": 14,
+        "industryImpact": 4
+      },
+      "title": "ニュージーランド、技能移民ビザ申請の優先順位を11月30日から変更",
+      "summary": "ニュージーランド移民局はSkilled Migrant Category Resident Visaの審査順を変更する。NZの博士・修士、職業登録、中央値賃金の3倍以上を根拠に6点を申告する申請の一律優先を終了し、Green List Tier 1職種は引き続き優先。同一雇用主・職種・教育機関に関係する申請をまとめて処理する場合がある。11月30日から適用する",
+      "publishedAt": "2026/11/26",
+      "sourcePublishedAt": "2026-11-26",
+      "sourcePublishedAtPrecision": "date",
+      "firstSeenAt": "2026-11-27T07:03:51+09:00",
+      "verifiedAt": "2026-11-27T07:03:51+09:00",
+      "source": {
+        "label": "Immigration New Zealand",
+        "url": "https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/"
+      }
+    },
+    {
+      "id": "nz-pr-commitment-routes-suspension-20261128",
+      "eventKey": "new-zealand-pr-investment-business-commitment-routes-suspension-2027-05-30",
+      "category": "Permanent Residency",
+      "score": 88,
+      "scoreBreakdown": {
+        "userImpact": 34,
+        "novelty": 19,
+        "technicalImportance": 17,
+        "specificityAvailability": 15,
+        "industryImpact": 3
+      },
+      "title": "ニュージーランド、永住ビザの旧投資・事業ルートを2027年5月30日に停止",
+      "summary": "ニュージーランド移民局は、Permanent Resident Visaで定住意思を示す旧来の投資ルートと事業設立ルートを2027年5月30日に停止する。投資100万NZドルを24か月維持、または適格事業を12か月運営する要件を同日までに満たせば申請可能。満たせない既存対象者には条件付きでSecond or Subsequent Resident Visaの選択肢を示した",
+      "publishedAt": "2026/11/27",
+      "sourcePublishedAt": "2026-11-27",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "verifiedAt": "2026-11-28T07:04:39+09:00",
+      "source": {
+        "label": "Immigration New Zealand",
+        "url": "https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-showing-your-commitment-for-permanent-resident-visa-to-be-suspended-from-30-may-2027/"
+      }
+    },
+    {
+      "id": "nissan-october-results-20261128",
+      "eventKey": "nissan-october-2026-global-sales-production-results-2026-11-27",
+      "category": "Nissan",
+      "topics": [
+        "Sales",
+        "Production",
+        "China",
+        "United States",
+        "Japan"
+      ],
+      "score": 84,
+      "title": "日産、10月世界販売18.5%減・生産22.4%減、中国の落ち込みが継続",
+      "summary": "日産の2026年10月世界販売は前年同月比18.5%減の21万803台、世界生産は22.4%減の21万4,338台。中国販売は67.1%減、生産は63.8%減となった。一方、日本販売は5.3%増で5か月連続増、米国販売は8.4%増で2020年以来の好調な10月となった",
+      "publishedAt": "2026/11/27",
+      "sourcePublishedAt": "2026-11-27",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "verifiedAt": "2026-11-28T07:04:39+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/nissan-production-sales-exports-oct-2026?origin=channel-NNG244"
+      }
+    },
+    {
+      "id": "nissan-nx7-launch-20261128",
+      "eventKey": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27",
+      "category": "Nissan",
+      "topics": [
+        "SDV",
+        "Nissan OS 3.0",
+        "Smart cockpit",
+        "LiDAR",
+        "PHEV"
+      ],
+      "score": 76,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 18,
+        "scale": 12,
+        "specificity": 14,
+        "novelty": 10
+      },
+      "title": "東風日産、Nissan OS 3.0搭載PHEV「NX7」を中国で発売",
+      "summary": "東風日産が中国でNX7を発売。Snapdragon 8295Pと24GBメモリで動くNissan OS 3.0、17.3インチ3K画面、55インチAR-HUD、iFLYTEKの対話型コックピットを搭載する。上位車はLiDARとMomenta R7を採用し、価格は12万9,900〜14万9,900元",
+      "publishedAt": "2026/11/27",
+      "sourcePublishedAt": "2026-11-27",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
+      "firstSeenAt": "2026-11-28T07:04:39+09:00",
+      "verifiedAt": "2026-11-28T07:04:39+09:00",
+      "thumbnail": "https://wieck-nissanao-production.s3.us-west-1.amazonaws.com/releaseInlineImages/e1168739875dd282a6ef7688e85831ffeba69d1d",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china"
+      }
+    },
+    {
+      "id": "openai-work-codex-resume-errors-20261201",
+      "eventKey": "openai-work-codex-resume-loading-errors-2026-11-30",
+      "category": "Codex",
+      "topics": [
+        "Codex Web",
+        "ChatGPT Work",
+        "Service incident"
+      ],
+      "score": 82,
+      "scoreBreakdown": {
+        "userImpact": 31,
+        "novelty": 18,
+        "technicalImportance": 14,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "ChatGPT Work・Codexで会話の読み込み／再開エラー、一時障害は復旧",
+      "summary": "OpenAIはChatGPT WorkとCodex Webで会話の読み込み・再開時のエラー増加を確認し、調査開始から59分後に全影響サービスの復旧を発表した。利用枠リセットや障害補償リセットの告知は確認されていない",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "OpenAI Statusの履歴で2026年11月30日の障害と59分の継続時間を確認。表示時刻は閲覧環境で変動するため推測せず日付のみ保存",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "infineon-sdv-ethernet-20261126",
+      "eventKey": "infineon-inside-mind-tomorrows-car-ethernet-sdv-2026-11-25",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "Automotive Ethernet",
+        "Central compute"
+      ],
+      "score": 56,
+      "scoreBreakdown": {
+        "sdvDirectness": 19,
+        "practicalImpact": 11,
+        "scale": 10,
+        "specificity": 7,
+        "novelty": 9
+      },
+      "title": "Infineon、SDVの通信基盤として車載Ethernetを解説",
+      "summary": "Infineonが、センサー、中央演算、電力を結ぶSDVの通信基盤として車載Ethernetを解説。高解像度カメラやレーダー、LiDAR、HPCのデータをリアルタイムに連携し、継続的に進化する車両を支える位置付けを示した",
+      "publishedAt": "2026/11/25",
+      "sourcePublishedAt": "2026-11-25",
+      "sourcePublishedAtPrecision": "date",
+      "firstSeenAt": "2026-11-26T07:04:49.069+09:00",
+      "verifiedAt": "2026-11-26T07:04:49.069+09:00",
+      "source": {
+        "label": "Infineon Technologies",
+        "url": "https://www.infineon.com/industry-insights/enabling-ethernet"
+      }
+    },
+    {
+      "id": "nissan-epower-rjc-award-20261126",
+      "eventKey": "nissan-third-generation-epower-rjc-technology-award-2026-11-25",
+      "category": "Nissan",
+      "topics": [
+        "e-POWER",
+        "Hybrid",
+        "Europe sales"
+      ],
+      "score": 58,
+      "title": "日産の第3世代e-POWER、RJCテクノロジー・オブ・ザ・イヤー受賞",
+      "summary": "日産の第3世代e-POWERが2027年RJCテクノロジー・オブ・ザ・イヤーを受賞。欧州では2026年1〜10月のQashqai・X-Trail合算販売の約40%をe-POWERが占め、最新Qashqaiではマイルドハイブリッド比でWLTP燃費を最大31%改善するとしている",
+      "publishedAt": "2026/11/25",
+      "sourcePublishedAt": "2026-11-25",
+      "sourcePublishedAtPrecision": "date",
+      "firstSeenAt": "2026-11-26T07:04:49.069+09:00",
+      "verifiedAt": "2026-11-26T07:04:49.069+09:00",
+      "source": {
+        "label": "Nissan Europe",
+        "url": "https://europe.nissannews.com/en-GB/releases/nissans-e-power-hybrid-wins-top-technology-award-as-european-popularity-grows"
+      }
+    },
+    {
+      "id": "claude-unified-plugins-page-20261201",
+      "eventKey": "anthropic-claude-unified-plugins-page-team-rollout-2026-11-30",
+      "category": "AI",
+      "topics": [
+        "Claude",
+        "Plugins",
+        "Skills",
+        "Connectors"
+      ],
+      "score": 72,
+      "scoreBreakdown": {
+        "userImpact": 25,
+        "novelty": 18,
+        "technicalImportance": 10,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "Claude、プラグイン・スキル・コネクターを1つのPlugins画面へ統合",
+      "summary": "ClaudeはCustomizeをPluginsへ改称し、別々だったPlugins・Skills・Connectorsを1画面へ統合。Teamは11月30日から段階展開、Enterpriseは今後数週間で展開する。Team／EnterpriseでSkillsを無効にしている組織はClaude Desktop・Cowork・Codeタブのプラグインも停止するため、継続利用には設定確認が必要",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date-from-official-rollout",
+      "publicationDateNote": "公式Help本文にTeam展開開始日と管理設定変更の発効日として2026年11月30日を明記",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+      }
+    },
+    {
+      "id": "nissan-latin-america-ev-lineup-20261201",
+      "eventKey": "nissan-latin-america-primera-arizon-electrified-lineup-2026-11-30",
+      "category": "Nissan",
+      "topics": [
+        "Electric vehicles",
+        "Latin America",
+        "Product strategy"
+      ],
+      "score": 62,
+      "title": "日産、中南米へ電動車「Primera」「Arizon」を2027年投入",
+      "summary": "日産は中南米向けに、ミッドサイズセダンPrimeraとファミリーSUV Arizonの2電動モデルを2027年に投入すると発表した。中国を開発・輸出拠点として活用し、2027年までに電動技術3種・新型6車種で地域ラインアップを刷新する計画の一環",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models?origin=channel-NNG244"
+      }
+    },
+    {
+      "id": "agl-amm-europe-sodev-architecture-20261201",
+      "eventKey": "agl-amm-europe-2026-sodev-virtualization-safety-recap-2026-11-30",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "AGL SoDeV",
+        "Virtualization",
+        "Functional safety"
+      ],
+      "score": 55,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 13,
+        "scale": 7,
+        "specificity": 8,
+        "novelty": 5
+      },
+      "title": "AGL、SoDeVの仮想化・機能安全・動的ワークロード実装を公開",
+      "summary": "Automotive Grade LinuxはAMM Europe 2026の実装セッションを公開。SoDeVのR-Car V4HからRaspberry Pi 5への移植手順、ELISA機能安全、Eclipse Ankaiosによる動的ワークロード管理、Xenの安全認証対応、VirtIO・Unified HMI・参照基盤のロードマップを整理した",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "AGL公式ブログの公開日を確認",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Automotive Grade Linux",
+        "url": "https://www.automotivelinux.org/blog/virtualization-safety-and-sodev-five-sessions-redefining-automotive-platform-architecture-at-agl-amm-europe-2026/"
+      }
+    }
+  ]
+}
