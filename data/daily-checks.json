@@ -1,8 +1,177 @@
 {
   "version": 5,
-  "currentDate": "2026-11-30",
-  "updatedAt": "2026-11-30T07:05:55+09:00",
+  "currentDate": "2026-12-01",
+  "updatedAt": "2026-12-01T07:06:16+09:00",
   "days": [
+    {
+      "date": "2026-12-01",
+      "alerts": [
+        {
+          "id": "openai-work-codex-resume-errors-20261201",
+          "eventKey": "openai-work-codex-resume-loading-errors-2026-11-30",
+          "category": "Codex",
+          "topics": [
+            "Codex Web",
+            "ChatGPT Work",
+            "Service incident"
+          ],
+          "score": 82,
+          "scoreBreakdown": {
+            "userImpact": 31,
+            "novelty": 18,
+            "technicalImportance": 14,
+            "specificityAvailability": 15,
+            "industryImpact": 4
+          },
+          "title": "ChatGPT Work・Codexで会話の読み込み／再開エラー、一時障害は復旧",
+          "summary": "OpenAIはChatGPT WorkとCodex Webで会話の読み込み・再開時のエラー増加を確認し、調査開始から59分後に全影響サービスの復旧を発表した。利用枠リセットや障害補償リセットの告知は確認されていない",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "OpenAI Statusの履歴で2026年11月30日の障害と59分の継続時間を確認。表示時刻は閲覧環境で変動するため推測せず日付のみ保存",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "OpenAI Status",
+            "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+          }
+        }
+      ],
+      "references": [
+        {
+          "id": "claude-unified-plugins-page-20261201",
+          "eventKey": "anthropic-claude-unified-plugins-page-team-rollout-2026-11-30",
+          "category": "AI",
+          "topics": [
+            "Claude",
+            "Plugins",
+            "Skills",
+            "Connectors"
+          ],
+          "score": 72,
+          "scoreBreakdown": {
+            "userImpact": 25,
+            "novelty": 18,
+            "technicalImportance": 10,
+            "specificityAvailability": 15,
+            "industryImpact": 4
+          },
+          "title": "Claude、プラグイン・スキル・コネクターを1つのPlugins画面へ統合",
+          "summary": "ClaudeはCustomizeをPluginsへ改称し、別々だったPlugins・Skills・Connectorsを1画面へ統合。Teamは11月30日から段階展開、Enterpriseは今後数週間で展開する。Team／EnterpriseでSkillsを無効にしている組織はClaude Desktop・Cowork・Codeタブのプラグインも停止するため、継続利用には設定確認が必要",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date-from-official-rollout",
+          "publicationDateNote": "公式Help本文にTeam展開開始日と管理設定変更の発効日として2026年11月30日を明記",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "Claude Help Center",
+            "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+          }
+        },
+        {
+          "id": "nissan-latin-america-ev-lineup-20261201",
+          "eventKey": "nissan-latin-america-primera-arizon-electrified-lineup-2026-11-30",
+          "category": "Nissan",
+          "topics": [
+            "Electric vehicles",
+            "Latin America",
+            "Product strategy"
+          ],
+          "score": 62,
+          "title": "日産、中南米へ電動車「Primera」「Arizon」を2027年投入",
+          "summary": "日産は中南米向けに、ミッドサイズセダンPrimeraとファミリーSUV Arizonの2電動モデルを2027年に投入すると発表した。中国を開発・輸出拠点として活用し、2027年までに電動技術3種・新型6車種で地域ラインアップを刷新する計画の一環",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "Nissan Global Newsroom",
+            "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models?origin=channel-NNG244"
+          }
+        },
+        {
+          "id": "agl-amm-europe-sodev-architecture-20261201",
+          "eventKey": "agl-amm-europe-2026-sodev-virtualization-safety-recap-2026-11-30",
+          "category": "SDV",
+          "topics": [
+            "SDV",
+            "AGL SoDeV",
+            "Virtualization",
+            "Functional safety"
+          ],
+          "score": 55,
+          "scoreBreakdown": {
+            "sdvDirectness": 22,
+            "practicalImpact": 13,
+            "scale": 7,
+            "specificity": 8,
+            "novelty": 5
+          },
+          "title": "AGL、SoDeVの仮想化・機能安全・動的ワークロード実装を公開",
+          "summary": "Automotive Grade LinuxはAMM Europe 2026の実装セッションを公開。SoDeVのR-Car V4HからRaspberry Pi 5への移植手順、ELISA機能安全、Eclipse Ankaiosによる動的ワークロード管理、Xenの安全認証対応、VirtIO・Unified HMI・参照基盤のロードマップを整理した",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "AGL公式ブログの公開日を確認",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "Automotive Grade Linux",
+            "url": "https://www.automotivelinux.org/blog/virtualization-safety-and-sodev-five-sessions-redefining-automotive-platform-architecture-at-agl-amm-europe-2026/"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "id": "ai",
+          "name": "AI",
+          "status": "update",
+          "summary": "ClaudeのPlugins画面統合と管理設定変更を確認",
+          "checkedAt": "2026-12-01T07:06:16+09:00",
+          "alertCount": 0,
+          "referenceCount": 1
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "status": "update",
+          "summary": "公式経路とX経路を確認し、会話読み込み・再開エラーの一時障害を確認",
+          "checkedAt": "2026-12-01T07:06:16+09:00",
+          "alertCount": 1,
+          "referenceCount": 0
+        },
+        {
+          "id": "sdv-nissan",
+          "name": "SDV",
+          "status": "update",
+          "summary": "6 funnelとDeep Scanを完了し、AGL SoDeVの実装更新を確認",
+          "checkedAt": "2026-12-01T07:06:16+09:00",
+          "alertCount": 0,
+          "referenceCount": 1
+        },
+        {
+          "id": "residency",
+          "name": "主要国永住条件",
+          "status": "clear",
+          "summary": "主要7か国の公式条件を確認し当日掲載対象の変更なし",
+          "checkedAt": "2026-12-01T07:06:16+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        },
+        {
+          "id": "nissan",
+          "name": "日産",
+          "status": "update",
+          "summary": "各地域公式と報道を確認し、中南米向け電動2車種の投入計画を確認",
+          "checkedAt": "2026-12-01T07:06:16+09:00",
+          "alertCount": 0,
+          "referenceCount": 1
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "alerts": [],
@@ -599,157 +768,17 @@
           "referenceCount": 0
         }
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "alerts": [
-        {
-          "id": "ltts-sdvault-ai-20261124",
-          "eventKey": "ltts-sdvault-ai-sdv-v-cycle-launch-2026-11-23",
-          "category": "SDV",
-          "topics": [
-            "SDV",
-            "AI engineering",
-            "Virtual ECU",
-            "Functional safety"
-          ],
-          "score": 88,
-          "scoreBreakdown": {
-            "sdvDirectness": 25,
-            "practicalImpact": 21,
-            "scale": 14,
-            "specificity": 15,
-            "novelty": 13
-          },
-          "title": "LTTS、SDV開発・検証を横断するAI基盤「SDVault.ai」を提供開始",
-          "summary": "L&T Technology Servicesが、要件、E/Eアーキテクチャ、機能安全、サイバーセキュリティ、コード、仮想ECU検証、回帰・リリース保証まで12領域をつなぐSDVault.aiを提供開始。250超のドメイン特化AIエージェントと決定論的な自動化を組み合わせ、既存ツールチェーンへの選択導入と顧客管理環境での運用に対応する",
-          "publishedAt": "2026/11/23",
-          "sourcePublishedAt": "2026-11-23T08:55:00+05:30",
-          "sourcePublishedAtPrecision": "datetime",
-          "publicationDateNote": "インド標準時2026年11月23日08:55の取引所開示を、日本時間同日12:25として確認",
-          "firstSeenAt": "2026-11-24T07:04:34+09:00",
-          "verifiedAt": "2026-11-24T07:04:34+09:00",
-          "source": {
-            "label": "L&T Technology Services",
-            "url": "https://www.ltts.com/press-release/launches-sdvault-ai"
-          }
-        }
-      ],
-      "references": [
-        {
-          "id": "openai-academic-researchers-plus-20261124",
-          "eventKey": "openai-academic-researchers-three-plus-seats-applications-open-2026-11-23",
-          "category": "AI",
-          "topics": [
-            "ChatGPT",
-            "Academic research",
-            "Plus",
-            "Grant"
-          ],
-          "score": 68,
-          "scoreBreakdown": {
-            "userImpact": 22,
-            "novelty": 18,
-            "technicalImportance": 8,
-            "specificityAvailability": 15,
-            "industryImpact": 5
-          },
-          "title": "OpenAI、研究者向けChatGPTの申請を開始しPlus 3席を最大1年提供",
-          "summary": "OpenAIが対象国の研究教員・ポスドク向け「ChatGPT for Academic Researchers」の申請を11月23日に開始。承認された研究者本人と最大2人の共同研究者にChatGPT Plus計3席を最大12か月無償提供する。対象は直近3年の関連分野の研究実績を持つ研究者で、承認は保証されない",
-          "publishedAt": "2026/11/23",
-          "sourcePublishedAt": "2026-11-23",
-          "sourcePublishedAtPrecision": "date-from-official-update",
-          "firstSeenAt": "2026-11-24T07:04:34+09:00",
-          "verifiedAt": "2026-11-24T07:04:34+09:00",
-          "source": {
-            "label": "OpenAI Help Center",
-            "url": "https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers"
-          }
-        },
-        {
-          "id": "nissan-arizona-corrosion-chamber-20261124",
-          "eventKey": "nissan-arizona-corrosion-chamber-durability-testing-2026-11-23",
-          "category": "Nissan",
-          "topics": [
-            "Durability",
-            "Vehicle testing",
-            "Rogue Hybrid",
-            "Arizona Testing Center"
-          ],
-          "score": 58,
-          "title": "日産、北米の10〜15年分の腐食を4か月未満で再現する試験設備を導入",
-          "summary": "日産がアリゾナ試験センターの新しい腐食試験室を公開。塩水、高温、多湿の反復環境により、北米市場の99.5%をカバーする10〜15年相当の腐食を4か月未満で再現し、量産前に材料・部品・塗装の耐久課題を特定する。水の再利用と試験条件の自動監視も強化した",
-          "publishedAt": "2026/11/24",
-          "sourcePublishedAt": "2026-11-23",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "米国公式発表の現地日付は11月23日。時刻非公開のためJST日付は翌日として扱い、初回確認時刻を別記録",
-          "firstSeenAt": "2026-11-24T07:04:34+09:00",
-          "verifiedAt": "2026-11-24T07:04:34+09:00",
-          "thumbnail": "https://usa.nissannews.com/releases/release-c5a0ff62941ac0c52350a63ad43f4bc0/images/18199d01124c3523291aefb5ec37b28603105212",
-          "source": {
-            "label": "Nissan USA Newsroom",
-            "url": "https://usa.nissannews.com/en-US/releases/stories-inside-nissans-weather-time-machine-engineering-vehicles-for-a-world-of-extremes"
-          }
-        }
-      ],
-      "checks": [
-        {
-          "id": "ai",
-          "name": "AI",
-          "status": "update",
-          "summary": "研究者向けChatGPT Plus無償提供の申請開始を参考掲載",
-          "checkedAt": "2026-11-24T07:04:34+09:00",
-          "alertCount": 0,
-          "referenceCount": 1
-        },
-        {
-          "id": "codex",
-          "name": "Codex",
-          "status": "clear",
-          "summary": "公式経路とX経路で新規リセット・利用上限変更・モデル変更なし",
-          "checkedAt": "2026-11-24T07:04:34+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        },
-        {
-          "id": "sdv-nissan",
-          "name": "SDV",
-          "status": "update",
-          "summary": "6 funnelで本文と履歴を確認しSDVault.aiの提供開始を重要掲載",
-          "checkedAt": "2026-11-24T07:04:34+09:00",
-          "alertCount": 1,
-          "referenceCount": 0
-        },
-        {
-          "id": "residency",
-          "name": "主要国永住条件",
-          "status": "clear",
-          "summary": "主要7か国の公式条件を確認し当日掲載対象の変更なし",
-          "checkedAt": "2026-11-24T07:04:34+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        },
-        {
-          "id": "nissan",
-          "name": "日産",
-          "status": "update",
-          "summary": "北米向け腐食耐久試験設備の新規公式記事を参考掲載",
-          "checkedAt": "2026-11-24T07:04:34+09:00",
-          "alertCount": 0,
-          "referenceCount": 1
-        }
-      ]
     }
   ],
   "weeks": [
     {
-      "start": "2026-11-24",
-      "end": "2026-11-30",
-      "generatedAt": "2026-11-30T07:05:55+09:00",
+      "start": "2026-11-25",
+      "end": "2026-12-01",
+      "generatedAt": "2026-12-01T07:06:16+09:00",
       "headline": "期間内の重要更新・参考情報",
       "counts": {
         "important": 9,
-        "reference": 4
+        "reference": 5
       },
       "categories": [
         {
@@ -758,11 +787,11 @@
         },
         {
           "name": "Codex",
-          "summary": "重要3件・参考0件"
+          "summary": "重要4件・参考0件"
         },
         {
           "name": "SDV",
-          "summary": "重要3件・参考1件"
+          "summary": "重要1件・参考2件"
         },
         {
           "name": "Permanent Residency",
@@ -774,37 +803,6 @@
         }
       ],
       "highlights": [
-        {
-          "id": "ltts-sdvault-ai-20261124",
-          "eventKey": "ltts-sdvault-ai-sdv-v-cycle-launch-2026-11-23",
-          "category": "SDV",
-          "topics": [
-            "SDV",
-            "AI engineering",
-            "Virtual ECU",
-            "Functional safety"
-          ],
-          "score": 88,
-          "scoreBreakdown": {
-            "sdvDirectness": 25,
-            "practicalImpact": 21,
-            "scale": 14,
-            "specificity": 15,
-            "novelty": 13
-          },
-          "title": "LTTS、SDV開発・検証を横断するAI基盤「SDVault.ai」を提供開始",
-          "summary": "L&T Technology Servicesが、要件、E/Eアーキテクチャ、機能安全、サイバーセキュリティ、コード、仮想ECU検証、回帰・リリース保証まで12領域をつなぐSDVault.aiを提供開始。250超のドメイン特化AIエージェントと決定論的な自動化を組み合わせ、既存ツールチェーンへの選択導入と顧客管理環境での運用に対応する",
-          "publishedAt": "2026/11/23",
-          "sourcePublishedAt": "2026-11-23T08:55:00+05:30",
-          "sourcePublishedAtPrecision": "datetime",
-          "publicationDateNote": "インド標準時2026年11月23日08:55の取引所開示を、日本時間同日12:25として確認",
-          "firstSeenAt": "2026-11-24T07:04:34+09:00",
-          "verifiedAt": "2026-11-24T07:04:34+09:00",
-          "source": {
-            "label": "L&T Technology Services",
-            "url": "https://www.ltts.com/press-release/launches-sdvault-ai"
-          }
-        },
         {
           "id": "openai-codex-cli-0172-20261125",
           "eventKey": "openai-codex-cli-0-172-0-2026-11-24",
@@ -1033,64 +1031,39 @@
             "label": "Nissan Global Newsroom",
             "url": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china"
           }
+        },
+        {
+          "id": "openai-work-codex-resume-errors-20261201",
+          "eventKey": "openai-work-codex-resume-loading-errors-2026-11-30",
+          "category": "Codex",
+          "topics": [
+            "Codex Web",
+            "ChatGPT Work",
+            "Service incident"
+          ],
+          "score": 82,
+          "scoreBreakdown": {
+            "userImpact": 31,
+            "novelty": 18,
+            "technicalImportance": 14,
+            "specificityAvailability": 15,
+            "industryImpact": 4
+          },
+          "title": "ChatGPT Work・Codexで会話の読み込み／再開エラー、一時障害は復旧",
+          "summary": "OpenAIはChatGPT WorkとCodex Webで会話の読み込み・再開時のエラー増加を確認し、調査開始から59分後に全影響サービスの復旧を発表した。利用枠リセットや障害補償リセットの告知は確認されていない",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "OpenAI Statusの履歴で2026年11月30日の障害と59分の継続時間を確認。表示時刻は閲覧環境で変動するため推測せず日付のみ保存",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "OpenAI Status",
+            "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+          }
         }
       ],
       "references": [
-        {
-          "id": "openai-academic-researchers-plus-20261124",
-          "eventKey": "openai-academic-researchers-three-plus-seats-applications-open-2026-11-23",
-          "category": "AI",
-          "topics": [
-            "ChatGPT",
-            "Academic research",
-            "Plus",
-            "Grant"
-          ],
-          "score": 68,
-          "scoreBreakdown": {
-            "userImpact": 22,
-            "novelty": 18,
-            "technicalImportance": 8,
-            "specificityAvailability": 15,
-            "industryImpact": 5
-          },
-          "title": "OpenAI、研究者向けChatGPTの申請を開始しPlus 3席を最大1年提供",
-          "summary": "OpenAIが対象国の研究教員・ポスドク向け「ChatGPT for Academic Researchers」の申請を11月23日に開始。承認された研究者本人と最大2人の共同研究者にChatGPT Plus計3席を最大12か月無償提供する。対象は直近3年の関連分野の研究実績を持つ研究者で、承認は保証されない",
-          "publishedAt": "2026/11/23",
-          "sourcePublishedAt": "2026-11-23",
-          "sourcePublishedAtPrecision": "date-from-official-update",
-          "firstSeenAt": "2026-11-24T07:04:34+09:00",
-          "verifiedAt": "2026-11-24T07:04:34+09:00",
-          "source": {
-            "label": "OpenAI Help Center",
-            "url": "https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers"
-          }
-        },
-        {
-          "id": "nissan-arizona-corrosion-chamber-20261124",
-          "eventKey": "nissan-arizona-corrosion-chamber-durability-testing-2026-11-23",
-          "category": "Nissan",
-          "topics": [
-            "Durability",
-            "Vehicle testing",
-            "Rogue Hybrid",
-            "Arizona Testing Center"
-          ],
-          "score": 58,
-          "title": "日産、北米の10〜15年分の腐食を4か月未満で再現する試験設備を導入",
-          "summary": "日産がアリゾナ試験センターの新しい腐食試験室を公開。塩水、高温、多湿の反復環境により、北米市場の99.5%をカバーする10〜15年相当の腐食を4か月未満で再現し、量産前に材料・部品・塗装の耐久課題を特定する。水の再利用と試験条件の自動監視も強化した",
-          "publishedAt": "2026/11/24",
-          "sourcePublishedAt": "2026-11-23",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "米国公式発表の現地日付は11月23日。時刻非公開のためJST日付は翌日として扱い、初回確認時刻を別記録",
-          "firstSeenAt": "2026-11-24T07:04:34+09:00",
-          "verifiedAt": "2026-11-24T07:04:34+09:00",
-          "thumbnail": "https://usa.nissannews.com/releases/release-c5a0ff62941ac0c52350a63ad43f4bc0/images/18199d01124c3523291aefb5ec37b28603105212",
-          "source": {
-            "label": "Nissan USA Newsroom",
-            "url": "https://usa.nissannews.com/en-US/releases/stories-inside-nissans-weather-time-machine-engineering-vehicles-for-a-world-of-extremes"
-          }
-        },
         {
           "id": "infineon-sdv-ethernet-20261126",
           "eventKey": "infineon-inside-mind-tomorrows-car-ethernet-sdv-2026-11-25",
@@ -1140,6 +1113,91 @@
           "source": {
             "label": "Nissan Europe",
             "url": "https://europe.nissannews.com/en-GB/releases/nissans-e-power-hybrid-wins-top-technology-award-as-european-popularity-grows"
+          }
+        },
+        {
+          "id": "claude-unified-plugins-page-20261201",
+          "eventKey": "anthropic-claude-unified-plugins-page-team-rollout-2026-11-30",
+          "category": "AI",
+          "topics": [
+            "Claude",
+            "Plugins",
+            "Skills",
+            "Connectors"
+          ],
+          "score": 72,
+          "scoreBreakdown": {
+            "userImpact": 25,
+            "novelty": 18,
+            "technicalImportance": 10,
+            "specificityAvailability": 15,
+            "industryImpact": 4
+          },
+          "title": "Claude、プラグイン・スキル・コネクターを1つのPlugins画面へ統合",
+          "summary": "ClaudeはCustomizeをPluginsへ改称し、別々だったPlugins・Skills・Connectorsを1画面へ統合。Teamは11月30日から段階展開、Enterpriseは今後数週間で展開する。Team／EnterpriseでSkillsを無効にしている組織はClaude Desktop・Cowork・Codeタブのプラグインも停止するため、継続利用には設定確認が必要",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date-from-official-rollout",
+          "publicationDateNote": "公式Help本文にTeam展開開始日と管理設定変更の発効日として2026年11月30日を明記",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "Claude Help Center",
+            "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+          }
+        },
+        {
+          "id": "nissan-latin-america-ev-lineup-20261201",
+          "eventKey": "nissan-latin-america-primera-arizon-electrified-lineup-2026-11-30",
+          "category": "Nissan",
+          "topics": [
+            "Electric vehicles",
+            "Latin America",
+            "Product strategy"
+          ],
+          "score": 62,
+          "title": "日産、中南米へ電動車「Primera」「Arizon」を2027年投入",
+          "summary": "日産は中南米向けに、ミッドサイズセダンPrimeraとファミリーSUV Arizonの2電動モデルを2027年に投入すると発表した。中国を開発・輸出拠点として活用し、2027年までに電動技術3種・新型6車種で地域ラインアップを刷新する計画の一環",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "Nissan Global Newsroom",
+            "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models?origin=channel-NNG244"
+          }
+        },
+        {
+          "id": "agl-amm-europe-sodev-architecture-20261201",
+          "eventKey": "agl-amm-europe-2026-sodev-virtualization-safety-recap-2026-11-30",
+          "category": "SDV",
+          "topics": [
+            "SDV",
+            "AGL SoDeV",
+            "Virtualization",
+            "Functional safety"
+          ],
+          "score": 55,
+          "scoreBreakdown": {
+            "sdvDirectness": 22,
+            "practicalImpact": 13,
+            "scale": 7,
+            "specificity": 8,
+            "novelty": 5
+          },
+          "title": "AGL、SoDeVの仮想化・機能安全・動的ワークロード実装を公開",
+          "summary": "Automotive Grade LinuxはAMM Europe 2026の実装セッションを公開。SoDeVのR-Car V4HからRaspberry Pi 5への移植手順、ELISA機能安全、Eclipse Ankaiosによる動的ワークロード管理、Xenの安全認証対応、VirtIO・Unified HMI・参照基盤のロードマップを整理した",
+          "publishedAt": "2026/11/30",
+          "sourcePublishedAt": "2026-11-30",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "AGL公式ブログの公開日を確認",
+          "firstSeenAt": "2026-12-01T07:06:16+09:00",
+          "verifiedAt": "2026-12-01T07:06:16+09:00",
+          "source": {
+            "label": "Automotive Grade Linux",
+            "url": "https://www.automotivelinux.org/blog/virtualization-safety-and-sodev-five-sessions-redefining-automotive-platform-architecture-at-agl-amm-europe-2026/"
           }
         }
       ]
