@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T07:06:16+09:00",
+  "completedAt": "2026-12-01T07:06:16+09:00",
+  "windowStart": "2026-11-28T07:09:29+09:00",
+  "publicationWindowStart": "2026-11-30T07:09:29+09:00",
+  "publicationWindowEnd": "2026-12-01T06:59:37+09:00",
+  "collectionComplete": true,
+  "candidateCount": 12,
+  "rawCandidates": [
+    {
+      "funnel": "OEM",
+      "eventKey": "nissan-latin-america-electrified-lineup-sdv-screen-2026-11-30",
+      "primaryUrl": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models?origin=channel-NNG244",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 34,
+      "scoreBreakdown": {
+        "sdvDirectness": 4,
+        "practicalImpact": 8,
+        "scale": 9,
+        "specificity": 8,
+        "novelty": 5
+      },
+      "reason": "電動車商品計画として日産カテゴリへ採用したが、車載ソフトウェアやE/E基盤の具体情報がなくSDV 40点未満"
+    },
+    {
+      "funnel": "OEM",
+      "eventKey": "toyota-arene-sequoia-tundra-repeat-2026-12-01",
+      "primaryUrl": "https://woven.toyota/en/news/arene-expands-to-sequoia-and-tundra",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "toyota-arene-sequoia-tundra-expansion-2026-11-09",
+      "score": 78,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 19,
+        "scale": 15,
+        "specificity": 13,
+        "novelty": 7
+      },
+      "reason": "11月9日の既発表で通常掲載窓外、過去監査済みのため重複"
+    },
+    {
+      "funnel": "Platform/ecosystem",
+      "eventKey": "agl-amm-europe-2026-sodev-virtualization-safety-recap-2026-11-30",
+      "primaryUrl": "https://www.automotivelinux.org/blog/virtualization-safety-and-sodev-five-sessions-redefining-automotive-platform-architecture-at-agl-amm-europe-2026/",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-reference",
+      "score": 55,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 13,
+        "scale": 7,
+        "specificity": 8,
+        "novelty": 5
+      },
+      "reason": "AGL公式本文でSoDeVの仮想化、機能安全、動的ワークロード管理の実装情報を確認し40点以上"
+    },
+    {
+      "funnel": "Platform/ecosystem",
+      "eventKey": "autosar-r26-11-repeat-2026-12-01",
+      "primaryUrl": "https://www.autosar.org/standards/adaptive-platform",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "autosar-adaptive-platform-r26-11-release-2026-11-26",
+      "score": 88,
+      "scoreBreakdown": {
+        "sdvDirectness": 25,
+        "practicalImpact": 22,
+        "scale": 18,
+        "specificity": 14,
+        "novelty": 9
+      },
+      "reason": "11月30日監査にdiscoveredLateとして保存済みで実質的な新変更なし"
+    },
+    {
+      "funnel": "Tier1/semiconductor",
+      "eventKey": "bosch-l4-adas-compute-series-development-2026-11-27",
+      "primaryUrl": "https://www.bosch-mobility.com/en/solutions/vehicle-computer/adas-integration-platform/",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "late-audit-only",
+      "discoveredLate": true,
+      "publishedAt": "2026-11-27",
+      "score": 71,
+      "scoreBreakdown": {
+        "sdvDirectness": 20,
+        "practicalImpact": 19,
+        "scale": 14,
+        "specificity": 12,
+        "novelty": 6
+      },
+      "reason": "BoschとNVIDIAのL4車載コンピューター量産開発を本文確認したが、公開日は通常掲載窓より前のため監査のみ"
+    },
+    {
+      "funnel": "Tier1/semiconductor",
+      "eventKey": "infineon-aurix-rc1-repeat-2026-12-01",
+      "primaryUrl": "https://www.infineon.com/press-release/2026/infpr202611-026",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "infineon-aurix-rc1-risc-v-sdv-2026-11-04",
+      "score": 80,
+      "scoreBreakdown": {
+        "sdvDirectness": 23,
+        "practicalImpact": 20,
+        "scale": 15,
+        "specificity": 14,
+        "novelty": 8
+      },
+      "reason": "11月4日の既発表で過去監査済み、新規変更なし"
+    },
+    {
+      "funnel": "Cloud/OS/development",
+      "eventKey": "android-aaos-sdv-26q2-current-docs-2026-12-01",
+      "primaryUrl": "https://source.android.com/docs/automotive/sdv",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "android-aaos-sdv-cloud-workstation-current-scan-2026-11-28",
+      "score": 58,
+      "scoreBreakdown": {
+        "sdvDirectness": 20,
+        "practicalImpact": 15,
+        "scale": 12,
+        "specificity": 10,
+        "novelty": 1
+      },
+      "reason": "Android 17のAAOS SDV文書は既に過去監査で確認済みで新規変更なし"
+    },
+    {
+      "funnel": "Cloud/OS/development",
+      "eventKey": "google-cloud-full-virtual-vehicle-repeat-2026-12-01",
+      "primaryUrl": "https://cloud.google.com/blog/topics/manufacturing/building-full-virtual-vehicles-on-google-cloud-from-aaos-to-the-smallest-mcu",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "google-cloud-full-virtual-vehicle-2026-10-19",
+      "score": 69,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 18,
+        "scale": 11,
+        "specificity": 13,
+        "novelty": 5
+      },
+      "reason": "10月19日の既発表で新規更新を確認できず重複"
+    },
+    {
+      "funnel": "Regulation/Security",
+      "eventKey": "iso-sae-8477-cybersecurity-vv-2026-11",
+      "primaryUrl": "https://www.iso.org/standard/83188.html",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "late-audit-only",
+      "discoveredLate": true,
+      "publishedAt": "2026-11",
+      "score": 48,
+      "scoreBreakdown": {
+        "sdvDirectness": 12,
+        "practicalImpact": 12,
+        "scale": 10,
+        "specificity": 9,
+        "novelty": 5
+      },
+      "reason": "ISO/SAE 21434に基づく車両サイバーセキュリティV&V指針を本文確認したが月次公開で通常掲載窓内と特定できず監査のみ"
+    },
+    {
+      "funnel": "Regulation/Security",
+      "eventKey": "unece-r155-r156-grva26-repeat-2026-12-01",
+      "primaryUrl": "https://unece.org/sites/default/files/2026-11/ECE-TRANS-WP29-GRVA-26e.pdf",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "unece-grva26-r155-r156-amendments-2026-11",
+      "score": 60,
+      "scoreBreakdown": {
+        "sdvDirectness": 15,
+        "practicalImpact": 16,
+        "scale": 13,
+        "specificity": 11,
+        "novelty": 5
+      },
+      "reason": "11月公開のGRVA文書で過去監査済み、当日新規採択ではない"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "bmw-software-update-repeat-2026-12-01",
+      "primaryUrl": "https://newsroom.bmwgroup.com/global/16-million-bmw-vehicles-in-88-countries-capable-of-over-the-air-updates/",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "bmw-software-update-11-2026-3-24-functions-2026-11-25",
+      "score": 82,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 21,
+        "scale": 17,
+        "specificity": 13,
+        "novelty": 7
+      },
+      "reason": "11月26日の日別掲載済みで新規変更なし"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "harman-sdverse-software-listing-current-scan-2026-12-01",
+      "primaryUrl": "https://sdvsector.com/region/usa",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "observedAt": "2026-12-01T07:06:16+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 37,
+      "scoreBreakdown": {
+        "sdvDirectness": 12,
+        "practicalImpact": 8,
+        "scale": 7,
+        "specificity": 7,
+        "novelty": 3
+      },
+      "reason": "二次集約でHypervisor等の掲載を確認したが一次本文の公開時刻と新規性を確定できず40点未満"
+    }
+  ],
+  "funnels": [
+    {
+      "name": "OEM",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "OEM vehicle OS zonal architecture central compute automotive official",
+          "sourceUrl": "https://global.nissannews.com/en/channels/news-releases",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automaker OTA software-defined vehicle official",
+          "sourceUrl": "https://global.nissannews.com/en/channels/news-releases",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 2,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Nissan Honda vehicle software platform connected vehicle",
+          "sourceUrl": "https://global.nissannews.com/en/channels/news-releases",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive E/E architecture central compute OEM",
+          "sourceUrl": "https://global.nissannews.com/en/channels/news-releases",
+          "sourceFamily": "Cross search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 10,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Platform/ecosystem",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "Eclipse SDV COVESA SOAFEE official",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AUTOSAR Adaptive vehicle API SDK official",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 2,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive middleware hypervisor QNX official",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle software ecosystem platform announcement",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Cross search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 10,
+      "candidateCount": 2,
+      "adoptedCount": 1,
+      "excludedCount": 0,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Tier1/semiconductor",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "Bosch ADAS Integration Platform NVIDIA DRIVE",
+          "sourceUrl": "https://www.bosch-mobility.com/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "semiconductor automotive central compute zonal ECU official",
+          "sourceUrl": "https://www.bosch-mobility.com/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 2,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Tier 1 automotive software-defined vehicle official",
+          "sourceUrl": "https://www.bosch-mobility.com/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive HPC zonal controller official",
+          "sourceUrl": "https://www.bosch-mobility.com/",
+          "sourceFamily": "Cross search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 10,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 1,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cloud/OS/development",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "automotive cloud development platform virtual ECU official",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive CI/CD SIL HIL software-defined vehicle official",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 2,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AWS Azure Google Cloud vehicle software development official",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Android Automotive OS OTA developer platform official",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv",
+          "sourceFamily": "Cross search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 10,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Regulation/Security",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "UNECE R155 R156 official automotive",
+          "sourceUrl": "https://unece.org/transport/vehicle-regulations",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "ISO 21434 ISO 24089 automotive cybersecurity official",
+          "sourceUrl": "https://unece.org/transport/vehicle-regulations",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 2,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle cybersecurity regulation official connected vehicle",
+          "sourceUrl": "https://unece.org/transport/vehicle-regulations",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive software update regulation security",
+          "sourceUrl": "https://unece.org/transport/vehicle-regulations",
+          "sourceFamily": "Cross search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 10,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 1,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cross",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "software-defined vehicle current announcement",
+          "sourceUrl": "https://www.automotivelinux.org/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle OS central compute automotive current",
+          "sourceUrl": "https://www.automotivelinux.org/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 2,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "virtual ECU automotive current",
+          "sourceUrl": "https://www.automotivelinux.org/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AUTOSAR Adaptive automotive current",
+          "sourceUrl": "https://www.automotivelinux.org/",
+          "sourceFamily": "Cross search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 10,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    }
+  ],
+  "deepScanPerformed": true,
+  "deepScanReason": "直前2日（2026-11-29、2026-11-30）の日別SDV掲載が0件のため",
+  "deepScanQueries": [
+    {
+      "query": "past 3 days automotive ethernet TSN zonal controller SDV announcement",
+      "sourceUrl": "https://standards.ieee.org/events/automotive/presentations-2026/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days vehicle API SDK software-defined vehicle release",
+      "sourceUrl": "https://covesa.global/project/vehicle-signal-specification/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 2,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days automotive middleware hypervisor SDV release",
+      "sourceUrl": "https://source.android.com/docs/automotive/sdv/integration-guides",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 3,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days cockpit software AAOS vehicle OS announcement",
+      "sourceUrl": "https://source.android.com/docs/automotive/sdv",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days SOAFEE automotive CI/CD virtual ECU official",
+      "sourceUrl": "https://www.soafee.io/community/integration-lab/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 2,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days COVESA VSS vehicle API official",
+      "sourceUrl": "https://covesa.global/project/vehicle-information-service-specification/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 3,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days Eclipse SDV Ankaios Velocitas official",
+      "sourceUrl": "https://metrics.eclipse.org/wgs/sdv/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days AUTOSAR R26-11 vehicle update configuration official",
+      "sourceUrl": "https://www.autosar.org/standards/adaptive-platform",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 2,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days Nissan Honda SDV software official",
+      "sourceUrl": "https://global.honda/en/newsroom/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 3,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days central vehicle computer automotive official",
+      "sourceUrl": "https://www.bosch-mobility.com/en/solutions/vehicle-computer/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days vehicle cybersecurity OTA standard official",
+      "sourceUrl": "https://unece.org/transport/vehicle-regulations",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 2,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "past 3 days software-defined vehicle development platform official",
+      "sourceUrl": "https://www.automotivelinux.org/",
+      "sourceFamily": "Deep Scan additional search",
+      "rawHitCount": 3,
+      "retrievalStatus": "success"
+    }
+  ],
+  "anomaly": false
+}
