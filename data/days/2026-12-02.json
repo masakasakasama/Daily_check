@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-02",
+  "alerts": [
+    {
+      "id": "openai-codex-free-go-access-20261202",
+      "eventKey": "openai-codex-free-go-local-access-cloud-exclusion-2026-12-02",
+      "category": "Codex",
+      "topics": [
+        "Codex",
+        "Free",
+        "Go",
+        "Codex Cloud",
+        "Plan availability"
+      ],
+      "score": 91,
+      "scoreBreakdown": {
+        "userImpact": 35,
+        "novelty": 19,
+        "technicalImportance": 18,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "Codex、Free・Goでも利用可能に―Cloudは対象外",
+      "summary": "OpenAIはCodexをChatGPT Free・Goを含む各プランで利用可能と明記した。一方、Codex CloudはFree・Goには含まれず、対象Plus、Pro、Business、Enterprise、Healthcare、Educationで利用できる。Plus終了後もローカル系Codexは継続できるが、Cloudタスクは使えない",
+      "publishedAt": "2026/12/02",
+      "sourcePublishedAt": "2026-12-02",
+      "sourcePublishedAtPrecision": "help-center-updated-date",
+      "publicationDateNote": "OpenAI Help Centerの更新表示（実行時点で3時間前）と本文を確認し、日本時間2026年12月2日の更新として保存",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "sourceUpdate": {
+        "previousEventKey": "openai-codex-auto-review-free-chatgpt-signin-2026-10-06",
+        "changeSummary": "同じHelp記事にCodexのFree・Go対応と、Codex Cloudの対象プラン・Free/Go除外が新たに明記された",
+        "evidenceUrl": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "verifiedAt": "2026-12-02T06:58:39+09:00"
+      },
+      "source": {
+        "label": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+      }
+    },
+    {
+      "id": "claude-team-unified-chat-cowork-20261202",
+      "eventKey": "anthropic-claude-team-chat-cowork-unified-default-2026-12-01",
+      "category": "AI",
+      "topics": [
+        "Claude",
+        "Cowork",
+        "Team",
+        "Cloud execution"
+      ],
+      "score": 86,
+      "scoreBreakdown": {
+        "userImpact": 32,
+        "novelty": 19,
+        "technicalImportance": 17,
+        "specificityAvailability": 14,
+        "industryImpact": 4
+      },
+      "title": "Claude Team、ChatとCoworkを統合―必要時に同じ会話からクラウド実行",
+      "summary": "AnthropicはTeam向けの新しい統合Claudeを12月1日に既定有効化。通常チャットからコード実行・ファイル作業が必要になると同じ会話のまま隔離クラウド環境へ移行する。別々のChat/Cowork画面は2027年2月1日に廃止予定で、Cloud code executionが無効な組織では自動有効化されない",
+      "publishedAt": "2026/12/01",
+      "sourcePublishedAt": "2026-12-01",
+      "sourcePublishedAtPrecision": "official-effective-date",
+      "publicationDateNote": "Claude Help Center本文に既定有効化日として2026年12月1日を明記",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "source": {
+        "label": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization"
+      }
+    },
+    {
+      "id": "reach-qnx-japan-oem-adas-20261202",
+      "eventKey": "reach-qnx-neusar-japanese-oem-adas-domain-production-2026-12-01",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "ADAS domain controller",
+        "QNX OS for Safety",
+        "NeuSAR OS"
+      ],
+      "score": 84,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 22,
+        "scale": 16,
+        "specificity": 13,
+        "novelty": 9
+      },
+      "title": "Reach・QNX、日本OEMのADASドメイン基盤へ採用―2027年量産",
+      "summary": "Reachは大手日本OEMのグローバル車両基盤に、NeuSAR OSとQNX OS for Safetyを統合したADASドメイン制御ソフトウェアが採用されたと発表。機能検証と技術整合を完了し、最初の車種を2027年に量産、以後展開を拡大する",
+      "publishedAt": "2026/12/01",
+      "sourcePublishedAt": "2026-12-01",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Reach公式発表の公開日を確認",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "source": {
+        "label": "Neusoft Reach",
+        "url": "https://www.reachauto.com/en/2026/12/reach-and-qnx-team-up-on-adas-domain-control-software-headed-for-2027-production/"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "nissan-tama-autonomous-mobility-20261202",
+      "eventKey": "nissan-tama-autonomous-mobility-pilot-2026-12-01",
+      "category": "Nissan",
+      "topics": [
+        "SDV",
+        "Autonomous mobility",
+        "On-demand service",
+        "Tokyo"
+      ],
+      "score": 60,
+      "scoreBreakdown": {
+        "sdvDirectness": 14,
+        "practicalImpact": 16,
+        "scale": 9,
+        "specificity": 13,
+        "novelty": 8
+      },
+      "title": "日産、多摩市で自動運転オンデマンド実証―都民400人を募集",
+      "summary": "日産は東京都・多摩市・京王自動車などと、セレナベースの自動運転車3台を使うオンデマンド実証を発表。2027年2月2〜26日に14乗降地点で運行し、安全性・利便性・地域需要を約400人の一般モニターで検証する。車両はセーフティドライバー同乗のSAEレベル2相当",
+      "publishedAt": "2026/12/01",
+      "sourcePublishedAt": "2026-12-01",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/ja-JP/releases/261201-02-j?origin=channel-NNG244"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "update",
+      "summary": "Claude TeamのChat/Cowork統合と既定有効化を確認",
+      "checkedAt": "2026-12-02T06:58:39+09:00",
+      "alertCount": 1,
+      "referenceCount": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "update",
+      "summary": "公式・X経路を確認し、Free/GoのCodex対応範囲更新を確認。新規リセットは未確認",
+      "checkedAt": "2026-12-02T06:58:39+09:00",
+      "alertCount": 1,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "update",
+      "summary": "6 funnelを完了し、Reach/QNXの日本OEM向け量産ADAS基盤を確認",
+      "checkedAt": "2026-12-02T06:58:39+09:00",
+      "alertCount": 1,
+      "referenceCount": 0
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "主要7か国の公式条件を確認し当日掲載対象の変更なし",
+      "checkedAt": "2026-12-02T06:58:39+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "update",
+      "summary": "各地域公式と報道を確認し、多摩市の自動運転実証を確認",
+      "checkedAt": "2026-12-02T06:58:39+09:00",
+      "alertCount": 0,
+      "referenceCount": 1
+    }
+  ]
+}
