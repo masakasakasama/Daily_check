@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "checkedAt": "2026-12-02T06:58:39+09:00",
+  "collectionComplete": true,
+  "scope": "日産独自の新車、技術、リコール、生産、経営、人事、販売など。SDV関連性は必須ではない。",
+  "sourcesChecked": [
+    "https://global.nissannews.com/en/channels/news-releases",
+    "https://global.nissannews.com/ja-JP/channels/news-releases",
+    "https://usa.nissannews.com/en-US/",
+    "https://europe.nissannews.com/en-GB/",
+    "https://www.nissan.co.jp/RECALL/",
+    "https://www.nhtsa.gov/recalls",
+    "https://www.reuters.com/business/autos-transportation/"
+  ],
+  "searches": [
+    {
+      "query": "site:global.nissannews.com December 1 2026 Nissan news",
+      "recordedAt": "2026-12-02T06:58:39+09:00"
+    },
+    {
+      "query": "site:usa.nissannews.com December 1 2026 Nissan",
+      "recordedAt": "2026-12-02T06:58:39+09:00"
+    },
+    {
+      "query": "site:europe.nissannews.com December 1 2026 Nissan",
+      "recordedAt": "2026-12-02T06:58:39+09:00"
+    },
+    {
+      "query": "Nissan recall December 1 2026 official",
+      "recordedAt": "2026-12-02T06:58:39+09:00"
+    }
+  ],
+  "candidates": [
+    {
+      "eventKey": "nissan-tama-autonomous-mobility-pilot-2026-12-01",
+      "sourceUrl": "https://global.nissannews.com/ja-JP/releases/261201-02-j?origin=channel-NNG244",
+      "publishedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "observedAt": "2026-12-02T06:58:39+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-reference",
+      "reason": "日産公式本文で車両数、運行期間、14乗降地点、一般モニター、SAEレベル2相当を確認"
+    }
+  ]
+}
