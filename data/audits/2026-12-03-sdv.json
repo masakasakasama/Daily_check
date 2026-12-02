@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-03",
+  "checkedAt": "2026-12-03T07:08:15+09:00",
+  "completedAt": "2026-12-03T07:08:15+09:00",
+  "windowStart": "2026-11-30T07:03:51+09:00",
+  "publicationWindowStart": "2026-12-02T07:03:51+09:00",
+  "publicationWindowEnd": "2026-12-03T07:05:16+09:00",
+  "collectionComplete": true,
+  "candidateCount": 18,
+  "deepScanPerformed": false,
+  "deepScanReason": null,
+  "deepScanQueries": [],
+  "anomaly": false,
+  "funnels": [
+    {
+      "name": "OEM",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "OEM official December 2 2026 vehicle OS E/E architecture central compute zonal controller OTA automotive",
+          "sourceUrl": "https://global.nissannews.com/en/channels/news-releases",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 7,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:global.toyota/en/newsroom OR site:group.mercedes-benz.com vehicle software central compute December 2026",
+          "sourceUrl": "https://global.toyota/en/newsroom/",
+          "sourceFamily": "OEM official search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:bmwgroup.com OR site:newsroom.porsche.com OTA vehicle software December 2026",
+          "sourceUrl": "https://newsroom.bmwgroup.com/",
+          "sourceFamily": "OEM OTA search",
+          "rawHitCount": 6,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Honda Nissan SDV vehicle OS zonal OTA December 2026 official",
+          "sourceUrl": "https://global.honda/en/newsroom/",
+          "sourceFamily": "Cross search + named OEM",
+          "rawHitCount": 5,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 22,
+      "candidateCount": 3,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 1,
+      "pendingCount": 0
+    },
+    {
+      "name": "Platform",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "AAOS AUTOSAR SOAFEE Eclipse SDV COVESA QNX December 2026 release",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Fixed official + platform search",
+          "rawHitCount": 8,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:eclipse.org SDV OR S-CORE automotive software December 2026",
+          "sourceUrl": "https://eclipse-score.github.io/score/main/",
+          "sourceFamily": "Eclipse ecosystem search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:covesa.global vehicle API SDK middleware December 2026",
+          "sourceUrl": "https://covesa.global/",
+          "sourceFamily": "COVESA concept search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "QNX automotive hypervisor platform SDV December 2026 official",
+          "sourceUrl": "https://www.qnx.com/news/pr_2471_1.html",
+          "sourceFamily": "Cross platform search",
+          "rawHitCount": 5,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 20,
+      "candidateCount": 3,
+      "adoptedCount": 1,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Tier1Semi",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "Tier1 semiconductor central compute zonal controller automotive December 2026",
+          "sourceUrl": "https://www.bosch-mobility.com/en/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 7,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:bosch.com OR site:continental.com automotive software zonal December 2026",
+          "sourceUrl": "https://www.continental.com/en/press/press-releases/",
+          "sourceFamily": "Tier1 official search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:infineon.com OR site:qualcomm.com automotive central compute December 2026",
+          "sourceUrl": "https://www.infineon.com/cms/en/about-infineon/press/press-releases/",
+          "sourceFamily": "Semiconductor official search",
+          "rawHitCount": 5,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:aptiv.com OR site:zf.com SDV platform middleware OTA December 2026",
+          "sourceUrl": "https://www.aptiv.com/en/newsroom",
+          "sourceFamily": "Cross Tier1 search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 20,
+      "candidateCount": 3,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 3,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "CloudOS",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "cloud OS virtual ECU SIL HIL automotive CI/CD December 2026",
+          "sourceUrl": "https://aws.amazon.com/automotive/software-defined-vehicle/",
+          "sourceFamily": "Fixed official + concept search",
+          "rawHitCount": 9,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:aws.amazon.com automotive virtual ECU SDV December 2026",
+          "sourceUrl": "https://aws.amazon.com/automotive/software-defined-vehicle/",
+          "sourceFamily": "AWS official search",
+          "rawHitCount": 5,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:microsoft.com automotive SDV Azure vehicle software December 2026",
+          "sourceUrl": "https://www.microsoft.com/en-us/industry/automotive",
+          "sourceFamily": "Azure official search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:nvidia.com DRIVE OS automotive software December 2026",
+          "sourceUrl": "https://developer.nvidia.com/drive",
+          "sourceFamily": "Cross Cloud/OS search",
+          "rawHitCount": 4,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 21,
+      "candidateCount": 3,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "RegSecurity",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "UNECE R155 R156 ISO 21434 ISO 24089 automotive cybersecurity December 2026",
+          "sourceUrl": "https://unece.org/transport/vehicle-regulations",
+          "sourceFamily": "Fixed official + regulation search",
+          "rawHitCount": 6,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:unece.org vehicle regulations cybersecurity software update December 2026",
+          "sourceUrl": "https://unece.org/transport/vehicle-regulations",
+          "sourceFamily": "UNECE official search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:iso.org 21434 24089 automotive December 2026",
+          "sourceUrl": "https://www.iso.org/standards.html",
+          "sourceFamily": "ISO official search",
+          "rawHitCount": 3,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive cybersecurity connected vehicle regulation December 2026 official",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Cross security search",
+          "rawHitCount": 5,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 17,
+      "candidateCount": 3,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cross",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "vehicle OS middleware central compute zonal OTA December 2026 automotive",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Cross multi-concept search",
+          "rawHitCount": 10,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "SDV development platform December 2026 official",
+          "sourceUrl": "https://sdv.eclipse.org/",
+          "sourceFamily": "Cross platform search",
+          "rawHitCount": 7,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "in-vehicle Ethernet cockpit AAOS December 2026",
+          "sourceUrl": "https://source.android.com/docs/automotive",
+          "sourceFamily": "Cross cockpit/network search",
+          "rawHitCount": 6,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive middleware hypervisor vehicle API SDK December 2026",
+          "sourceUrl": "https://covesa.global/",
+          "sourceFamily": "Cross API/middleware search",
+          "rawHitCount": 7,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 30,
+      "candidateCount": 3,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    }
+  ],
+  "rawCandidates": [
+    {
+      "funnel": "OEM",
+      "eventKey": "mini-software-update-11-2026-expanded-digital-experience",
+      "primaryUrl": "https://newsroom.bmwgroup.com/emea/mini-expands-its-digital-experience-new-features-for-navigation-charging-comfort-and-entertainment-over-the-air-50/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "BMW Software Update 11/2026.3と実質同一のOTAイベント",
+      "duplicateOf": "bmw-software-update-11-2026-3-24-functions-2026-11-25"
+    },
+    {
+      "funnel": "OEM",
+      "eventKey": "mitsubishi-asx-vr-e-connected-ota-2026-12-01",
+      "primaryUrl": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261201_1.html",
+      "publishedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "late-audit-only",
+      "reason": "前回成功境界より前の公開で、本日の掲載対象外",
+      "discoveredLate": true,
+      "score": 58,
+      "scoreBreakdown": {
+        "sdvDirectness": 16,
+        "practicalImpact": 15,
+        "scale": 10,
+        "specificity": 10,
+        "novelty": 7
+      }
+    },
+    {
+      "funnel": "OEM",
+      "eventKey": "honda-nissan-sdv-current-scan-2026-12-03",
+      "primaryUrl": "https://global.honda/en/newsroom/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "Honda・Nissan固有検索で既出発表のみ",
+      "duplicateOf": "honda-nissan-sdv-existing-events"
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03",
+      "primaryUrl": "https://www.autosar.org/news-events/detail/release-event-r26-11",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-important",
+      "reason": "公式イベントページとR26-11資料で新規仕様を確認",
+      "score": 85,
+      "scoreBreakdown": {
+        "sdvDirectness": 25,
+        "practicalImpact": 22,
+        "scale": 17,
+        "specificity": 13,
+        "novelty": 8
+      }
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "eclipse-score-1-0-announcement-before-release",
+      "primaryUrl": "https://eclipse-score.github.io/score/main/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "告知のみで公式ロードマップ上のリリース日は将来。公開済みと扱わない",
+      "score": 39,
+      "scoreBreakdown": {
+        "sdvDirectness": 20,
+        "practicalImpact": 7,
+        "scale": 5,
+        "specificity": 4,
+        "novelty": 3
+      }
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "reach-qnx-japan-oem-adas-rescan-2026-12-03",
+      "primaryUrl": "https://www.reachauto.com/en/2026/12/reach-and-qnx-team-up-on-adas-domain-control-software-headed-for-2027-production/",
+      "publishedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "2026-12-02に掲載済み",
+      "duplicateOf": "reach-qnx-neusar-japanese-oem-adas-domain-production-2026-12-01"
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "reach-qnx-japan-oem-adas-tier1-rescan",
+      "primaryUrl": "https://www.reachauto.com/en/2026/12/reach-and-qnx-team-up-on-adas-domain-control-software-headed-for-2027-production/",
+      "publishedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "別funnelでも同じ既出イベント",
+      "duplicateOf": "reach-qnx-neusar-japanese-oem-adas-domain-production-2026-12-01"
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "infineon-qualcomm-automotive-current-scan-2026-12-03",
+      "primaryUrl": "https://www.infineon.com/cms/en/about-infineon/press/press-releases/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "当日検索で実質新規のTier1・半導体イベントなし",
+      "duplicateOf": "infineon-qualcomm-existing-automotive-events"
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "nxp-zonal-controller-current-scan-2026-12-03",
+      "primaryUrl": "https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "検索結果は既出のzonal controller発表",
+      "duplicateOf": "nxp-zonal-existing-events"
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "antmicro-project-solas-renode-automotive-ml-flow-2026-12-02",
+      "primaryUrl": "https://antmicro.com/blog/2026/12/development-flow-for-automotive-ml-apps-with-renode-and-project-solas",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "検索結果は有望だが本文取得に失敗し、スニペットのみのため採用しない",
+      "score": 52,
+      "scoreBreakdown": {
+        "sdvDirectness": 17,
+        "practicalImpact": 14,
+        "scale": 7,
+        "specificity": 8,
+        "novelty": 6
+      }
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "aws-virtual-ecu-current-scan-2026-12-03",
+      "primaryUrl": "https://aws.amazon.com/automotive/software-defined-vehicle/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "AWS公式の既存SDV開発基盤で実質更新なし",
+      "duplicateOf": "aws-sdv-virtual-ecu-existing"
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "android-aaos-sdv-current-scan-2026-12-03",
+      "primaryUrl": "https://source.android.com/docs/automotive",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "AAOS公式文書の既存内容で新規イベントなし",
+      "duplicateOf": "android-aaos-existing"
+    },
+    {
+      "funnel": "RegSecurity",
+      "eventKey": "autosar-r26-11-regsecurity-cross-check",
+      "primaryUrl": "https://www.autosar.org/news-events/detail/release-event-r26-11",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "Platform funnelで採用した同一R26-11イベント",
+      "duplicateOf": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03"
+    },
+    {
+      "funnel": "RegSecurity",
+      "eventKey": "china-automotive-software-standard-draft-2026-12-scan",
+      "primaryUrl": "https://www.miit.gov.cn/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "公式本文と対象範囲を十分に確認できず採用しない",
+      "score": 38,
+      "scoreBreakdown": {
+        "sdvDirectness": 12,
+        "practicalImpact": 10,
+        "scale": 7,
+        "specificity": 4,
+        "novelty": 5
+      }
+    },
+    {
+      "funnel": "RegSecurity",
+      "eventKey": "unece-iso-automotive-security-current-scan-2026-12-03",
+      "primaryUrl": "https://unece.org/transport/vehicle-regulations",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "UNECE R155/R156・ISO 21434/24089の既存要件を再確認し新変更なし",
+      "duplicateOf": "unece-iso-existing-security-rules"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "autosar-r26-11-cross-search",
+      "primaryUrl": "https://www.autosar.org/news-events/detail/release-event-r26-11",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "Platform funnelで採用した同一R26-11イベント",
+      "duplicateOf": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "mini-software-update-cross-search-2026-12-03",
+      "primaryUrl": "https://newsroom.bmwgroup.com/emea/mini-expands-its-digital-experience-new-features-for-navigation-charging-comfort-and-entertainment-over-the-air-50/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "OEM funnelと同じ既出BMW OTAイベント",
+      "duplicateOf": "bmw-software-update-11-2026-3-24-functions-2026-11-25"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "antmicro-project-solas-cross-search-2026-12-03",
+      "primaryUrl": "https://antmicro.com/blog/2026/12/development-flow-for-automotive-ml-apps-with-renode-and-project-solas",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "本文取得失敗のためCross検索でも採用しない",
+      "score": 52,
+      "scoreBreakdown": {
+        "sdvDirectness": 17,
+        "practicalImpact": 14,
+        "scale": 7,
+        "specificity": 8,
+        "novelty": 6
+      }
+    }
+  ]
+}
