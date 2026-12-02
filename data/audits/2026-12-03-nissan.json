@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "checkedAt": "2026-12-03T07:08:15+09:00",
+  "collectionComplete": true,
+  "scope": "日産独自の新車、技術、リコール、生産、経営、人事、販売など。SDV関連性は必須ではない。",
+  "sourcesChecked": [
+    "https://global.nissannews.com/en/channels/news-releases",
+    "https://global.nissannews.com/ja-JP/channels/news-releases",
+    "https://usa.nissannews.com/en-US/",
+    "https://europe.nissannews.com/en-GB/",
+    "https://www.nissan.co.jp/RECALL/",
+    "https://www.nhtsa.gov/recalls",
+    "https://www.reuters.com/business/autos-transportation/"
+  ],
+  "searches": [
+    {
+      "query": "site:global.nissannews.com December 2 2026 Nissan news",
+      "recordedAt": "2026-12-03T07:08:15+09:00"
+    },
+    {
+      "query": "site:usa.nissannews.com December 2 2026 Nissan",
+      "recordedAt": "2026-12-03T07:08:15+09:00"
+    },
+    {
+      "query": "site:europe.nissannews.com December 2 2026 Nissan",
+      "recordedAt": "2026-12-03T07:08:15+09:00"
+    },
+    {
+      "query": "Nissan recall production management sales December 2 2026",
+      "recordedAt": "2026-12-03T07:08:15+09:00"
+    }
+  ],
+  "candidates": [
+    {
+      "eventKey": "nissan-factory-kaizen-award-2026-12-02",
+      "sourceUrl": "https://global.nissannews.com/ja-JP/releases/261202-01-j?origin=channel-NNG244",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 28,
+      "reason": "日産公式本文を確認したが、工場改善表彰で事業・利用者への影響が掲載基準未満"
+    },
+    {
+      "eventKey": "nissan-patrol-japan-launch-january-2027-report",
+      "sourceUrl": "https://news.livedoor.com/article/detail/32949577/",
+      "publishedAt": "2026-12-01T16:26:00+09:00",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "late-audit-only",
+      "discoveredLate": true,
+      "score": 58,
+      "reason": "公開時刻は前回成功境界より前。実firstSeenAtを保持し監査のみ"
+    }
+  ]
+}
