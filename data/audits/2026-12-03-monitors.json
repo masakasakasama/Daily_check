@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-03",
+  "checkedAt": "2026-12-03T07:08:15+09:00",
+  "windowStart": "2026-11-30T07:03:51+09:00",
+  "publicationWindowStart": "2026-12-02T07:03:51+09:00",
+  "publicationWindowEnd": "2026-12-03T07:05:16+09:00",
+  "collectionComplete": true,
+  "routes": {
+    "codexOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+        "https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+        "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex",
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "https://status.openai.com/",
+        "https://github.com/openai/codex/releases"
+      ],
+      "queries": [
+        "usage limit rate limit 5-hour weekly limit reset banked reset global reset purchased paid reset credits plan limits usage meter limit bug compensation reset Codex Cloud CLI app model change"
+      ]
+    },
+    "codexXCommunity": {
+      "status": "complete",
+      "sources": [
+        "https://x.com/OpenAI",
+        "https://x.com/OpenAIDevs",
+        "https://x.com/i/trending/2085265062051348934",
+        "https://community.openai.com/"
+      ],
+      "queries": [
+        "reset Codex",
+        "Codex limits reset",
+        "weekly reset 5 hour reset",
+        "banked reset global reset rate limit usage limit limits restored reset ticket Tibo reset Codex reset today"
+      ]
+    },
+    "aiOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ]
+    },
+    "residencyOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://www.canada.ca/en/services/immigration-citizenship.html",
+        "https://www.gov.uk/guidance/immigration-rules/updates",
+        "https://www.immigration.govt.nz/",
+        "https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit",
+        "https://immi.homeaffairs.gov.au/",
+        "https://www.uscis.gov/green-card",
+        "https://www.mom.gov.sg/passes-and-permits/permanent-residence"
+      ]
+    }
+  },
+  "rawCandidates": [
+    {
+      "monitor": "AI",
+      "eventKey": "openai-dots-plus-worldwide-proactive-assistant-2026-12-02",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-important",
+      "score": 95,
+      "scoreBreakdown": {
+        "userImpact": 35,
+        "novelty": 20,
+        "technicalImportance": 20,
+        "specificityAvailability": 15,
+        "industryImpact": 5
+      },
+      "reason": "OpenAI公式本文で対象プラン、世界展開、連携先、利用枠算入を確認"
+    },
+    {
+      "monitor": "AI",
+      "eventKey": "google-gemini-4-live-translate-realtime-voice-2026-12-02",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-important",
+      "score": 93,
+      "scoreBreakdown": {
+        "userImpact": 34,
+        "novelty": 20,
+        "technicalImportance": 20,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "reason": "Google公式本文で性能、機能、対応言語、提供面を確認"
+    },
+    {
+      "monitor": "Codex",
+      "eventKey": "openai-plus-pro-business-shared-chatgpt-codex-token-allowance-december-2026",
+      "sourceUrl": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "openai-plus-pro-business-shared-chatgpt-codex-token-allowance-december-2026",
+      "score": 86,
+      "reason": "更新本文を確認したが、同じ共有利用枠イベントは2026-11-01に掲載済み"
+    },
+    {
+      "monitor": "Codex",
+      "eventKey": "codex-reset-demand-x-trending-2026-12-03",
+      "sourceUrl": "https://x.com/i/trending/2085265062051348934",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": false,
+      "decision": "excluded",
+      "score": 35,
+      "reason": "X上のリセット要望は確認したが、複数ユーザーの同時回復報告や公式リセット実施の根拠なし"
+    },
+    {
+      "monitor": "AI",
+      "eventKey": "chatgpt-release-notes-movie-showtimes-gift-cards-2026-12-01",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "late-audit-only",
+      "discoveredLate": true,
+      "score": 55,
+      "reason": "公開日は前回成功境界より前で、本日の掲載対象外。監査候補として保持"
+    },
+    {
+      "monitor": "Permanent Residency",
+      "eventKey": "germany-settlement-permit-current-rules-2026-12-03-scan",
+      "sourceUrl": "https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit",
+      "publishedAt": "2026-12",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "germany-settlement-permit-current-rules",
+      "score": 35,
+      "reason": "熟練労働者・EU Blue Cardの既存条件を再確認し、実質変更なし"
+    },
+    {
+      "monitor": "Permanent Residency",
+      "eventKey": "new-zealand-skilled-migrant-changes-2026-11-30-rescan",
+      "sourceUrl": "https://www.immigration.govt.nz/",
+      "publishedAt": "2026-11-30",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "observedAt": "2026-12-03T07:08:15+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "new-zealand-skilled-migrant-residence-changes-2026-11-30",
+      "score": 62,
+      "reason": "11月末の既出制度変更で、新たな要件変更は確認されず"
+    }
+  ]
+}
