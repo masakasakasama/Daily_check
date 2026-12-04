@@ -2,6 +2,93 @@
   "schema": "split-daily-v1",
   "lastSuccessfulAt": "2026-12-03T07:14:02+09:00",
   "lastAudit": "data/audits/2026-12-03-sdv.json",
-  "pendingBatch": null,
+  "pendingBatch": {
+    "batchId": "daily-check-2026-12-05",
+    "date": "2026-12-05",
+    "stagedAt": "2026-12-05T07:02:50+09:00",
+    "status": "pending",
+    "reason": "Historical gap 2026-12-04 and incomplete mandatory monitoring evidence; retain for next recovery run.",
+    "lastSuccessfulAtUnchanged": "2026-12-03T07:14:02+09:00",
+    "recoveryRequired": [
+      "2026-12-04"
+    ],
+    "completedEvidence": {
+      "codexOfficial": [
+        {
+          "eventKey": "codex-cli-0-174-0-cloud-workspace-2026-12-04",
+          "publishedAt": "2026-12-04",
+          "sourceUrl": "https://learn.chatgpt.com/docs/changelog?type=chatgpt-desktop-app",
+          "detail": "Codex CLI 0.174.0: Cloud chat via --cloud/resume --cloud, environment selection; unified local and Cloud task list; inline diff and file citations."
+        },
+        {
+          "eventKey": "codex-paid-weekly-reset-clarification-2026-12",
+          "publishedAt": "2026-12-04",
+          "sourceUrl": "https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets",
+          "detail": "Eligible Plus/Pro personal accounts may purchase an immediate reset; resets both 5-hour and weekly allowance and moves weekly period start; not bankable."
+        },
+        {
+          "eventKey": "codex-banked-and-global-reset-rules-2026-12",
+          "publishedAt": "2026-12-02",
+          "sourceUrl": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+          "detail": "Clarifies banked, automatic/global and purchased resets; global reset is not universal; banked reset does not refresh until redeemed."
+        },
+        {
+          "eventKey": "chatgpt-codex-shared-token-allowance-2026-12",
+          "publishedAt": "2026-12-04",
+          "sourceUrl": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "detail": "Plus, Pro and Business shared ChatGPT/Work/Codex allowance transition, token-based measurement, usage display and credit option."
+        }
+      ],
+      "residency": [
+        {
+          "eventKey": "canada-express-entry-2026-crs-revisions",
+          "publishedAt": "2026-11-03",
+          "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html",
+          "detail": "CRS revised high-wage Canadian work experience/job offer factors; LMIA no longer required for qualifying offers; not new in current window."
+        },
+        {
+          "eventKey": "uk-earned-settlement-2026-2027-implementation",
+          "publishedAt": "2026-11-02",
+          "sourceUrl": "https://www.gov.uk/government/news/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk",
+          "detail": "Earned settlement framework announced; detailed immigration rules to follow in Dec 2026 and phased implementation in 2027; not yet fully specified."
+        },
+        {
+          "eventKey": "germany-blue-card-settlement-21-27-months",
+          "publishedAt": "2026-11",
+          "sourceUrl": "https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit",
+          "detail": "Blue Card settlement 27 months with A1 or 21 months with B1; no current change detected."
+        }
+      ],
+      "nissan": [
+        {
+          "eventKey": "nissan-h1-2026-results-outlook",
+          "publishedAt": "2026-11-11",
+          "sourceUrl": "https://global.nissannews.com/en/releases/release-c5a0ff62941ac0c52350a63ad421b4d0",
+          "detail": "First-half results and full-year operating profit outlook; page recently surfaced but publication is 2026-11-11, audit-only late discovery."
+        }
+      ],
+      "sdv": [
+        {
+          "eventKey": "automotive-cybersecurity-r155-r156-reference",
+          "publishedAt": "2026-05-22",
+          "sourceUrl": "https://www.vehicle-certification-agency.gov.uk/connected-and-automated-vehicles/cyber-security-and-software-updating/",
+          "detail": "R155 cybersecurity management and R156 software update management requirements; reference only, no new change."
+        },
+        {
+          "eventKey": "google-aaos-sdv-platform-2026-03",
+          "publishedAt": "2026-03-24",
+          "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/android-automotive-os/",
+          "detail": "Google open-source AAOS SDV platform announcement; historical, not a new event."
+        }
+      ]
+    },
+    "incomplete": [
+      "X route search returned no indexed X posts; official account/community and trending checks cannot be marked complete.",
+      "All six SDV funnels did not meet the required minimum of three concept queries per funnel with auditable source URLs and rawHitCount; Deep Scan threshold cannot be assessed reliably.",
+      "Nissan official regional pages and independent reporting require full article-level cross-check for 2026-12-04 and 2026-12-05.",
+      "Historical recovery for 2026-12-04 requires a dedicated day/audit reconstruction; no historical day has been fabricated."
+    ],
+    "collectionComplete": false
+  },
   "coverageWatermarkNote": "Last successful boundary is the verified completion time; the next collection starts 48 hours before it for audit overlap."
 }
