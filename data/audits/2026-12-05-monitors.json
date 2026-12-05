@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "checkedAt": "2026-12-05T11:14:04+09:00",
+  "windowStart": "2026-12-04T07:00:00+09:00",
+  "publicationWindowStart": "2026-12-04T07:00:00+09:00",
+  "publicationWindowEnd": "2026-12-05T07:00:00+09:00",
+  "collectionComplete": false,
+  "incompleteRoutes": [
+    "codexOfficial: OpenAIステータスと変更履歴ページは取得できず未確認",
+    "residencyOfficial: 米国USCISと豪州内務省は取得できず未確認",
+    "aiOfficial: Anthropicの12-05付の無題項目は特定できず"
+  ],
+  "routes": {
+    "codexOfficial": {
+      "status": "partial",
+      "sources": [
+        "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+        "https://github.com/openai/codex/releases"
+      ],
+      "note": "GitHubリリース(最新0.171.0、2026-11-20)とOpenAIヘルプ記事の範囲では新規リセット・制限変更の記載なし。ステータスページと変更履歴ページは取得できず未確認。"
+    },
+    "aiOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://www.anthropic.com/news",
+        "https://openai.com/news/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://blog.google/rss/"
+      ]
+    },
+    "residencyOfficial": {
+      "status": "partial",
+      "sources": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html",
+        "https://www.gov.uk/guidance/immigration-rules/updates"
+      ]
+    }
+  },
+  "rawCandidates": []
+}

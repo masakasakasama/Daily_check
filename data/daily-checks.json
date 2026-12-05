@@ -1,8 +1,334 @@
 {
   "version": 5,
-  "currentDate": "2026-12-03",
-  "updatedAt": "2026-12-03T07:08:15+09:00",
+  "currentDate": "2026-12-05",
+  "updatedAt": "2026-12-05T11:14:04+09:00",
   "days": [
+    {
+      "date": "2026-12-05",
+      "alerts": [],
+      "references": [
+        {
+          "id": "automotiveworld-mediatek-denso-3nm-20261205",
+          "eventKey": "automotiveworld-mediatek-denso-3nm-chip-stalls-toyota-2026-12-04",
+          "category": "SDV",
+          "topics": [
+            "MediaTek",
+            "Denso",
+            "3nm SoC",
+            "Toyota",
+            "Central compute"
+          ],
+          "score": 58,
+          "scoreBreakdown": {
+            "userImpact": 10,
+            "novelty": 12,
+            "technicalImportance": 14,
+            "specificityAvailability": 10,
+            "industryImpact": 12
+          },
+          "title": "MediaTek・Denso共同開発の3nm車載チップ、トヨタの採用未定で停滞と報道",
+          "summary": "Automotive Worldが日経報道として、MediaTekとDensoが完成させた3nm車載チップがアンカー顧客のトヨタの方針未決定で量産に進まない可能性があると伝えた。トヨタは運転支援とコックピットで別チップを好むとされ、計算アーキテクチャと内製範囲が未決のため。2028年のL2++導入計画への遅れも指摘する。公式発表ではなく二次報道",
+          "publishedAt": "2026/12/04",
+          "sourcePublishedAt": "2026-12-04",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Automotive World記事の公開日を本文で確認(原典は日経)",
+          "firstSeenAt": "2026-12-05T11:14:04+09:00",
+          "verifiedAt": "2026-12-05T11:14:04+09:00",
+          "source": {
+            "label": "Automotive World(日経報道)",
+            "url": "https://www.automotiveworld.com/news/mediatek-denso-3-nm-car-chip-stalls-as-toyota-holds-back/"
+          }
+        },
+        {
+          "id": "automotiveworld-astemo-cypremos-experion-20261205",
+          "eventKey": "astemo-cypremos-experion-sdv-alliance-mou-2026-12-04",
+          "category": "SDV",
+          "topics": [
+            "Astemo Cypremos",
+            "Experion",
+            "SDV tools",
+            "India",
+            "Cloud development"
+          ],
+          "score": 52,
+          "scoreBreakdown": {
+            "userImpact": 8,
+            "novelty": 12,
+            "technicalImportance": 14,
+            "specificityAvailability": 10,
+            "industryImpact": 8
+          },
+          "title": "Astemo Cypremos、印Experionとインド向けSDVツール開発でMoU",
+          "summary": "Astemoのソフト・クラウド部門Cypremosは、印Experion Technologiesと、自動車メーカー・サプライヤー向けSDV開発ツールをインドで開発・販売するMoUを結んだ。Cypremosは10月に公開したクラウド上でシミュレーションから検証まで行うEngineering Suiteを持つ。財務条件と時期は非公開",
+          "publishedAt": "2026/12/04",
+          "sourcePublishedAt": "2026-12-04",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T11:14:04+09:00",
+          "verifiedAt": "2026-12-05T11:14:04+09:00",
+          "source": {
+            "label": "Automotive World",
+            "url": "https://www.automotiveworld.com/news/astemo-cypremos-and-experion-sign-sdv-alliance-mou/"
+          }
+        },
+        {
+          "id": "automotiveworld-elektrobit-ces-2027-20261205",
+          "eventKey": "elektrobit-ces-2027-sdv-existing-architectures-2026-12-04",
+          "category": "SDV",
+          "topics": [
+            "Elektrobit",
+            "CES 2027",
+            "Open source",
+            "Virtual validation",
+            "COVESA VSS"
+          ],
+          "score": 46,
+          "scoreBreakdown": {
+            "userImpact": 6,
+            "novelty": 8,
+            "technicalImportance": 12,
+            "specificityAvailability": 10,
+            "industryImpact": 10
+          },
+          "title": "Elektrobit、CES 2027で既存E/E構成にSDV機能を追加するデモを予告",
+          "summary": "ElektrobitはCES 2027で、既存の電子アーキテクチャと制御ユニットを活かしてSDV機能を追加する方法を展示する。制御ユニットの再利用、量産ハード前のコックピットソフト開発、安全関連システムでのオープンソース活用などをデモする。1月6日にはCOVESAのVSSなど共通データモデルのパネルにも登壇予定。出展予告の記事",
+          "publishedAt": "2026/12/04",
+          "sourcePublishedAt": "2026-12-04",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T11:14:04+09:00",
+          "verifiedAt": "2026-12-05T11:14:04+09:00",
+          "source": {
+            "label": "Automotive World",
+            "url": "https://www.automotiveworld.com/news/elektrobit-brings-open-source-vehicle-software-to-ces-2027/"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "id": "ai",
+          "name": "AI",
+          "status": "clear",
+          "summary": "公式一覧(Anthropic/OpenAI/Google Blog RSS)で当日掲載対象の新規なし",
+          "checkedAt": "2026-12-05T11:14:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "status": "clear",
+          "summary": "確認できた範囲(GitHubリリースとOpenAIヘルプ記事)で掲載対象なし。別実行の保留証跡にあるCodex関連3件は未裏取りのため掲載せず(ステータスと変更履歴は未取得)",
+          "checkedAt": "2026-12-05T11:14:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        },
+        {
+          "id": "sdv-nissan",
+          "name": "SDV",
+          "status": "update",
+          "summary": "6 funnelを完了し、MediaTek・Denso、Astemo Cypremos、Elektrobitの参考情報を確認",
+          "checkedAt": "2026-12-05T11:14:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 3
+        },
+        {
+          "id": "residency",
+          "name": "主要国永住条件",
+          "status": "clear",
+          "summary": "カナダIRCC通知と英国移民規則更新ページの範囲で変更なし(米国・豪州は取得できず未確認)",
+          "checkedAt": "2026-12-05T11:14:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        },
+        {
+          "id": "nissan",
+          "name": "日産",
+          "status": "clear",
+          "summary": "日産公式(英語・日本語ニュース一覧)で窓内の新規リリースなし",
+          "checkedAt": "2026-12-05T11:14:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "alerts": [
+        {
+          "id": "google-gemini-api-mid-conversation-20261204",
+          "eventKey": "google-gemini-api-mid-conversation-instructions-2026-12-03",
+          "category": "AI",
+          "topics": [
+            "Gemini API",
+            "system_input",
+            "Prompt cache",
+            "Gemini 4"
+          ],
+          "score": 76,
+          "scoreBreakdown": {
+            "userImpact": 20,
+            "novelty": 14,
+            "technicalImportance": 20,
+            "specificityAvailability": 15,
+            "industryImpact": 7
+          },
+          "title": "Gemini API、会話の途中で指示とツールを差し替え可能に",
+          "summary": "GoogleはGemini 4全モデル向けのInteractions API(v1beta)で、任意のターンにsystem_inputを追加して指示や利用可能な関数を変更できる機能を公開プレビューにした。プロンプトキャッシュを無効化せず、added_tools/removed_toolsで関数ツールを増減できる。MCPサーバーツールは現時点で対象外",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Google公式ブログの公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+          }
+        }
+      ],
+      "references": [
+        {
+          "id": "google-medgemma-2-20261204",
+          "eventKey": "google-medgemma-2-open-health-model-2026-12-03",
+          "category": "AI",
+          "topics": [
+            "MedGemma 2",
+            "Gemma 4",
+            "Open model",
+            "Healthcare"
+          ],
+          "score": 68,
+          "scoreBreakdown": {
+            "userImpact": 15,
+            "novelty": 12,
+            "technicalImportance": 18,
+            "specificityAvailability": 13,
+            "industryImpact": 10
+          },
+          "title": "Google、医療向けオープンモデルMedGemma 2を公開",
+          "summary": "GoogleはGemma 4ベースの医療AI向けオープンモデルMedGemma 2を公開した。26B(MoE、推論時約4B活性)とオンデバイス向けE4Bの2サイズで、FHIR経由のカルテ参照、臨床スコア計算コード生成、PubMedや院内プロトコルの引用に対応する。Hugging Face、Ollama、llama.cppなどで利用でき、ライセンス条件は本文に記載がなくモデルカードでの確認が必要",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Google公式ブログの公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+          }
+        },
+        {
+          "id": "openai-how-we-measure-alignment-20261204",
+          "eventKey": "openai-how-we-measure-alignment-2026-12-03",
+          "category": "AI",
+          "topics": [
+            "OpenAI",
+            "Alignment",
+            "Safety evals"
+          ],
+          "score": 60,
+          "scoreBreakdown": {
+            "userImpact": 12,
+            "novelty": 10,
+            "technicalImportance": 18,
+            "specificityAvailability": 12,
+            "industryImpact": 8
+          },
+          "title": "OpenAI、アライメント測定の3手法と敵対的監査の重視方針を公開",
+          "summary": "OpenAIは既知リスク向けの静的評価、学習・展開中の挙動監視、AIエージェントによる敵対的監査の3手法でアライメントを測っていると説明した。評価を認識するモデルや希少な失敗の見逃しといった限界にも触れ、敵対的監査を安全性ケースの中核証拠にする方針を示した",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "OpenAI公式ページの公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "OpenAI",
+            "url": "https://openai.com/index/how-we-measure-alignment/"
+          }
+        },
+        {
+          "id": "nissan-elgrand-jcoty-20261204",
+          "eventKey": "nissan-elgrand-japan-car-of-the-year-2026-12-03",
+          "category": "Nissan",
+          "topics": [
+            "Elgrand",
+            "Japan Car of the Year",
+            "e-POWER",
+            "e-4ORCE"
+          ],
+          "score": 70,
+          "scoreBreakdown": {
+            "userImpact": 15,
+            "novelty": 14,
+            "technicalImportance": 10,
+            "specificityAvailability": 15,
+            "industryImpact": 16
+          },
+          "title": "日産の新型エルグランド、2026-2027日本カー・オブ・ザ・イヤーを受賞",
+          "summary": "日産は新型エルグランドが2026-2027日本カー・オブ・ザ・イヤーを受賞したと発表した。同賞は7回目で、2022-2023のサクラ以来となる。第3世代e-POWERと強化したe-4ORCE、インテリジェントダイナミックサスペンションを搭載し、7月に国内発売された",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "日産公式リリース(2026-12-03 11:20 UTC)を本文で確認",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "Nissan Global Newsroom",
+            "url": "https://global.nissannews.com/en/releases/261203-01-e"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "id": "ai",
+          "name": "AI",
+          "status": "update",
+          "summary": "Gemini APIの会話途中の指示変更、MedGemma 2、OpenAIのアライメント測定方針を確認",
+          "checkedAt": "2026-12-05T10:51:04+09:00",
+          "alertCount": 1,
+          "referenceCount": 2
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "status": "clear",
+          "summary": "確認できた範囲(GitHubリリースとOpenAIヘルプ記事)で掲載対象なし。別実行の保留証跡にあるCodex関連3件は未裏取りのため掲載せず(ステータスと変更履歴は未取得)",
+          "checkedAt": "2026-12-05T10:51:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        },
+        {
+          "id": "sdv-nissan",
+          "name": "SDV",
+          "status": "clear",
+          "summary": "6 funnelを完了し、窓内の新規SDV掲載対象なし(重複・窓外・低関連のみ)",
+          "checkedAt": "2026-12-05T10:51:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        },
+        {
+          "id": "residency",
+          "name": "主要国永住条件",
+          "status": "clear",
+          "summary": "カナダIRCC通知と英国移民規則更新ページの範囲で変更なし(米国・豪州は取得できず未確認)",
+          "checkedAt": "2026-12-05T10:51:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 0
+        },
+        {
+          "id": "nissan",
+          "name": "日産",
+          "status": "update",
+          "summary": "新型エルグランドの日本カー・オブ・ザ・イヤー受賞を公式本文で確認",
+          "checkedAt": "2026-12-05T10:51:04+09:00",
+          "alertCount": 0,
+          "referenceCount": 1
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "alerts": [
@@ -608,235 +934,22 @@
           "referenceCount": 0
         }
       ]
-    },
-    {
-      "date": "2026-11-28",
-      "alerts": [
-        {
-          "id": "nz-pr-commitment-routes-suspension-20261128",
-          "eventKey": "new-zealand-pr-investment-business-commitment-routes-suspension-2027-05-30",
-          "category": "Permanent Residency",
-          "score": 88,
-          "scoreBreakdown": {
-            "userImpact": 34,
-            "novelty": 19,
-            "technicalImportance": 17,
-            "specificityAvailability": 15,
-            "industryImpact": 3
-          },
-          "title": "ニュージーランド、永住ビザの旧投資・事業ルートを2027年5月30日に停止",
-          "summary": "ニュージーランド移民局は、Permanent Resident Visaで定住意思を示す旧来の投資ルートと事業設立ルートを2027年5月30日に停止する。投資100万NZドルを24か月維持、または適格事業を12か月運営する要件を同日までに満たせば申請可能。満たせない既存対象者には条件付きでSecond or Subsequent Resident Visaの選択肢を示した",
-          "publishedAt": "2026/11/27",
-          "sourcePublishedAt": "2026-11-27",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
-          "firstSeenAt": "2026-11-28T07:04:39+09:00",
-          "verifiedAt": "2026-11-28T07:04:39+09:00",
-          "source": {
-            "label": "Immigration New Zealand",
-            "url": "https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-showing-your-commitment-for-permanent-resident-visa-to-be-suspended-from-30-may-2027/"
-          }
-        },
-        {
-          "id": "nissan-october-results-20261128",
-          "eventKey": "nissan-october-2026-global-sales-production-results-2026-11-27",
-          "category": "Nissan",
-          "topics": [
-            "Sales",
-            "Production",
-            "China",
-            "United States",
-            "Japan"
-          ],
-          "score": 84,
-          "title": "日産、10月世界販売18.5%減・生産22.4%減、中国の落ち込みが継続",
-          "summary": "日産の2026年10月世界販売は前年同月比18.5%減の21万803台、世界生産は22.4%減の21万4,338台。中国販売は67.1%減、生産は63.8%減となった。一方、日本販売は5.3%増で5か月連続増、米国販売は8.4%増で2020年以来の好調な10月となった",
-          "publishedAt": "2026/11/27",
-          "sourcePublishedAt": "2026-11-27",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
-          "firstSeenAt": "2026-11-28T07:04:39+09:00",
-          "verifiedAt": "2026-11-28T07:04:39+09:00",
-          "source": {
-            "label": "Nissan Global Newsroom",
-            "url": "https://global.nissannews.com/en/releases/nissan-production-sales-exports-oct-2026?origin=channel-NNG244"
-          }
-        },
-        {
-          "id": "nissan-nx7-launch-20261128",
-          "eventKey": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27",
-          "category": "Nissan",
-          "topics": [
-            "SDV",
-            "Nissan OS 3.0",
-            "Smart cockpit",
-            "LiDAR",
-            "PHEV"
-          ],
-          "score": 76,
-          "scoreBreakdown": {
-            "sdvDirectness": 22,
-            "practicalImpact": 18,
-            "scale": 12,
-            "specificity": 14,
-            "novelty": 10
-          },
-          "title": "東風日産、Nissan OS 3.0搭載PHEV「NX7」を中国で発売",
-          "summary": "東風日産が中国でNX7を発売。Snapdragon 8295Pと24GBメモリで動くNissan OS 3.0、17.3インチ3K画面、55インチAR-HUD、iFLYTEKの対話型コックピットを搭載する。上位車はLiDARとMomenta R7を採用し、価格は12万9,900〜14万9,900元",
-          "publishedAt": "2026/11/27",
-          "sourcePublishedAt": "2026-11-27",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
-          "firstSeenAt": "2026-11-28T07:04:39+09:00",
-          "verifiedAt": "2026-11-28T07:04:39+09:00",
-          "thumbnail": "https://wieck-nissanao-production.s3.us-west-1.amazonaws.com/releaseInlineImages/e1168739875dd282a6ef7688e85831ffeba69d1d",
-          "source": {
-            "label": "Nissan Global Newsroom",
-            "url": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china"
-          }
-        }
-      ],
-      "references": [],
-      "checks": [
-        {
-          "id": "ai",
-          "name": "AI",
-          "status": "clear",
-          "summary": "主要AI公式を確認し当日掲載対象の実利用変更なし",
-          "checkedAt": "2026-11-28T07:04:39+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        },
-        {
-          "id": "codex",
-          "name": "Codex",
-          "status": "clear",
-          "summary": "公式経路とX経路を確認し当日掲載対象の利用枠変更・リセット・障害なし",
-          "checkedAt": "2026-11-28T07:04:39+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        },
-        {
-          "id": "sdv-nissan",
-          "name": "SDV",
-          "status": "update",
-          "summary": "6 funnelと追加Deep Scanを実施し、Nissan OS 3.0搭載NX7を重要掲載",
-          "checkedAt": "2026-11-28T07:04:39+09:00",
-          "alertCount": 1,
-          "referenceCount": 0
-        },
-        {
-          "id": "residency",
-          "name": "主要国永住条件",
-          "status": "update",
-          "summary": "主要7か国の公式条件を確認しニュージーランドの永住ビザ旧ルート停止を掲載",
-          "checkedAt": "2026-11-28T07:04:39+09:00",
-          "alertCount": 1,
-          "referenceCount": 0
-        },
-        {
-          "id": "nissan",
-          "name": "日産",
-          "status": "update",
-          "summary": "各地域公式と報道を確認し10月実績とNX7発売を重要掲載",
-          "checkedAt": "2026-11-28T07:04:39+09:00",
-          "alertCount": 2,
-          "referenceCount": 0
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "alerts": [
-        {
-          "id": "nz-smc-prioritisation-20261127",
-          "eventKey": "new-zealand-smc-application-prioritisation-change-2026-11-26",
-          "category": "Permanent Residency",
-          "score": 86,
-          "scoreBreakdown": {
-            "userImpact": 32,
-            "novelty": 19,
-            "technicalImportance": 17,
-            "specificityAvailability": 14,
-            "industryImpact": 4
-          },
-          "title": "ニュージーランド、技能移民ビザ申請の優先順位を11月30日から変更",
-          "summary": "ニュージーランド移民局はSkilled Migrant Category Resident Visaの審査順を変更する。NZの博士・修士、職業登録、中央値賃金の3倍以上を根拠に6点を申告する申請の一律優先を終了し、Green List Tier 1職種は引き続き優先。同一雇用主・職種・教育機関に関係する申請をまとめて処理する場合がある。11月30日から適用する",
-          "publishedAt": "2026/11/26",
-          "sourcePublishedAt": "2026-11-26",
-          "sourcePublishedAtPrecision": "date",
-          "firstSeenAt": "2026-11-27T07:03:51+09:00",
-          "verifiedAt": "2026-11-27T07:03:51+09:00",
-          "source": {
-            "label": "Immigration New Zealand",
-            "url": "https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/"
-          }
-        }
-      ],
-      "references": [],
-      "checks": [
-        {
-          "id": "ai",
-          "name": "AI",
-          "status": "clear",
-          "summary": "主要AI公式を確認し当日掲載対象の実利用変更なし",
-          "checkedAt": "2026-11-27T07:03:51+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        },
-        {
-          "id": "codex",
-          "name": "Codex",
-          "status": "clear",
-          "summary": "公式経路とX経路を確認し当日掲載対象の利用枠変更・リセット・障害なし",
-          "checkedAt": "2026-11-27T07:03:51+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        },
-        {
-          "id": "sdv-nissan",
-          "name": "SDV",
-          "status": "clear",
-          "summary": "6 funnelを確認し当日掲載対象の新規SDV情報なし",
-          "checkedAt": "2026-11-27T07:03:51+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        },
-        {
-          "id": "residency",
-          "name": "主要国永住条件",
-          "status": "update",
-          "summary": "主要7か国の公式条件を確認しニュージーランドの技能移民申請優先順位変更を掲載",
-          "checkedAt": "2026-11-27T07:03:51+09:00",
-          "alertCount": 1,
-          "referenceCount": 0
-        },
-        {
-          "id": "nissan",
-          "name": "日産",
-          "status": "clear",
-          "summary": "各地域公式と信頼できる報道を確認し当日掲載対象の新規情報なし",
-          "checkedAt": "2026-11-27T07:03:51+09:00",
-          "alertCount": 0,
-          "referenceCount": 0
-        }
-      ]
     }
   ],
   "weeks": [
     {
-      "start": "2026-11-27",
-      "end": "2026-12-03",
-      "generatedAt": "2026-12-03T07:08:15+09:00",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "generatedAt": "2026-12-05T11:14:04+09:00",
       "headline": "期間内の重要更新・参考情報",
       "counts": {
-        "important": 11,
-        "reference": 4
+        "important": 8,
+        "reference": 10
       },
       "categories": [
         {
           "name": "AI",
-          "summary": "重要3件・参考1件"
+          "summary": "重要4件・参考3件"
         },
         {
           "name": "Codex",
@@ -844,134 +957,22 @@
         },
         {
           "name": "SDV",
-          "summary": "重要2件・参考1件"
+          "summary": "重要2件・参考4件"
         },
         {
           "name": "Permanent Residency",
-          "summary": "重要2件・参考0件"
+          "summary": "重要0件・参考0件"
         },
         {
           "name": "Nissan",
-          "summary": "重要2件・参考2件"
+          "summary": "重要0件・参考3件"
         }
       ],
       "highlights": [
         {
-          "id": "nz-smc-prioritisation-20261127",
-          "eventKey": "new-zealand-smc-application-prioritisation-change-2026-11-26",
-          "category": "Permanent Residency",
-          "score": 86,
-          "scoreBreakdown": {
-            "userImpact": 32,
-            "novelty": 19,
-            "technicalImportance": 17,
-            "specificityAvailability": 14,
-            "industryImpact": 4
-          },
-          "title": "ニュージーランド、技能移民ビザ申請の優先順位を11月30日から変更",
-          "summary": "ニュージーランド移民局はSkilled Migrant Category Resident Visaの審査順を変更する。NZの博士・修士、職業登録、中央値賃金の3倍以上を根拠に6点を申告する申請の一律優先を終了し、Green List Tier 1職種は引き続き優先。同一雇用主・職種・教育機関に関係する申請をまとめて処理する場合がある。11月30日から適用する",
-          "publishedAt": "2026/11/26",
-          "sourcePublishedAt": "2026-11-26",
-          "sourcePublishedAtPrecision": "date",
-          "firstSeenAt": "2026-11-27T07:03:51+09:00",
-          "verifiedAt": "2026-11-27T07:03:51+09:00",
-          "source": {
-            "label": "Immigration New Zealand",
-            "url": "https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/"
-          }
-        },
-        {
-          "id": "nz-pr-commitment-routes-suspension-20261128",
-          "eventKey": "new-zealand-pr-investment-business-commitment-routes-suspension-2027-05-30",
-          "category": "Permanent Residency",
-          "score": 88,
-          "scoreBreakdown": {
-            "userImpact": 34,
-            "novelty": 19,
-            "technicalImportance": 17,
-            "specificityAvailability": 15,
-            "industryImpact": 3
-          },
-          "title": "ニュージーランド、永住ビザの旧投資・事業ルートを2027年5月30日に停止",
-          "summary": "ニュージーランド移民局は、Permanent Resident Visaで定住意思を示す旧来の投資ルートと事業設立ルートを2027年5月30日に停止する。投資100万NZドルを24か月維持、または適格事業を12か月運営する要件を同日までに満たせば申請可能。満たせない既存対象者には条件付きでSecond or Subsequent Resident Visaの選択肢を示した",
-          "publishedAt": "2026/11/27",
-          "sourcePublishedAt": "2026-11-27",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
-          "firstSeenAt": "2026-11-28T07:04:39+09:00",
-          "verifiedAt": "2026-11-28T07:04:39+09:00",
-          "source": {
-            "label": "Immigration New Zealand",
-            "url": "https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-showing-your-commitment-for-permanent-resident-visa-to-be-suspended-from-30-may-2027/"
-          }
-        },
-        {
-          "id": "nissan-october-results-20261128",
-          "eventKey": "nissan-october-2026-global-sales-production-results-2026-11-27",
-          "category": "Nissan",
-          "topics": [
-            "Sales",
-            "Production",
-            "China",
-            "United States",
-            "Japan"
-          ],
-          "score": 84,
-          "title": "日産、10月世界販売18.5%減・生産22.4%減、中国の落ち込みが継続",
-          "summary": "日産の2026年10月世界販売は前年同月比18.5%減の21万803台、世界生産は22.4%減の21万4,338台。中国販売は67.1%減、生産は63.8%減となった。一方、日本販売は5.3%増で5か月連続増、米国販売は8.4%増で2020年以来の好調な10月となった",
-          "publishedAt": "2026/11/27",
-          "sourcePublishedAt": "2026-11-27",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
-          "firstSeenAt": "2026-11-28T07:04:39+09:00",
-          "verifiedAt": "2026-11-28T07:04:39+09:00",
-          "source": {
-            "label": "Nissan Global Newsroom",
-            "url": "https://global.nissannews.com/en/releases/nissan-production-sales-exports-oct-2026?origin=channel-NNG244"
-          }
-        },
-        {
-          "id": "nissan-nx7-launch-20261128",
-          "eventKey": "dongfeng-nissan-nx7-launch-nissan-os-3-0-2026-11-27",
-          "category": "Nissan",
-          "topics": [
-            "SDV",
-            "Nissan OS 3.0",
-            "Smart cockpit",
-            "LiDAR",
-            "PHEV"
-          ],
-          "score": 76,
-          "scoreBreakdown": {
-            "sdvDirectness": 22,
-            "practicalImpact": 18,
-            "scale": 12,
-            "specificity": 14,
-            "novelty": 10
-          },
-          "title": "東風日産、Nissan OS 3.0搭載PHEV「NX7」を中国で発売",
-          "summary": "東風日産が中国でNX7を発売。Snapdragon 8295Pと24GBメモリで動くNissan OS 3.0、17.3インチ3K画面、55インチAR-HUD、iFLYTEKの対話型コックピットを搭載する。上位車はLiDARとMomenta R7を採用し、価格は12万9,900〜14万9,900元",
-          "publishedAt": "2026/11/27",
-          "sourcePublishedAt": "2026-11-27",
-          "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "公式発表は日付のみ。前回Daily Check成功後に初めて通常検出し、確認時刻を別記録",
-          "firstSeenAt": "2026-11-28T07:04:39+09:00",
-          "verifiedAt": "2026-11-28T07:04:39+09:00",
-          "thumbnail": "https://wieck-nissanao-production.s3.us-west-1.amazonaws.com/releaseInlineImages/e1168739875dd282a6ef7688e85831ffeba69d1d",
-          "source": {
-            "label": "Nissan Global Newsroom",
-            "url": "https://global.nissannews.com/en/releases/dongfeng-nissan-launches-the-all-new-nx7-in-china"
-          }
-        },
-        {
           "id": "openai-work-codex-resume-errors-20261201",
           "eventKey": "openai-work-codex-resume-loading-errors-2026-11-30",
           "category": "Codex",
-          "topics": [
-            "Codex Web",
-            "ChatGPT Work",
-            "Service incident"
-          ],
           "score": 82,
           "scoreBreakdown": {
             "userImpact": 31,
@@ -985,7 +986,6 @@
           "publishedAt": "2026/11/30",
           "sourcePublishedAt": "2026-11-30",
           "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "OpenAI Statusの履歴で2026年11月30日の障害と59分の継続時間を確認。表示時刻は閲覧環境で変動するため推測せず日付のみ保存",
           "firstSeenAt": "2026-12-01T07:06:16+09:00",
           "verifiedAt": "2026-12-01T07:06:16+09:00",
           "source": {
@@ -997,13 +997,6 @@
           "id": "openai-codex-free-go-access-20261202",
           "eventKey": "openai-codex-free-go-local-access-cloud-exclusion-2026-12-02",
           "category": "Codex",
-          "topics": [
-            "Codex",
-            "Free",
-            "Go",
-            "Codex Cloud",
-            "Plan availability"
-          ],
           "score": 91,
           "scoreBreakdown": {
             "userImpact": 35,
@@ -1017,15 +1010,8 @@
           "publishedAt": "2026/12/02",
           "sourcePublishedAt": "2026-12-02",
           "sourcePublishedAtPrecision": "help-center-updated-date",
-          "publicationDateNote": "OpenAI Help Centerの更新表示（実行時点で3時間前）と本文を確認し、日本時間2026年12月2日の更新として保存",
           "firstSeenAt": "2026-12-02T06:58:39+09:00",
           "verifiedAt": "2026-12-02T06:58:39+09:00",
-          "sourceUpdate": {
-            "previousEventKey": "openai-codex-auto-review-free-chatgpt-signin-2026-10-06",
-            "changeSummary": "同じHelp記事にCodexのFree・Go対応と、Codex Cloudの対象プラン・Free/Go除外が新たに明記された",
-            "evidenceUrl": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
-            "verifiedAt": "2026-12-02T06:58:39+09:00"
-          },
           "source": {
             "label": "OpenAI Help Center",
             "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
@@ -1035,12 +1021,6 @@
           "id": "claude-team-unified-chat-cowork-20261202",
           "eventKey": "anthropic-claude-team-chat-cowork-unified-default-2026-12-01",
           "category": "AI",
-          "topics": [
-            "Claude",
-            "Cowork",
-            "Team",
-            "Cloud execution"
-          ],
           "score": 86,
           "scoreBreakdown": {
             "userImpact": 32,
@@ -1054,7 +1034,6 @@
           "publishedAt": "2026/12/01",
           "sourcePublishedAt": "2026-12-01",
           "sourcePublishedAtPrecision": "official-effective-date",
-          "publicationDateNote": "Claude Help Center本文に既定有効化日として2026年12月1日を明記",
           "firstSeenAt": "2026-12-02T06:58:39+09:00",
           "verifiedAt": "2026-12-02T06:58:39+09:00",
           "source": {
@@ -1066,12 +1045,6 @@
           "id": "reach-qnx-japan-oem-adas-20261202",
           "eventKey": "reach-qnx-neusar-japanese-oem-adas-domain-production-2026-12-01",
           "category": "SDV",
-          "topics": [
-            "SDV",
-            "ADAS domain controller",
-            "QNX OS for Safety",
-            "NeuSAR OS"
-          ],
           "score": 84,
           "scoreBreakdown": {
             "sdvDirectness": 24,
@@ -1085,7 +1058,6 @@
           "publishedAt": "2026/12/01",
           "sourcePublishedAt": "2026-12-01",
           "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "Reach公式発表の公開日を確認",
           "firstSeenAt": "2026-12-02T06:58:39+09:00",
           "verifiedAt": "2026-12-02T06:58:39+09:00",
           "source": {
@@ -1097,12 +1069,6 @@
           "id": "openai-dots-plus-worldwide-20261203",
           "eventKey": "openai-dots-plus-worldwide-proactive-assistant-2026-12-02",
           "category": "AI",
-          "topics": [
-            "ChatGPT",
-            "Dots",
-            "Proactive assistant",
-            "Connectors"
-          ],
           "score": 95,
           "scoreBreakdown": {
             "userImpact": 35,
@@ -1116,7 +1082,6 @@
           "publishedAt": "2026/12/02",
           "sourcePublishedAt": "2026-12-02",
           "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "OpenAI公式発表の公開日を確認",
           "firstSeenAt": "2026-12-03T07:08:15+09:00",
           "verifiedAt": "2026-12-03T07:08:15+09:00",
           "source": {
@@ -1128,13 +1093,6 @@
           "id": "google-gemini-4-live-translate-20261203",
           "eventKey": "google-gemini-4-live-translate-realtime-voice-2026-12-02",
           "category": "AI",
-          "topics": [
-            "Gemini",
-            "Live API",
-            "Voice",
-            "Translation",
-            "Multimodal"
-          ],
           "score": 93,
           "scoreBreakdown": {
             "userImpact": 34,
@@ -1148,7 +1106,6 @@
           "publishedAt": "2026/12/02",
           "sourcePublishedAt": "2026-12-02",
           "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "Google公式ブログの公開日を確認",
           "firstSeenAt": "2026-12-03T07:08:15+09:00",
           "verifiedAt": "2026-12-03T07:08:15+09:00",
           "source": {
@@ -1160,13 +1117,6 @@
           "id": "autosar-r26-11-release-20261203",
           "eventKey": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03",
           "category": "SDV",
-          "topics": [
-            "SDV",
-            "AUTOSAR Adaptive",
-            "SecOC",
-            "CANsec",
-            "CAN XL"
-          ],
           "score": 85,
           "scoreBreakdown": {
             "sdvDirectness": 25,
@@ -1180,12 +1130,35 @@
           "publishedAt": "2026/12/03",
           "sourcePublishedAt": "2026-12-03",
           "sourcePublishedAtPrecision": "date",
-          "publicationDateNote": "AUTOSAR公式Release Eventの日付とR26-11資料を確認",
           "firstSeenAt": "2026-12-03T07:08:15+09:00",
           "verifiedAt": "2026-12-03T07:08:15+09:00",
           "source": {
             "label": "AUTOSAR",
             "url": "https://www.autosar.org/news-events/detail/release-event-r26-11"
+          }
+        },
+        {
+          "id": "google-gemini-api-mid-conversation-20261204",
+          "eventKey": "google-gemini-api-mid-conversation-instructions-2026-12-03",
+          "category": "AI",
+          "score": 76,
+          "scoreBreakdown": {
+            "userImpact": 20,
+            "novelty": 14,
+            "technicalImportance": 20,
+            "specificityAvailability": 15,
+            "industryImpact": 7
+          },
+          "title": "Gemini API、会話の途中で指示とツールを差し替え可能に",
+          "summary": "GoogleはGemini 4全モデル向けのInteractions API(v1beta)で、任意のターンにsystem_inputを追加して指示や利用可能な関数を変更できる機能を公開プレビューにした。プロンプトキャッシュを無効化せず、added_tools/removed_toolsで関数ツールを増減できる。MCPサーバーツールは現時点で対象外",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
           }
         }
       ],
@@ -1304,6 +1277,194 @@
           "source": {
             "label": "Nissan Global Newsroom",
             "url": "https://global.nissannews.com/ja-JP/releases/261201-02-j?origin=channel-NNG244"
+          }
+        },
+        {
+          "id": "google-medgemma-2-20261204",
+          "eventKey": "google-medgemma-2-open-health-model-2026-12-03",
+          "category": "AI",
+          "topics": [
+            "MedGemma 2",
+            "Gemma 4",
+            "Open model",
+            "Healthcare"
+          ],
+          "score": 68,
+          "scoreBreakdown": {
+            "userImpact": 15,
+            "novelty": 12,
+            "technicalImportance": 18,
+            "specificityAvailability": 13,
+            "industryImpact": 10
+          },
+          "title": "Google、医療向けオープンモデルMedGemma 2を公開",
+          "summary": "GoogleはGemma 4ベースの医療AI向けオープンモデルMedGemma 2を公開した。26B(MoE、推論時約4B活性)とオンデバイス向けE4Bの2サイズで、FHIR経由のカルテ参照、臨床スコア計算コード生成、PubMedや院内プロトコルの引用に対応する。Hugging Face、Ollama、llama.cppなどで利用でき、ライセンス条件は本文に記載がなくモデルカードでの確認が必要",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Google公式ブログの公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+          }
+        },
+        {
+          "id": "openai-how-we-measure-alignment-20261204",
+          "eventKey": "openai-how-we-measure-alignment-2026-12-03",
+          "category": "AI",
+          "topics": [
+            "OpenAI",
+            "Alignment",
+            "Safety evals"
+          ],
+          "score": 60,
+          "scoreBreakdown": {
+            "userImpact": 12,
+            "novelty": 10,
+            "technicalImportance": 18,
+            "specificityAvailability": 12,
+            "industryImpact": 8
+          },
+          "title": "OpenAI、アライメント測定の3手法と敵対的監査の重視方針を公開",
+          "summary": "OpenAIは既知リスク向けの静的評価、学習・展開中の挙動監視、AIエージェントによる敵対的監査の3手法でアライメントを測っていると説明した。評価を認識するモデルや希少な失敗の見逃しといった限界にも触れ、敵対的監査を安全性ケースの中核証拠にする方針を示した",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "OpenAI公式ページの公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "OpenAI",
+            "url": "https://openai.com/index/how-we-measure-alignment/"
+          }
+        },
+        {
+          "id": "nissan-elgrand-jcoty-20261204",
+          "eventKey": "nissan-elgrand-japan-car-of-the-year-2026-12-03",
+          "category": "Nissan",
+          "topics": [
+            "Elgrand",
+            "Japan Car of the Year",
+            "e-POWER",
+            "e-4ORCE"
+          ],
+          "score": 70,
+          "scoreBreakdown": {
+            "userImpact": 15,
+            "novelty": 14,
+            "technicalImportance": 10,
+            "specificityAvailability": 15,
+            "industryImpact": 16
+          },
+          "title": "日産の新型エルグランド、2026-2027日本カー・オブ・ザ・イヤーを受賞",
+          "summary": "日産は新型エルグランドが2026-2027日本カー・オブ・ザ・イヤーを受賞したと発表した。同賞は7回目で、2022-2023のサクラ以来となる。第3世代e-POWERと強化したe-4ORCE、インテリジェントダイナミックサスペンションを搭載し、7月に国内発売された",
+          "publishedAt": "2026/12/03",
+          "sourcePublishedAt": "2026-12-03",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "日産公式リリース(2026-12-03 11:20 UTC)を本文で確認",
+          "firstSeenAt": "2026-12-05T10:51:04+09:00",
+          "verifiedAt": "2026-12-05T10:51:04+09:00",
+          "source": {
+            "label": "Nissan Global Newsroom",
+            "url": "https://global.nissannews.com/en/releases/261203-01-e"
+          }
+        },
+        {
+          "id": "automotiveworld-mediatek-denso-3nm-20261205",
+          "eventKey": "automotiveworld-mediatek-denso-3nm-chip-stalls-toyota-2026-12-04",
+          "category": "SDV",
+          "topics": [
+            "MediaTek",
+            "Denso",
+            "3nm SoC",
+            "Toyota",
+            "Central compute"
+          ],
+          "score": 58,
+          "scoreBreakdown": {
+            "userImpact": 10,
+            "novelty": 12,
+            "technicalImportance": 14,
+            "specificityAvailability": 10,
+            "industryImpact": 12
+          },
+          "title": "MediaTek・Denso共同開発の3nm車載チップ、トヨタの採用未定で停滞と報道",
+          "summary": "Automotive Worldが日経報道として、MediaTekとDensoが完成させた3nm車載チップがアンカー顧客のトヨタの方針未決定で量産に進まない可能性があると伝えた。トヨタは運転支援とコックピットで別チップを好むとされ、計算アーキテクチャと内製範囲が未決のため。2028年のL2++導入計画への遅れも指摘する。公式発表ではなく二次報道",
+          "publishedAt": "2026/12/04",
+          "sourcePublishedAt": "2026-12-04",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Automotive World記事の公開日を本文で確認(原典は日経)",
+          "firstSeenAt": "2026-12-05T11:14:04+09:00",
+          "verifiedAt": "2026-12-05T11:14:04+09:00",
+          "source": {
+            "label": "Automotive World(日経報道)",
+            "url": "https://www.automotiveworld.com/news/mediatek-denso-3-nm-car-chip-stalls-as-toyota-holds-back/"
+          }
+        },
+        {
+          "id": "automotiveworld-astemo-cypremos-experion-20261205",
+          "eventKey": "astemo-cypremos-experion-sdv-alliance-mou-2026-12-04",
+          "category": "SDV",
+          "topics": [
+            "Astemo Cypremos",
+            "Experion",
+            "SDV tools",
+            "India",
+            "Cloud development"
+          ],
+          "score": 52,
+          "scoreBreakdown": {
+            "userImpact": 8,
+            "novelty": 12,
+            "technicalImportance": 14,
+            "specificityAvailability": 10,
+            "industryImpact": 8
+          },
+          "title": "Astemo Cypremos、印Experionとインド向けSDVツール開発でMoU",
+          "summary": "Astemoのソフト・クラウド部門Cypremosは、印Experion Technologiesと、自動車メーカー・サプライヤー向けSDV開発ツールをインドで開発・販売するMoUを結んだ。Cypremosは10月に公開したクラウド上でシミュレーションから検証まで行うEngineering Suiteを持つ。財務条件と時期は非公開",
+          "publishedAt": "2026/12/04",
+          "sourcePublishedAt": "2026-12-04",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T11:14:04+09:00",
+          "verifiedAt": "2026-12-05T11:14:04+09:00",
+          "source": {
+            "label": "Automotive World",
+            "url": "https://www.automotiveworld.com/news/astemo-cypremos-and-experion-sign-sdv-alliance-mou/"
+          }
+        },
+        {
+          "id": "automotiveworld-elektrobit-ces-2027-20261205",
+          "eventKey": "elektrobit-ces-2027-sdv-existing-architectures-2026-12-04",
+          "category": "SDV",
+          "topics": [
+            "Elektrobit",
+            "CES 2027",
+            "Open source",
+            "Virtual validation",
+            "COVESA VSS"
+          ],
+          "score": 46,
+          "scoreBreakdown": {
+            "userImpact": 6,
+            "novelty": 8,
+            "technicalImportance": 12,
+            "specificityAvailability": 10,
+            "industryImpact": 10
+          },
+          "title": "Elektrobit、CES 2027で既存E/E構成にSDV機能を追加するデモを予告",
+          "summary": "ElektrobitはCES 2027で、既存の電子アーキテクチャと制御ユニットを活かしてSDV機能を追加する方法を展示する。制御ユニットの再利用、量産ハード前のコックピットソフト開発、安全関連システムでのオープンソース活用などをデモする。1月6日にはCOVESAのVSSなど共通データモデルのパネルにも登壇予定。出展予告の記事",
+          "publishedAt": "2026/12/04",
+          "sourcePublishedAt": "2026-12-04",
+          "sourcePublishedAtPrecision": "date",
+          "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+          "firstSeenAt": "2026-12-05T11:14:04+09:00",
+          "verifiedAt": "2026-12-05T11:14:04+09:00",
+          "source": {
+            "label": "Automotive World",
+            "url": "https://www.automotiveworld.com/news/elektrobit-brings-open-source-vehicle-software-to-ces-2027/"
           }
         }
       ]

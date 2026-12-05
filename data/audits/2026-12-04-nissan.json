@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "checkedAt": "2026-12-05T10:51:04+09:00",
+  "collectionComplete": true,
+  "scope": "日産独自の新車、技術、リコール、生産、経営、人事、販売など。SDV関連性は必須ではない。",
+  "sourcesChecked": [
+    "https://global.nissannews.com/en/channels/news-releases",
+    "https://global.nissannews.com/ja-JP/channels/news-releases"
+  ],
+  "searches": [
+    {
+      "query": "Nissan news December 4 2026",
+      "recordedAt": "2026-12-05T10:51:04+09:00"
+    }
+  ],
+  "note": "日産公式の英語・日本語ニュース一覧を取得して確認した。米国・欧州の地域ニュースルームとリコール系ページは今回取得しておらず未確認。",
+  "candidates": [
+    {
+      "eventKey": "nissan-elgrand-japan-car-of-the-year-2026-12-03",
+      "sourceUrl": "https://global.nissannews.com/en/releases/261203-01-e",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-reference",
+      "score": 70,
+      "reason": "日産公式本文を確認。主要賞の受賞だが事業・利用者への影響は限定的で参考"
+    }
+  ]
+}

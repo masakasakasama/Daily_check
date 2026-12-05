@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-04",
+  "checkedAt": "2026-12-05T10:51:04+09:00",
+  "completedAt": "2026-12-05T10:51:04+09:00",
+  "windowStart": "2026-12-01T07:14:02+09:00",
+  "publicationWindowStart": "2026-12-03T07:14:02+09:00",
+  "publicationWindowEnd": "2026-12-04T07:00:00+09:00",
+  "collectionComplete": true,
+  "candidateCount": 11,
+  "deepScanPerformed": false,
+  "deepScanReason": null,
+  "deepScanQueries": [],
+  "anomaly": false,
+  "recoveryNote": "2026-12-05 JSTの実行でWeb検索・公式一覧・記事本文を取得して作成。12-04分は欠落日の回収で、12-04当日朝には実施していない。検索は両日の窓を対象に1回実施し、結果を日付で分類した。本文未取得の候補はbodyVerified=false。",
+  "funnels": [
+    {
+      "name": "OEM",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "software-defined vehicle OEM vehicle OS announcement December 3 4 2026",
+          "sourceUrl": "https://www.linuxfoundation.org/press/agl_sodev",
+          "sourceFamily": "OEM concept search",
+          "rawHitCount": 14,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automaker OTA software update new features December 2026",
+          "sourceUrl": "https://electrive.com/2026/11/26/bmw-to-roll-out-a-new-software-update-in-december",
+          "sourceFamily": "OEM OTA search",
+          "rawHitCount": 16,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "MarkLines SDV news listing (fixed trade media)",
+          "sourceUrl": "https://www.marklines.com/en/news/tag/258/sdv",
+          "sourceFamily": "Trade media listing",
+          "rawHitCount": 8,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 38,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Platform",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "AUTOSAR AGL COVESA Eclipse SDV SOAFEE news December 2026",
+          "sourceUrl": "https://www.autosar.org/news-events/detail/autosar-release-event-r25-11",
+          "sourceFamily": "Platform open-source search",
+          "rawHitCount": 16,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Android Automotive AAOS vehicle API release December 2026",
+          "sourceUrl": "https://source.android.com/docs/automotive/start/releases/aaos-25q4",
+          "sourceFamily": "AAOS search",
+          "rawHitCount": 18,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AUTOSAR News & Events listing",
+          "sourceUrl": "https://www.autosar.org/news-events",
+          "sourceFamily": "Fixed official",
+          "rawHitCount": 8,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Automotive Grade Linux news listing",
+          "sourceUrl": "https://www.automotivelinux.org/news/",
+          "sourceFamily": "Fixed official",
+          "rawHitCount": 6,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "COVESA news listing",
+          "sourceUrl": "https://covesa.global/news/",
+          "sourceFamily": "Fixed official",
+          "rawHitCount": 6,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 54,
+      "candidateCount": 3,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 1,
+      "pendingCount": 0
+    },
+    {
+      "name": "Tier1Semi",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "central compute zonal HPC Tier1 NXP Infineon Bosch Aumovio announcement December 2026",
+          "sourceUrl": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-COLLABORATES-WITH-QUANTA",
+          "sourceFamily": "Tier1 semi search",
+          "rawHitCount": 10,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive middleware SDV platform Elektrobit Vector Harman December 2026",
+          "sourceUrl": "https://www.vector.com/en/industries/automotive/sdv/sdv_software_platform/",
+          "sourceFamily": "Middleware search",
+          "rawHitCount": 18,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 28,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 2,
+      "duplicateCount": 0,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "CloudOS",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "virtual ECU cloud development SDV Cypremos dSPACE December 2026",
+          "sourceUrl": "https://www.dspace.com/en/inc/home/news/dspace_pressroom/press/ces-2026-dspace.cfm",
+          "sourceFamily": "Virtual ECU search",
+          "rawHitCount": 13,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle SDK CI/CD digital twin automotive software December 2026",
+          "sourceUrl": "https://www.siemens.com/pave360",
+          "sourceFamily": "Cloud toolchain search",
+          "rawHitCount": 10,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 23,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 2,
+      "duplicateCount": 0,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "RegSecurity",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "UNECE R155 R156 cybersecurity software update regulation news December 2026",
+          "sourceUrl": "https://www.vehicle-certification-agency.gov.uk/connected-and-automated-vehicles/cyber-security-and-software-updating/",
+          "sourceFamily": "UNECE R155/R156 search",
+          "rawHitCount": 17,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "connected vehicle software rule NHTSA Commerce Chinese vehicle ban vote December 2026",
+          "sourceUrl": "https://www.bis.gov/press-release/commerce-finalizes-rule-secure-connected-vehicle-supply-chains-foreign-adversary-threats",
+          "sourceFamily": "Connected vehicle regulation search",
+          "rawHitCount": 18,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 35,
+      "candidateCount": 0,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 0,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cross",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "software-defined vehicle news December 4 2026 Toyota Honda Nissan software",
+          "sourceUrl": "https://global.honda/en/newsroom/news/2026/c260831beng.html",
+          "sourceFamily": "Cross OEM search",
+          "rawHitCount": 10,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "SDV alliance MoU automotive software December 2026",
+          "sourceUrl": "https://www.vda.de/en/press/press-releases/2026/260107_Automotive-innovation-through-open-collaboration--Momentum-builds-around-open-source-software-as-a-key-driver-of-efficiency-and-success",
+          "sourceFamily": "Cross alliance search",
+          "rawHitCount": 19,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Automotive World software-defined vehicle topic listing",
+          "sourceUrl": "https://www.automotiveworld.com/topics/software-defined-vehicle/",
+          "sourceFamily": "Trade media listing",
+          "rawHitCount": 10,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 39,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 2,
+      "duplicateCount": 0,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    }
+  ],
+  "rawCandidates": [
+    {
+      "funnel": "OEM",
+      "eventKey": "mini-software-update-11-2026-expanded-digital-experience",
+      "primaryUrl": "https://newsroom.bmwgroup.com/emea/mini-expands-its-digital-experience-new-features-for-navigation-charging-comfort-and-entertainment-over-the-air-50/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "duplicate",
+      "reason": "BMW Software Update 11/2026.3と実質同一のOTAイベントで12-03監査で処理済み",
+      "duplicateOf": "bmw-software-update-11-2026-3-24-functions-2026-11-25"
+    },
+    {
+      "funnel": "OEM",
+      "eventKey": "dongfeng-nissan-nx7-iflytek-cockpit-3-2026-12-03",
+      "primaryUrl": "https://www.marklines.com/en/news/355093",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "一覧の見出しのみ確認し本文未取得。NX7は11-27発売済みで、音声コックピット機能の紹介でありSDV基盤の新規情報なし"
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03",
+      "primaryUrl": "https://www.autosar.org/news-events/detail/release-event-r26-11",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "duplicate",
+      "reason": "12-03に掲載済みのAUTOSAR R26-11公開と同一イベント",
+      "duplicateOf": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03"
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "autosar-18th-aoc-call-for-papers-extended-2026-12-01",
+      "primaryUrl": "https://www.autosar.org/news-events/detail/18th-aoc-call-for-papers-extended",
+      "publishedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "AUTOSAR公式一覧で確認。会議論文募集の期限延長のみで技術・仕様の新規情報なし"
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "agl-amm-europe-2026-hmi-cockpit-safe-rendering-sessions-2026-12-02",
+      "primaryUrl": "https://www.automotivelinux.org/blog/from-api-to-pixel-hmi-cockpit-and-safe-rendering-sessions-at-agl-amm-europe-2026/",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "late-audit-only",
+      "reason": "AGL公式本文を確認(Unified HMI v3.0、Flutter/Figmaパイプライン等のセッション紹介)。公開日が前回成功境界より前のため実firstSeenAtを保持し監査のみ",
+      "discoveredLate": true
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "infineon-tokyo-technical-event-2026-12-03",
+      "primaryUrl": "https://www.marklines.com/en/news/355237",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "一覧の見出しのみ確認し本文未取得。本文は有料ページで取得できず、SDV該当度を判定できない"
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "forvia-ces-2027-ai-automotive-technologies-2026-12-03",
+      "primaryUrl": "https://www.marklines.com/en/news/355259",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "一覧の見出しのみ確認し本文未取得。CES出展予告でSDV基盤の具体情報なし"
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "vector-axumo-software-platform-2026-12-02",
+      "primaryUrl": "https://www.marklines.com/en/news/355179",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "MarkLines記事の冒頭のみ確認(Vector AXUMO、マルチベンダー対応のモジュラーSDVプラットフォーム)。本文が有料で切れており公式一次情報を取得できず未確認。公開日も前回成功境界より前"
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "pas-virtual-development-peripheral-devices-2026-12-02",
+      "primaryUrl": "https://www.marklines.com/en/news/355147",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "一覧の見出しのみ確認し本文未取得。周辺機器の仮想開発で内容未確認、公開日も前回成功境界より前"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "us-house-chinese-car-ban-vote-2042-2026-12-03",
+      "primaryUrl": "https://www.automotiveworld.com/news/us-house-set-for-vote-on-chinese-car-ban-to-at-least-2042/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "一覧の見出しのみ確認し本文未取得。中国車排除の議会採決でSDV・車載ソフト仕様の具体情報を未確認"
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "terafab-asml-euv-delay-2026-12-03",
+      "primaryUrl": "https://www.automotiveworld.com/news/terafab-falls-behind-as-asml-delays-first-euv-delivery/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "reason": "一覧の見出しのみ確認し本文未取得。半導体製造装置の遅延でSDV該当度低い"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "checkedAt": "2026-12-05T11:14:04+09:00",
+  "collectionComplete": true,
+  "scope": "日産独自の新車、技術、リコール、生産、経営、人事、販売など。SDV関連性は必須ではない。",
+  "sourcesChecked": [
+    "https://global.nissannews.com/en/channels/news-releases",
+    "https://global.nissannews.com/ja-JP/channels/news-releases"
+  ],
+  "searches": [
+    {
+      "query": "Nissan news December 4 2026",
+      "recordedAt": "2026-12-05T11:14:04+09:00"
+    }
+  ],
+  "note": "日産公式の英語・日本語ニュース一覧を取得して確認した。米国・欧州の地域ニュースルームとリコール系ページは今回取得しておらず未確認。",
+  "candidates": []
+}

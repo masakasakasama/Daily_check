@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-04",
+  "alerts": [
+    {
+      "id": "google-gemini-api-mid-conversation-20261204",
+      "eventKey": "google-gemini-api-mid-conversation-instructions-2026-12-03",
+      "category": "AI",
+      "topics": [
+        "Gemini API",
+        "system_input",
+        "Prompt cache",
+        "Gemini 4"
+      ],
+      "score": 76,
+      "scoreBreakdown": {
+        "userImpact": 20,
+        "novelty": 14,
+        "technicalImportance": 20,
+        "specificityAvailability": 15,
+        "industryImpact": 7
+      },
+      "title": "Gemini API、会話の途中で指示とツールを差し替え可能に",
+      "summary": "GoogleはGemini 4全モデル向けのInteractions API(v1beta)で、任意のターンにsystem_inputを追加して指示や利用可能な関数を変更できる機能を公開プレビューにした。プロンプトキャッシュを無効化せず、added_tools/removed_toolsで関数ツールを増減できる。MCPサーバーツールは現時点で対象外",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Google公式ブログの公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "google-medgemma-2-20261204",
+      "eventKey": "google-medgemma-2-open-health-model-2026-12-03",
+      "category": "AI",
+      "topics": [
+        "MedGemma 2",
+        "Gemma 4",
+        "Open model",
+        "Healthcare"
+      ],
+      "score": 68,
+      "scoreBreakdown": {
+        "userImpact": 15,
+        "novelty": 12,
+        "technicalImportance": 18,
+        "specificityAvailability": 13,
+        "industryImpact": 10
+      },
+      "title": "Google、医療向けオープンモデルMedGemma 2を公開",
+      "summary": "GoogleはGemma 4ベースの医療AI向けオープンモデルMedGemma 2を公開した。26B(MoE、推論時約4B活性)とオンデバイス向けE4Bの2サイズで、FHIR経由のカルテ参照、臨床スコア計算コード生成、PubMedや院内プロトコルの引用に対応する。Hugging Face、Ollama、llama.cppなどで利用でき、ライセンス条件は本文に記載がなくモデルカードでの確認が必要",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Google公式ブログの公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      }
+    },
+    {
+      "id": "openai-how-we-measure-alignment-20261204",
+      "eventKey": "openai-how-we-measure-alignment-2026-12-03",
+      "category": "AI",
+      "topics": [
+        "OpenAI",
+        "Alignment",
+        "Safety evals"
+      ],
+      "score": 60,
+      "scoreBreakdown": {
+        "userImpact": 12,
+        "novelty": 10,
+        "technicalImportance": 18,
+        "specificityAvailability": 12,
+        "industryImpact": 8
+      },
+      "title": "OpenAI、アライメント測定の3手法と敵対的監査の重視方針を公開",
+      "summary": "OpenAIは既知リスク向けの静的評価、学習・展開中の挙動監視、AIエージェントによる敵対的監査の3手法でアライメントを測っていると説明した。評価を認識するモデルや希少な失敗の見逃しといった限界にも触れ、敵対的監査を安全性ケースの中核証拠にする方針を示した",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "OpenAI公式ページの公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-we-measure-alignment/"
+      }
+    },
+    {
+      "id": "nissan-elgrand-jcoty-20261204",
+      "eventKey": "nissan-elgrand-japan-car-of-the-year-2026-12-03",
+      "category": "Nissan",
+      "topics": [
+        "Elgrand",
+        "Japan Car of the Year",
+        "e-POWER",
+        "e-4ORCE"
+      ],
+      "score": 70,
+      "scoreBreakdown": {
+        "userImpact": 15,
+        "novelty": 14,
+        "technicalImportance": 10,
+        "specificityAvailability": 15,
+        "industryImpact": 16
+      },
+      "title": "日産の新型エルグランド、2026-2027日本カー・オブ・ザ・イヤーを受賞",
+      "summary": "日産は新型エルグランドが2026-2027日本カー・オブ・ザ・イヤーを受賞したと発表した。同賞は7回目で、2022-2023のサクラ以来となる。第3世代e-POWERと強化したe-4ORCE、インテリジェントダイナミックサスペンションを搭載し、7月に国内発売された",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式リリース(2026-12-03 11:20 UTC)を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/261203-01-e"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "update",
+      "summary": "Gemini APIの会話途中の指示変更、MedGemma 2、OpenAIのアライメント測定方針を確認",
+      "checkedAt": "2026-12-05T10:51:04+09:00",
+      "alertCount": 1,
+      "referenceCount": 2
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "clear",
+      "summary": "確認できた範囲(GitHubリリースとOpenAIヘルプ記事)で掲載対象なし。別実行の保留証跡にあるCodex関連3件は未裏取りのため掲載せず(ステータスと変更履歴は未取得)",
+      "checkedAt": "2026-12-05T10:51:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "clear",
+      "summary": "6 funnelを完了し、窓内の新規SDV掲載対象なし(重複・窓外・低関連のみ)",
+      "checkedAt": "2026-12-05T10:51:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "カナダIRCC通知と英国移民規則更新ページの範囲で変更なし(米国・豪州は取得できず未確認)",
+      "checkedAt": "2026-12-05T10:51:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "update",
+      "summary": "新型エルグランドの日本カー・オブ・ザ・イヤー受賞を公式本文で確認",
+      "checkedAt": "2026-12-05T10:51:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 1
+    }
+  ]
+}

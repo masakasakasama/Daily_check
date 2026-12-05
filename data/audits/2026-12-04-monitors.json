@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-04",
+  "checkedAt": "2026-12-05T10:51:04+09:00",
+  "windowStart": "2026-12-03T07:14:02+09:00",
+  "publicationWindowStart": "2026-12-03T07:14:02+09:00",
+  "publicationWindowEnd": "2026-12-04T07:00:00+09:00",
+  "collectionComplete": false,
+  "incompleteRoutes": [
+    "codexOfficial: OpenAIステータスと変更履歴ページは取得できず未確認",
+    "residencyOfficial: 米国USCISと豪州内務省は取得できず未確認",
+    "aiOfficial: Anthropicの12-05付の無題項目は特定できず"
+  ],
+  "routes": {
+    "codexOfficial": {
+      "status": "partial",
+      "sources": [
+        "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+        "https://github.com/openai/codex/releases"
+      ],
+      "note": "GitHubリリース(最新0.171.0、2026-11-20)とOpenAIヘルプ記事の範囲では新規リセット・制限変更の記載なし。ステータスページと変更履歴ページは取得できず未確認。"
+    },
+    "aiOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://www.anthropic.com/news",
+        "https://openai.com/news/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://blog.google/rss/"
+      ]
+    },
+    "residencyOfficial": {
+      "status": "partial",
+      "sources": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html",
+        "https://www.gov.uk/guidance/immigration-rules/updates"
+      ]
+    }
+  },
+  "rawCandidates": [
+    {
+      "monitor": "AI",
+      "eventKey": "google-gemini-api-mid-conversation-instructions-2026-12-03",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-important",
+      "score": 76,
+      "reason": "Google公式本文を確認"
+    },
+    {
+      "monitor": "AI",
+      "eventKey": "google-medgemma-2-open-health-model-2026-12-03",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-reference",
+      "score": 68,
+      "reason": "Google公式本文を確認"
+    },
+    {
+      "monitor": "AI",
+      "eventKey": "openai-how-we-measure-alignment-2026-12-03",
+      "sourceUrl": "https://openai.com/index/how-we-measure-alignment/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-reference",
+      "score": 60,
+      "reason": "OpenAI公式本文を確認"
+    },
+    {
+      "monitor": "AI",
+      "eventKey": "chatgpt-tax-checkup-us-2026-12-03",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 38,
+      "reason": "リリースノート本文を確認。米国限定の税務支援機能で掲載基準未満"
+    },
+    {
+      "monitor": "AI",
+      "eventKey": "chatgpt-edit-plugins-in-chat-2026-12-03",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "score": 32,
+      "reason": "リリースノート本文を確認。プラグイン編集UIの小更新で掲載基準未満"
+    },
+    {
+      "monitor": "AI",
+      "eventKey": "google-ai-updates-november-2026-roundup-2026-12-03",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "observedAt": "2026-12-05T10:51:04+09:00",
+      "bodyVerified": false,
+      "verified": false,
+      "decision": "excluded",
+      "score": 20,
+      "reason": "RSS見出しのみ確認。月次まとめで新規情報なし"
+    }
+  ]
+}

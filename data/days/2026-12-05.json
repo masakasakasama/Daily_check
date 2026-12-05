@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-05",
+  "alerts": [],
+  "references": [
+    {
+      "id": "automotiveworld-mediatek-denso-3nm-20261205",
+      "eventKey": "automotiveworld-mediatek-denso-3nm-chip-stalls-toyota-2026-12-04",
+      "category": "SDV",
+      "topics": [
+        "MediaTek",
+        "Denso",
+        "3nm SoC",
+        "Toyota",
+        "Central compute"
+      ],
+      "score": 58,
+      "scoreBreakdown": {
+        "userImpact": 10,
+        "novelty": 12,
+        "technicalImportance": 14,
+        "specificityAvailability": 10,
+        "industryImpact": 12
+      },
+      "title": "MediaTek・Denso共同開発の3nm車載チップ、トヨタの採用未定で停滞と報道",
+      "summary": "Automotive Worldが日経報道として、MediaTekとDensoが完成させた3nm車載チップがアンカー顧客のトヨタの方針未決定で量産に進まない可能性があると伝えた。トヨタは運転支援とコックピットで別チップを好むとされ、計算アーキテクチャと内製範囲が未決のため。2028年のL2++導入計画への遅れも指摘する。公式発表ではなく二次報道",
+      "publishedAt": "2026/12/04",
+      "sourcePublishedAt": "2026-12-04",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Automotive World記事の公開日を本文で確認(原典は日経)",
+      "firstSeenAt": "2026-12-05T11:14:04+09:00",
+      "verifiedAt": "2026-12-05T11:14:04+09:00",
+      "source": {
+        "label": "Automotive World(日経報道)",
+        "url": "https://www.automotiveworld.com/news/mediatek-denso-3-nm-car-chip-stalls-as-toyota-holds-back/"
+      }
+    },
+    {
+      "id": "automotiveworld-astemo-cypremos-experion-20261205",
+      "eventKey": "astemo-cypremos-experion-sdv-alliance-mou-2026-12-04",
+      "category": "SDV",
+      "topics": [
+        "Astemo Cypremos",
+        "Experion",
+        "SDV tools",
+        "India",
+        "Cloud development"
+      ],
+      "score": 52,
+      "scoreBreakdown": {
+        "userImpact": 8,
+        "novelty": 12,
+        "technicalImportance": 14,
+        "specificityAvailability": 10,
+        "industryImpact": 8
+      },
+      "title": "Astemo Cypremos、印Experionとインド向けSDVツール開発でMoU",
+      "summary": "Astemoのソフト・クラウド部門Cypremosは、印Experion Technologiesと、自動車メーカー・サプライヤー向けSDV開発ツールをインドで開発・販売するMoUを結んだ。Cypremosは10月に公開したクラウド上でシミュレーションから検証まで行うEngineering Suiteを持つ。財務条件と時期は非公開",
+      "publishedAt": "2026/12/04",
+      "sourcePublishedAt": "2026-12-04",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T11:14:04+09:00",
+      "verifiedAt": "2026-12-05T11:14:04+09:00",
+      "source": {
+        "label": "Automotive World",
+        "url": "https://www.automotiveworld.com/news/astemo-cypremos-and-experion-sign-sdv-alliance-mou/"
+      }
+    },
+    {
+      "id": "automotiveworld-elektrobit-ces-2027-20261205",
+      "eventKey": "elektrobit-ces-2027-sdv-existing-architectures-2026-12-04",
+      "category": "SDV",
+      "topics": [
+        "Elektrobit",
+        "CES 2027",
+        "Open source",
+        "Virtual validation",
+        "COVESA VSS"
+      ],
+      "score": 46,
+      "scoreBreakdown": {
+        "userImpact": 6,
+        "novelty": 8,
+        "technicalImportance": 12,
+        "specificityAvailability": 10,
+        "industryImpact": 10
+      },
+      "title": "Elektrobit、CES 2027で既存E/E構成にSDV機能を追加するデモを予告",
+      "summary": "ElektrobitはCES 2027で、既存の電子アーキテクチャと制御ユニットを活かしてSDV機能を追加する方法を展示する。制御ユニットの再利用、量産ハード前のコックピットソフト開発、安全関連システムでのオープンソース活用などをデモする。1月6日にはCOVESAのVSSなど共通データモデルのパネルにも登壇予定。出展予告の記事",
+      "publishedAt": "2026/12/04",
+      "sourcePublishedAt": "2026-12-04",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T11:14:04+09:00",
+      "verifiedAt": "2026-12-05T11:14:04+09:00",
+      "source": {
+        "label": "Automotive World",
+        "url": "https://www.automotiveworld.com/news/elektrobit-brings-open-source-vehicle-software-to-ces-2027/"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "clear",
+      "summary": "公式一覧(Anthropic/OpenAI/Google Blog RSS)で当日掲載対象の新規なし",
+      "checkedAt": "2026-12-05T11:14:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "clear",
+      "summary": "確認できた範囲(GitHubリリースとOpenAIヘルプ記事)で掲載対象なし。別実行の保留証跡にあるCodex関連3件は未裏取りのため掲載せず(ステータスと変更履歴は未取得)",
+      "checkedAt": "2026-12-05T11:14:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "update",
+      "summary": "6 funnelを完了し、MediaTek・Denso、Astemo Cypremos、Elektrobitの参考情報を確認",
+      "checkedAt": "2026-12-05T11:14:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 3
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "カナダIRCC通知と英国移民規則更新ページの範囲で変更なし(米国・豪州は取得できず未確認)",
+      "checkedAt": "2026-12-05T11:14:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "clear",
+      "summary": "日産公式(英語・日本語ニュース一覧)で窓内の新規リリースなし",
+      "checkedAt": "2026-12-05T11:14:04+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    }
+  ]
+}

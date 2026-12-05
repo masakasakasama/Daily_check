@@ -1,17 +1,15 @@
 {
   "schema": "split-daily-v1",
-  "lastSuccessfulAt": "2026-12-03T07:14:02+09:00",
-  "lastAudit": "data/audits/2026-12-03-sdv.json",
+  "lastSuccessfulAt": "2026-12-05T11:14:04+09:00",
+  "lastAudit": "data/audits/2026-12-05-sdv.json",
   "pendingBatch": {
     "batchId": "daily-check-2026-12-05",
     "date": "2026-12-05",
     "stagedAt": "2026-12-05T07:02:50+09:00",
     "status": "pending",
-    "reason": "Historical gap 2026-12-04 and incomplete mandatory monitoring evidence; retain for next recovery run.",
-    "lastSuccessfulAtUnchanged": "2026-12-03T07:14:02+09:00",
-    "recoveryRequired": [
-      "2026-12-04"
-    ],
+    "reason": "Codex関連3件(CLI 0.174.0、有料即時リセット購入、共有利用枠)は未裏取りのため2026-12-05/12-04に掲載せず保持。変更履歴ページの取得許可後に次回回収で確認する。",
+    "lastSuccessfulAtUnchanged": "2026-12-05T11:14:04+09:00",
+    "recoveryRequired": [],
     "completedEvidence": {
       "codexOfficial": [
         {
