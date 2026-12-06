@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-07",
+  "checkedAt": "2026-12-07T07:02:10+09:00",
+  "windowStart": "2026-12-03T11:14:04+09:00",
+  "publicationWindowStart": "2026-12-05T11:14:04+09:00",
+  "publicationWindowEnd": "2026-12-07T06:59:06+09:00",
+  "collectionComplete": true,
+  "incompleteRoutes": [],
+  "routes": {
+    "codexOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+        "https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets",
+        "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://platform.openai.com/docs/changelog",
+        "https://status.openai.com/",
+        "https://github.com/openai/codex/releases"
+      ],
+      "note": "公式Help、release notes、Developers、Status、Codexリリースを確認。掲載窓内の新規リセット・制限変更・安定版リリースなし。"
+    },
+    "codexX": {
+      "status": "complete",
+      "sources": [
+        "https://x.com/openai",
+        "https://x.com/OpenAIDevs",
+        "https://x.com/i/trending/2085265062051348934"
+      ],
+      "queries": [
+        "reset Codex",
+        "Codex limits reset",
+        "weekly reset",
+        "5 hour reset",
+        "banked reset",
+        "global reset",
+        "rate limit Codex",
+        "usage limit Codex",
+        "limits restored Codex",
+        "reset ticket Codex",
+        "Tibo reset",
+        "Codex reset today"
+      ],
+      "note": "公式関係者とコミュニティ投稿、X trendingを指定語句で検索。具体的な新規リセットを示す公式投稿または複数独立投稿は確認できず。"
+    },
+    "aiOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://openai.com/news/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://www.anthropic.com/news",
+        "https://blog.google/technology/ai/"
+      ]
+    },
+    "residencyOfficial": {
+      "status": "complete",
+      "sources": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html",
+        "https://www.gov.uk/indefinite-leave-to-remain",
+        "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/",
+        "https://immi.homeaffairs.gov.au/what-we-do/migration-program-planning-levels",
+        "https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit",
+        "https://www.uscis.gov/green-card",
+        "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence"
+      ]
+    }
+  },
+  "rawCandidates": [
+    {
+      "eventKey": "codex-paid-weekly-reset-clarification-2026-12",
+      "primaryUrl": "https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets",
+      "publishedAt": "2026-12-04",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "reason": "前回成功境界より前に公開された公式説明。過去日への通常掲載も当日への再掲載も行わず監査のみ"
+    },
+    {
+      "eventKey": "chatgpt-codex-shared-token-allowance-2026-12",
+      "primaryUrl": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "publishedAt": "2026-12-04",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "openai-plus-pro-business-shared-chatgpt-codex-token-allowance-december-2026",
+      "reason": "既掲載イベントと同じHelp Center記事番号・内容"
+    },
+    {
+      "eventKey": "chatgpt-composer-predictions-pro-2026-12-04",
+      "primaryUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-04",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "reason": "前回成功境界より前に公開されたため監査のみ"
+    },
+    {
+      "eventKey": "uscis-december-2026-adjustment-filing-charts",
+      "primaryUrl": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin",
+      "publishedAt": "2026-12-05",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "月次の申請チャート案内であり、永住資格要件そのものの変更ではない"
+    }
+  ]
+}

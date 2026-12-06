@@ -1,0 +1,620 @@
+{
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "generatedAt": "2026-12-07T07:02:10+09:00",
+  "headline": "期間内の重要更新・参考情報",
+  "counts": {
+    "important": 8,
+    "reference": 11
+  },
+  "categories": [
+    {
+      "name": "AI",
+      "summary": "重要4件・参考3件"
+    },
+    {
+      "name": "Codex",
+      "summary": "重要2件・参考0件"
+    },
+    {
+      "name": "SDV",
+      "summary": "重要2件・参考5件"
+    },
+    {
+      "name": "Permanent Residency",
+      "summary": "重要0件・参考0件"
+    },
+    {
+      "name": "Nissan",
+      "summary": "重要0件・参考4件"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "openai-work-codex-resume-errors-20261201",
+      "eventKey": "openai-work-codex-resume-loading-errors-2026-11-30",
+      "category": "Codex",
+      "topics": [
+        "Codex Web",
+        "ChatGPT Work",
+        "Service incident"
+      ],
+      "score": 82,
+      "scoreBreakdown": {
+        "userImpact": 31,
+        "novelty": 18,
+        "technicalImportance": 14,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "ChatGPT Work・Codexで会話の読み込み／再開エラー、一時障害は復旧",
+      "summary": "OpenAIはChatGPT WorkとCodex Webで会話の読み込み・再開時のエラー増加を確認し、調査開始から59分後に全影響サービスの復旧を発表した。利用枠リセットや障害補償リセットの告知は確認されていない",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "OpenAI Statusの履歴で2026年11月30日の障害と59分の継続時間を確認。表示時刻は閲覧環境で変動するため推測せず日付のみ保存",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+      }
+    },
+    {
+      "id": "openai-codex-free-go-access-20261202",
+      "eventKey": "openai-codex-free-go-local-access-cloud-exclusion-2026-12-02",
+      "category": "Codex",
+      "topics": [
+        "Codex",
+        "Free",
+        "Go",
+        "Codex Cloud",
+        "Plan availability"
+      ],
+      "score": 91,
+      "scoreBreakdown": {
+        "userImpact": 35,
+        "novelty": 19,
+        "technicalImportance": 18,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "Codex、Free・Goでも利用可能に―Cloudは対象外",
+      "summary": "OpenAIはCodexをChatGPT Free・Goを含む各プランで利用可能と明記した。一方、Codex CloudはFree・Goには含まれず、対象Plus、Pro、Business、Enterprise、Healthcare、Educationで利用できる。Plus終了後もローカル系Codexは継続できるが、Cloudタスクは使えない",
+      "publishedAt": "2026/12/02",
+      "sourcePublishedAt": "2026-12-02",
+      "sourcePublishedAtPrecision": "help-center-updated-date",
+      "publicationDateNote": "OpenAI Help Centerの更新表示（実行時点で3時間前）と本文を確認し、日本時間2026年12月2日の更新として保存",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "sourceUpdate": {
+        "previousEventKey": "openai-codex-auto-review-free-chatgpt-signin-2026-10-06",
+        "changeSummary": "同じHelp記事にCodexのFree・Go対応と、Codex Cloudの対象プラン・Free/Go除外が新たに明記された",
+        "evidenceUrl": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "verifiedAt": "2026-12-02T06:58:39+09:00"
+      },
+      "source": {
+        "label": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+      }
+    },
+    {
+      "id": "claude-team-unified-chat-cowork-20261202",
+      "eventKey": "anthropic-claude-team-chat-cowork-unified-default-2026-12-01",
+      "category": "AI",
+      "topics": [
+        "Claude",
+        "Cowork",
+        "Team",
+        "Cloud execution"
+      ],
+      "score": 86,
+      "scoreBreakdown": {
+        "userImpact": 32,
+        "novelty": 19,
+        "technicalImportance": 17,
+        "specificityAvailability": 14,
+        "industryImpact": 4
+      },
+      "title": "Claude Team、ChatとCoworkを統合―必要時に同じ会話からクラウド実行",
+      "summary": "AnthropicはTeam向けの新しい統合Claudeを12月1日に既定有効化。通常チャットからコード実行・ファイル作業が必要になると同じ会話のまま隔離クラウド環境へ移行する。別々のChat/Cowork画面は2027年2月1日に廃止予定で、Cloud code executionが無効な組織では自動有効化されない",
+      "publishedAt": "2026/12/01",
+      "sourcePublishedAt": "2026-12-01",
+      "sourcePublishedAtPrecision": "official-effective-date",
+      "publicationDateNote": "Claude Help Center本文に既定有効化日として2026年12月1日を明記",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "source": {
+        "label": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization"
+      }
+    },
+    {
+      "id": "reach-qnx-japan-oem-adas-20261202",
+      "eventKey": "reach-qnx-neusar-japanese-oem-adas-domain-production-2026-12-01",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "ADAS domain controller",
+        "QNX OS for Safety",
+        "NeuSAR OS"
+      ],
+      "score": 84,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 22,
+        "scale": 16,
+        "specificity": 13,
+        "novelty": 9
+      },
+      "title": "Reach・QNX、日本OEMのADASドメイン基盤へ採用―2027年量産",
+      "summary": "Reachは大手日本OEMのグローバル車両基盤に、NeuSAR OSとQNX OS for Safetyを統合したADASドメイン制御ソフトウェアが採用されたと発表。機能検証と技術整合を完了し、最初の車種を2027年に量産、以後展開を拡大する",
+      "publishedAt": "2026/12/01",
+      "sourcePublishedAt": "2026-12-01",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Reach公式発表の公開日を確認",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "source": {
+        "label": "Neusoft Reach",
+        "url": "https://www.reachauto.com/en/2026/12/reach-and-qnx-team-up-on-adas-domain-control-software-headed-for-2027-production/"
+      }
+    },
+    {
+      "id": "openai-dots-plus-worldwide-20261203",
+      "eventKey": "openai-dots-plus-worldwide-proactive-assistant-2026-12-02",
+      "category": "AI",
+      "topics": [
+        "ChatGPT",
+        "Dots",
+        "Proactive assistant",
+        "Connectors"
+      ],
+      "score": 95,
+      "scoreBreakdown": {
+        "userImpact": 35,
+        "novelty": 20,
+        "technicalImportance": 20,
+        "specificityAvailability": 15,
+        "industryImpact": 5
+      },
+      "title": "OpenAI Dots、Plusにも世界展開―メール・予定・Driveを使う能動支援",
+      "summary": "OpenAIはDotsをPlus、Pro、Business Standard/Premiumへ世界展開し、Enterpriseでは既定有効化した。Plusでもメール、カレンダー、Google Driveなどを参照して次の行動を提案でき、対象環境ではSlackやiMessage、RCS、CarPlayとも連携する。Dotsが使うCodex・Workは契約プランの利用枠に算入される",
+      "publishedAt": "2026/12/02",
+      "sourcePublishedAt": "2026-12-02",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "OpenAI公式発表の公開日を確認",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "verifiedAt": "2026-12-03T07:08:15+09:00",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      }
+    },
+    {
+      "id": "google-gemini-4-live-translate-20261203",
+      "eventKey": "google-gemini-4-live-translate-realtime-voice-2026-12-02",
+      "category": "AI",
+      "topics": [
+        "Gemini",
+        "Live API",
+        "Voice",
+        "Translation",
+        "Multimodal"
+      ],
+      "score": 93,
+      "scoreBreakdown": {
+        "userImpact": 34,
+        "novelty": 20,
+        "technicalImportance": 20,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "Gemini 4 Live公開―音声開始を3倍超高速化、リアルタイム翻訳も刷新",
+      "summary": "GoogleはGemini 4 LiveとGemini 4 Live Translateを公開。従来比3倍超高速な初回音声、任意の高思考モード、音声複製、映像への先回り応答を追加し、翻訳は開始時間をほぼ半減して70超の言語に対応する。Geminiアプリ、Google翻訳、Meet、AI StudioとLive APIで順次利用可能",
+      "publishedAt": "2026/12/02",
+      "sourcePublishedAt": "2026-12-02",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Google公式ブログの公開日を確認",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "verifiedAt": "2026-12-03T07:08:15+09:00",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    },
+    {
+      "id": "autosar-r26-11-release-20261203",
+      "eventKey": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "AUTOSAR Adaptive",
+        "SecOC",
+        "CANsec",
+        "CAN XL"
+      ],
+      "score": 85,
+      "scoreBreakdown": {
+        "sdvDirectness": 25,
+        "practicalImpact": 22,
+        "scale": 17,
+        "specificity": 13,
+        "novelty": 8
+      },
+      "title": "AUTOSAR R26-11公開―CAN XL向けCANsecとSecOC暗号化を追加",
+      "summary": "AUTOSARはR26-11を公開。CAN XL向けCANsec、SOME/IPメタデータ、DMAドライバー、Dynamic PNCを追加し、Adaptive PlatformではSecOCにAEADによる任意の機密性保護を導入した。従来の認証のみの構成とも後方互換を保つ",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "AUTOSAR公式Release Eventの日付とR26-11資料を確認",
+      "firstSeenAt": "2026-12-03T07:08:15+09:00",
+      "verifiedAt": "2026-12-03T07:08:15+09:00",
+      "source": {
+        "label": "AUTOSAR",
+        "url": "https://www.autosar.org/news-events/detail/release-event-r26-11"
+      }
+    },
+    {
+      "id": "google-gemini-api-mid-conversation-20261204",
+      "eventKey": "google-gemini-api-mid-conversation-instructions-2026-12-03",
+      "category": "AI",
+      "topics": [
+        "Gemini API",
+        "system_input",
+        "Prompt cache",
+        "Gemini 4"
+      ],
+      "score": 76,
+      "scoreBreakdown": {
+        "userImpact": 20,
+        "novelty": 14,
+        "technicalImportance": 20,
+        "specificityAvailability": 15,
+        "industryImpact": 7
+      },
+      "title": "Gemini API、会話の途中で指示とツールを差し替え可能に",
+      "summary": "GoogleはGemini 4全モデル向けのInteractions API(v1beta)で、任意のターンにsystem_inputを追加して指示や利用可能な関数を変更できる機能を公開プレビューにした。プロンプトキャッシュを無効化せず、added_tools/removed_toolsで関数ツールを増減できる。MCPサーバーツールは現時点で対象外",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Google公式ブログの公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "claude-unified-plugins-page-20261201",
+      "eventKey": "anthropic-claude-unified-plugins-page-team-rollout-2026-11-30",
+      "category": "AI",
+      "topics": [
+        "Claude",
+        "Plugins",
+        "Skills",
+        "Connectors"
+      ],
+      "score": 72,
+      "scoreBreakdown": {
+        "userImpact": 25,
+        "novelty": 18,
+        "technicalImportance": 10,
+        "specificityAvailability": 15,
+        "industryImpact": 4
+      },
+      "title": "Claude、プラグイン・スキル・コネクターを1つのPlugins画面へ統合",
+      "summary": "ClaudeはCustomizeをPluginsへ改称し、別々だったPlugins・Skills・Connectorsを1画面へ統合。Teamは11月30日から段階展開、Enterpriseは今後数週間で展開する。Team／EnterpriseでSkillsを無効にしている組織はClaude Desktop・Cowork・Codeタブのプラグインも停止するため、継続利用には設定確認が必要",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date-from-official-rollout",
+      "publicationDateNote": "公式Help本文にTeam展開開始日と管理設定変更の発効日として2026年11月30日を明記",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+      }
+    },
+    {
+      "id": "nissan-latin-america-ev-lineup-20261201",
+      "eventKey": "nissan-latin-america-primera-arizon-electrified-lineup-2026-11-30",
+      "category": "Nissan",
+      "topics": [
+        "Electric vehicles",
+        "Latin America",
+        "Product strategy"
+      ],
+      "score": 62,
+      "title": "日産、中南米へ電動車「Primera」「Arizon」を2027年投入",
+      "summary": "日産は中南米向けに、ミッドサイズセダンPrimeraとファミリーSUV Arizonの2電動モデルを2027年に投入すると発表した。中国を開発・輸出拠点として活用し、2027年までに電動技術3種・新型6車種で地域ラインアップを刷新する計画の一環",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models?origin=channel-NNG244"
+      }
+    },
+    {
+      "id": "agl-amm-europe-sodev-architecture-20261201",
+      "eventKey": "agl-amm-europe-2026-sodev-virtualization-safety-recap-2026-11-30",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "AGL SoDeV",
+        "Virtualization",
+        "Functional safety"
+      ],
+      "score": 55,
+      "scoreBreakdown": {
+        "sdvDirectness": 22,
+        "practicalImpact": 13,
+        "scale": 7,
+        "specificity": 8,
+        "novelty": 5
+      },
+      "title": "AGL、SoDeVの仮想化・機能安全・動的ワークロード実装を公開",
+      "summary": "Automotive Grade LinuxはAMM Europe 2026の実装セッションを公開。SoDeVのR-Car V4HからRaspberry Pi 5への移植手順、ELISA機能安全、Eclipse Ankaiosによる動的ワークロード管理、Xenの安全認証対応、VirtIO・Unified HMI・参照基盤のロードマップを整理した",
+      "publishedAt": "2026/11/30",
+      "sourcePublishedAt": "2026-11-30",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "AGL公式ブログの公開日を確認",
+      "firstSeenAt": "2026-12-01T07:06:16+09:00",
+      "verifiedAt": "2026-12-01T07:06:16+09:00",
+      "source": {
+        "label": "Automotive Grade Linux",
+        "url": "https://www.automotivelinux.org/blog/virtualization-safety-and-sodev-five-sessions-redefining-automotive-platform-architecture-at-agl-amm-europe-2026/"
+      }
+    },
+    {
+      "id": "nissan-tama-autonomous-mobility-20261202",
+      "eventKey": "nissan-tama-autonomous-mobility-pilot-2026-12-01",
+      "category": "Nissan",
+      "topics": [
+        "SDV",
+        "Autonomous mobility",
+        "On-demand service",
+        "Tokyo"
+      ],
+      "score": 60,
+      "scoreBreakdown": {
+        "sdvDirectness": 14,
+        "practicalImpact": 16,
+        "scale": 9,
+        "specificity": 13,
+        "novelty": 8
+      },
+      "title": "日産、多摩市で自動運転オンデマンド実証―都民400人を募集",
+      "summary": "日産は東京都・多摩市・京王自動車などと、セレナベースの自動運転車3台を使うオンデマンド実証を発表。2027年2月2〜26日に14乗降地点で運行し、安全性・利便性・地域需要を約400人の一般モニターで検証する。車両はセーフティドライバー同乗のSAEレベル2相当",
+      "publishedAt": "2026/12/01",
+      "sourcePublishedAt": "2026-12-01",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+      "firstSeenAt": "2026-12-02T06:58:39+09:00",
+      "verifiedAt": "2026-12-02T06:58:39+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/ja-JP/releases/261201-02-j?origin=channel-NNG244"
+      }
+    },
+    {
+      "id": "google-medgemma-2-20261204",
+      "eventKey": "google-medgemma-2-open-health-model-2026-12-03",
+      "category": "AI",
+      "topics": [
+        "MedGemma 2",
+        "Gemma 4",
+        "Open model",
+        "Healthcare"
+      ],
+      "score": 68,
+      "scoreBreakdown": {
+        "userImpact": 15,
+        "novelty": 12,
+        "technicalImportance": 18,
+        "specificityAvailability": 13,
+        "industryImpact": 10
+      },
+      "title": "Google、医療向けオープンモデルMedGemma 2を公開",
+      "summary": "GoogleはGemma 4ベースの医療AI向けオープンモデルMedGemma 2を公開した。26B(MoE、推論時約4B活性)とオンデバイス向けE4Bの2サイズで、FHIR経由のカルテ参照、臨床スコア計算コード生成、PubMedや院内プロトコルの引用に対応する。Hugging Face、Ollama、llama.cppなどで利用でき、ライセンス条件は本文に記載がなくモデルカードでの確認が必要",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Google公式ブログの公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      }
+    },
+    {
+      "id": "openai-how-we-measure-alignment-20261204",
+      "eventKey": "openai-how-we-measure-alignment-2026-12-03",
+      "category": "AI",
+      "topics": [
+        "OpenAI",
+        "Alignment",
+        "Safety evals"
+      ],
+      "score": 60,
+      "scoreBreakdown": {
+        "userImpact": 12,
+        "novelty": 10,
+        "technicalImportance": 18,
+        "specificityAvailability": 12,
+        "industryImpact": 8
+      },
+      "title": "OpenAI、アライメント測定の3手法と敵対的監査の重視方針を公開",
+      "summary": "OpenAIは既知リスク向けの静的評価、学習・展開中の挙動監視、AIエージェントによる敵対的監査の3手法でアライメントを測っていると説明した。評価を認識するモデルや希少な失敗の見逃しといった限界にも触れ、敵対的監査を安全性ケースの中核証拠にする方針を示した",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "OpenAI公式ページの公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-we-measure-alignment/"
+      }
+    },
+    {
+      "id": "nissan-elgrand-jcoty-20261204",
+      "eventKey": "nissan-elgrand-japan-car-of-the-year-2026-12-03",
+      "category": "Nissan",
+      "topics": [
+        "Elgrand",
+        "Japan Car of the Year",
+        "e-POWER",
+        "e-4ORCE"
+      ],
+      "score": 70,
+      "scoreBreakdown": {
+        "userImpact": 15,
+        "novelty": 14,
+        "technicalImportance": 10,
+        "specificityAvailability": 15,
+        "industryImpact": 16
+      },
+      "title": "日産の新型エルグランド、2026-2027日本カー・オブ・ザ・イヤーを受賞",
+      "summary": "日産は新型エルグランドが2026-2027日本カー・オブ・ザ・イヤーを受賞したと発表した。同賞は7回目で、2022-2023のサクラ以来となる。第3世代e-POWERと強化したe-4ORCE、インテリジェントダイナミックサスペンションを搭載し、7月に国内発売された",
+      "publishedAt": "2026/12/03",
+      "sourcePublishedAt": "2026-12-03",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式リリース(2026-12-03 11:20 UTC)を本文で確認",
+      "firstSeenAt": "2026-12-05T10:51:04+09:00",
+      "verifiedAt": "2026-12-05T10:51:04+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/261203-01-e"
+      }
+    },
+    {
+      "id": "automotiveworld-mediatek-denso-3nm-20261205",
+      "eventKey": "automotiveworld-mediatek-denso-3nm-chip-stalls-toyota-2026-12-04",
+      "category": "SDV",
+      "topics": [
+        "MediaTek",
+        "Denso",
+        "3nm SoC",
+        "Toyota",
+        "Central compute"
+      ],
+      "score": 58,
+      "scoreBreakdown": {
+        "userImpact": 10,
+        "novelty": 12,
+        "technicalImportance": 14,
+        "specificityAvailability": 10,
+        "industryImpact": 12
+      },
+      "title": "MediaTek・Denso共同開発の3nm車載チップ、トヨタの採用未定で停滞と報道",
+      "summary": "Automotive Worldが日経報道として、MediaTekとDensoが完成させた3nm車載チップがアンカー顧客のトヨタの方針未決定で量産に進まない可能性があると伝えた。トヨタは運転支援とコックピットで別チップを好むとされ、計算アーキテクチャと内製範囲が未決のため。2028年のL2++導入計画への遅れも指摘する。公式発表ではなく二次報道",
+      "publishedAt": "2026/12/04",
+      "sourcePublishedAt": "2026-12-04",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Automotive World記事の公開日を本文で確認(原典は日経)",
+      "firstSeenAt": "2026-12-05T11:14:04+09:00",
+      "verifiedAt": "2026-12-05T11:14:04+09:00",
+      "source": {
+        "label": "Automotive World(日経報道)",
+        "url": "https://www.automotiveworld.com/news/mediatek-denso-3-nm-car-chip-stalls-as-toyota-holds-back/"
+      }
+    },
+    {
+      "id": "automotiveworld-astemo-cypremos-experion-20261205",
+      "eventKey": "astemo-cypremos-experion-sdv-alliance-mou-2026-12-04",
+      "category": "SDV",
+      "topics": [
+        "Astemo Cypremos",
+        "Experion",
+        "SDV tools",
+        "India",
+        "Cloud development"
+      ],
+      "score": 52,
+      "scoreBreakdown": {
+        "userImpact": 8,
+        "novelty": 12,
+        "technicalImportance": 14,
+        "specificityAvailability": 10,
+        "industryImpact": 8
+      },
+      "title": "Astemo Cypremos、印Experionとインド向けSDVツール開発でMoU",
+      "summary": "Astemoのソフト・クラウド部門Cypremosは、印Experion Technologiesと、自動車メーカー・サプライヤー向けSDV開発ツールをインドで開発・販売するMoUを結んだ。Cypremosは10月に公開したクラウド上でシミュレーションから検証まで行うEngineering Suiteを持つ。財務条件と時期は非公開",
+      "publishedAt": "2026/12/04",
+      "sourcePublishedAt": "2026-12-04",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T11:14:04+09:00",
+      "verifiedAt": "2026-12-05T11:14:04+09:00",
+      "source": {
+        "label": "Automotive World",
+        "url": "https://www.automotiveworld.com/news/astemo-cypremos-and-experion-sign-sdv-alliance-mou/"
+      }
+    },
+    {
+      "id": "automotiveworld-elektrobit-ces-2027-20261205",
+      "eventKey": "elektrobit-ces-2027-sdv-existing-architectures-2026-12-04",
+      "category": "SDV",
+      "topics": [
+        "Elektrobit",
+        "CES 2027",
+        "Open source",
+        "Virtual validation",
+        "COVESA VSS"
+      ],
+      "score": 46,
+      "scoreBreakdown": {
+        "userImpact": 6,
+        "novelty": 8,
+        "technicalImportance": 12,
+        "specificityAvailability": 10,
+        "industryImpact": 10
+      },
+      "title": "Elektrobit、CES 2027で既存E/E構成にSDV機能を追加するデモを予告",
+      "summary": "ElektrobitはCES 2027で、既存の電子アーキテクチャと制御ユニットを活かしてSDV機能を追加する方法を展示する。制御ユニットの再利用、量産ハード前のコックピットソフト開発、安全関連システムでのオープンソース活用などをデモする。1月6日にはCOVESAのVSSなど共通データモデルのパネルにも登壇予定。出展予告の記事",
+      "publishedAt": "2026/12/04",
+      "sourcePublishedAt": "2026-12-04",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Automotive World記事の公開日を本文で確認",
+      "firstSeenAt": "2026-12-05T11:14:04+09:00",
+      "verifiedAt": "2026-12-05T11:14:04+09:00",
+      "source": {
+        "label": "Automotive World",
+        "url": "https://www.automotiveworld.com/news/elektrobit-brings-open-source-vehicle-software-to-ces-2027/"
+      }
+    },
+    {
+      "id": "nissan-formula-e-gen4-livery-20261206",
+      "eventKey": "nissan-formula-e-gen4-livery-nismo-festival-2026-12-06",
+      "category": "Nissan",
+      "topics": [
+        "Formula E",
+        "GEN4",
+        "Electrification"
+      ],
+      "score": 57,
+      "title": "日産フォーミュラE、ファン投票で選んだGEN4リバリーを公開",
+      "summary": "日産フォーミュラEチームはNISMO Festivalで、世界のファン投票により決定したGEN4マシンの新リバリーを公開した。GEN4はレース時450kW、アタックモード時600kW、最大700kWの回生と常時四輪駆動を備え、2027年1月16日の開幕戦から投入される。",
+      "publishedAt": "2026/12/06",
+      "sourcePublishedAt": "2026-12-06",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルーム本文の公開日を確認",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "verifiedAt": "2026-12-07T07:02:10+09:00",
+      "discoveredLate": true,
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/fans-unveil-nissan-formula-e-teams-gen4-livery-at-nismo-festival"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "recoveredAt": "2026-12-07T07:02:10+09:00",
+  "runStartedAt": "2026-12-07T06:59:06+09:00",
+  "previousBatchId": "daily-check-2026-12-05",
+  "originalRecordPreserved": true,
+  "results": [
+    {
+      "eventKey": "codex-paid-weekly-reset-clarification-2026-12",
+      "verified": true,
+      "sourceUrl": "https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets",
+      "disposition": "late-audit-only"
+    },
+    {
+      "eventKey": "chatgpt-codex-shared-token-allowance-2026-12",
+      "verified": true,
+      "sourceUrl": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "disposition": "duplicate-existing-event"
+    },
+    {
+      "route": "codexX",
+      "verifiedAt": "2026-12-07T07:02:10+09:00",
+      "disposition": "searched-no-new-event"
+    },
+    {
+      "route": "sdvSixFunnels",
+      "verifiedAt": "2026-12-07T07:02:10+09:00",
+      "disposition": "completed-with-deep-scan"
+    },
+    {
+      "route": "nissanRegional",
+      "verifiedAt": "2026-12-07T07:02:10+09:00",
+      "disposition": "completed-one-historical-reference"
+    }
+  ]
+}

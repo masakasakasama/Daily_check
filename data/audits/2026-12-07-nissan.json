@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "checkedAt": "2026-12-07T07:02:10+09:00",
+  "collectionComplete": true,
+  "scope": "日産独自の新車、技術、リコール、生産、経営、人事、販売など。SDV関連性は必須ではない。",
+  "sourcesChecked": [
+    "https://global.nissannews.com/en/channels/news-releases",
+    "https://global.nissannews.com/ja-JP/channels/news-releases",
+    "https://usa.nissannews.com/en-US/",
+    "https://europe.nissannews.com/en-GB/"
+  ],
+  "searches": [
+    {
+      "query": "site:global.nissannews.com Nissan December 5 2026 December 6 2026",
+      "recordedAt": "2026-12-07T07:02:10+09:00"
+    },
+    {
+      "query": "Nissan new vehicle technology recall production management sales December 6 2026",
+      "recordedAt": "2026-12-07T07:02:10+09:00"
+    },
+    {
+      "query": "日産 新車 技術 リコール 生産 経営 人事 販売 2026年12月6日",
+      "recordedAt": "2026-12-07T07:02:10+09:00"
+    }
+  ],
+  "candidates": [
+    {
+      "eventKey": "nissan-formula-e-gen4-livery-nismo-festival-2026-12-06",
+      "sourceUrl": "https://global.nissannews.com/en/releases/fans-unveil-nissan-formula-e-teams-gen4-livery-at-nismo-festival",
+      "publishedAt": "2026-12-06",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "decision": "historical-recovery-only",
+      "reason": "前日の復旧記事であり当日へ再掲載しない"
+    }
+  ]
+}

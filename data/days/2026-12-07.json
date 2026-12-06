@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "alerts": [],
+  "references": [],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "clear",
+      "summary": "OpenAI、Anthropic、Googleの公式更新を確認し、掲載窓内の新規記事なし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "clear",
+      "summary": "公式Help・release notes・Developers・Status・Codex公式ページとX経路を確認し、掲載窓内の新規イベントなし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "clear",
+      "summary": "6 funnelと追加Deep Scanを完了し、掲載条件を満たす新規SDV情報なし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "カナダ、英国、ニュージーランド、豪州、ドイツ、米国、シンガポールの公式情報を確認し、掲載対象の新規変更なし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "clear",
+      "summary": "日産公式各地域ニュースと信頼できる報道を確認し、掲載窓内の新規記事なし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    }
+  ]
+}

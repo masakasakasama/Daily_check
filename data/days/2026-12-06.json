@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "alerts": [],
+  "references": [
+    {
+      "id": "nissan-formula-e-gen4-livery-20261206",
+      "eventKey": "nissan-formula-e-gen4-livery-nismo-festival-2026-12-06",
+      "category": "Nissan",
+      "topics": [
+        "Formula E",
+        "GEN4",
+        "Electrification"
+      ],
+      "score": 57,
+      "title": "日産フォーミュラE、ファン投票で選んだGEN4リバリーを公開",
+      "summary": "日産フォーミュラEチームはNISMO Festivalで、世界のファン投票により決定したGEN4マシンの新リバリーを公開した。GEN4はレース時450kW、アタックモード時600kW、最大700kWの回生と常時四輪駆動を備え、2027年1月16日の開幕戦から投入される。",
+      "publishedAt": "2026/12/06",
+      "sourcePublishedAt": "2026-12-06",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルーム本文の公開日を確認",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "verifiedAt": "2026-12-07T07:02:10+09:00",
+      "discoveredLate": true,
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/en/releases/fans-unveil-nissan-formula-e-teams-gen4-livery-at-nismo-festival"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "clear",
+      "summary": "OpenAI、Anthropic、Googleの公式更新を確認し、掲載窓内の新規記事なし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "clear",
+      "summary": "公式Help・release notes・Developers・Status・Codex公式ページとX経路を確認し、掲載窓内の新規イベントなし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "clear",
+      "summary": "6 funnelと追加Deep Scanを完了し、掲載条件を満たす新規SDV情報なし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "カナダ、英国、ニュージーランド、豪州、ドイツ、米国、シンガポールの公式情報を確認し、掲載対象の新規変更なし",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "update",
+      "summary": "日産公式でGEN4フォーミュラE車両の新リバリー公開を確認",
+      "checkedAt": "2026-12-07T07:02:10+09:00",
+      "alertCount": 0,
+      "referenceCount": 1
+    }
+  ],
+  "recovery": {
+    "mode": "verified-historical-recovery",
+    "completed": true,
+    "completedAt": "2026-12-07T07:02:10+09:00",
+    "articles": [
+      {
+        "eventKey": "nissan-formula-e-gen4-livery-nismo-festival-2026-12-06",
+        "verified": true,
+        "sourceUrl": "https://global.nissannews.com/en/releases/fans-unveil-nissan-formula-e-teams-gen4-livery-at-nismo-festival"
+      }
+    ]
+  }
+}

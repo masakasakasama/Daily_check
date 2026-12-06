@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-06",
+  "checkedAt": "2026-12-07T07:02:10+09:00",
+  "completedAt": "2026-12-07T07:02:10+09:00",
+  "windowStart": "2026-12-03T11:14:04+09:00",
+  "publicationWindowStart": "2026-12-05T11:14:04+09:00",
+  "publicationWindowEnd": "2026-12-07T06:59:06+09:00",
+  "collectionComplete": true,
+  "candidateCount": 12,
+  "deepScanPerformed": false,
+  "deepScanReason": null,
+  "deepScanQueries": [],
+  "anomaly": false,
+  "funnels": [
+    {
+      "name": "OEM",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "OEM vehicle OS E/E architecture central compute zonal controller OTA December 5 2026 December 6 2026 official",
+          "sourceUrl": "https://global.honda/en/newsroom/",
+          "sourceFamily": "OEM official patrol",
+          "rawHitCount": 12,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:global.toyota/en/newsroom OR site:group.mercedes-benz.com OR site:bmwgroup.com vehicle software OTA December 2026",
+          "sourceUrl": "https://woven.toyota/en/news/arene-expands-to-sequoia-and-tundra",
+          "sourceFamily": "OEM vehicle software search",
+          "rawHitCount": 14,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:global.honda/en/newsroom software vehicle connected December 2026",
+          "sourceUrl": "https://global.honda/en/newsroom/news/2026/c260831beng.html",
+          "sourceFamily": "OEM connected vehicle search",
+          "rawHitCount": 9,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:global.nissannews.com December 5 2026 December 6 2026 Nissan",
+          "sourceUrl": "https://global.nissannews.com/en/releases/fans-unveil-nissan-formula-e-teams-gen4-livery-at-nismo-festival",
+          "sourceFamily": "Nissan official patrol",
+          "rawHitCount": 10,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 45,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Platform",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "AUTOSAR Adaptive SOAFEE Eclipse SDV COVESA official December 6 2026",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Platform ecosystem search",
+          "rawHitCount": 15,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AAOS vehicle API SDK automotive middleware hypervisor December 2026 official",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv/integration-guides",
+          "sourceFamily": "AAOS official search",
+          "rawHitCount": 18,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AUTOSAR COVESA SOAFEE Eclipse S-CORE release December 6 2026",
+          "sourceUrl": "https://eclipse.dev/score/",
+          "sourceFamily": "Open-source platform search",
+          "rawHitCount": 12,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "QNX automotive hypervisor vehicle OS December 6 2026",
+          "sourceUrl": "https://qnx.software/en/press-release",
+          "sourceFamily": "QNX official patrol",
+          "rawHitCount": 11,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 56,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Tier1Semi",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "automotive Tier1 central compute HPC zonal ECU December 6 2026",
+          "sourceUrl": "https://www.infineon.com/press-release/2026/infpr202611-023",
+          "sourceFamily": "Tier1 compute search",
+          "rawHitCount": 13,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle semiconductor automotive Ethernet cockpit software December 2026 official",
+          "sourceUrl": "https://www.microchip.com/en-us/about/news-releases/products/microchip-introduces-advanced-scalable-self-managed-automotive-ethernet-switch-families",
+          "sourceFamily": "Semiconductor official search",
+          "rawHitCount": 16,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "central compute zonal controller automotive Ethernet news December 6 2026",
+          "sourceUrl": "https://www.nxp.com/applications/CENTRAL-COMPUTE",
+          "sourceFamily": "Zonal architecture search",
+          "rawHitCount": 14,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive middleware SDV Tier1 December 6 2026 Bosch Continental Aumovio",
+          "sourceUrl": "https://www.aumovio.com/en/company/press/press-releases/20261119-rcnet.html",
+          "sourceFamily": "Tier1 middleware search",
+          "rawHitCount": 10,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 53,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 2,
+      "duplicateCount": 0,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "CloudOS",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "virtual ECU SIL HIL automotive CI/CD December 6 2026 official",
+          "sourceUrl": "https://learn.microsoft.com/en-us/industry/mobility/architecture/software-defined-vehicle-reference-architecture-content",
+          "sourceFamily": "Virtual ECU search",
+          "rawHitCount": 15,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive cloud development platform vehicle software December 2026 AWS Microsoft official",
+          "sourceUrl": "https://aws.amazon.com/automotive/software-defined-vehicle/",
+          "sourceFamily": "Cloud platform official patrol",
+          "rawHitCount": 18,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AAOS SDV virtual machine middleware December 6 2026",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv/sdv-system-architecture",
+          "sourceFamily": "Cloud OS search",
+          "rawHitCount": 12,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive virtual ECU SIL HIL CI CD news December 6 2026",
+          "sourceUrl": "https://www.asam.net/program-7/practical-guidelines-for-virtual-ecu-integration-and-sil-workflow-alignment-with-oem-and-suppliers/",
+          "sourceFamily": "Toolchain cross search",
+          "rawHitCount": 11,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 56,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "RegSecurity",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "UNECE R155 R156 ISO 21434 ISO 24089 December 2026 official",
+          "sourceUrl": "https://www.vehicle-certification-agency.gov.uk/connected-and-automated-vehicles/cyber-security-and-software-updating/",
+          "sourceFamily": "Regulation official patrol",
+          "rawHitCount": 17,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle cybersecurity software update regulation connected vehicle December 6 2026",
+          "sourceUrl": "https://eur-lex.europa.eu/eli/reg_del/2026/699/oj",
+          "sourceFamily": "Connected vehicle regulation search",
+          "rawHitCount": 13,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive cybersecurity OTA software updates December 6 2026",
+          "sourceUrl": "https://source.android.com/docs/security/bulletin/aaos",
+          "sourceFamily": "Automotive security search",
+          "rawHitCount": 16,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "ISO 24089 vehicle software update engineering December 2026",
+          "sourceUrl": "https://www.iso.org/standard/77796.html",
+          "sourceFamily": "ISO official patrol",
+          "rawHitCount": 8,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 54,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 1,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cross",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "vehicle OS middleware hypervisor automotive Ethernet cockpit SDV December 5 2026 December 6 2026",
+          "sourceUrl": "https://sdvatlas.com/news/",
+          "sourceFamily": "Cross technology search",
+          "rawHitCount": 19,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "software defined vehicle news December 6 2026 OEM",
+          "sourceUrl": "https://sdvsector.com/archive/2026/12",
+          "sourceFamily": "Cross news search",
+          "rawHitCount": 18,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "software defined vehicle development platform Cross ecosystem December 6 2026",
+          "sourceUrl": "https://www.linuxfoundation.org/press/agl_sodev",
+          "sourceFamily": "Cross ecosystem search",
+          "rawHitCount": 15,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "Nissan Honda vehicle OS zonal OTA December 6 2026",
+          "sourceUrl": "https://global.honda/en/newsroom/news/2026/c260831beng.html",
+          "sourceFamily": "Cross OEM search",
+          "rawHitCount": 14,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 66,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    }
+  ],
+  "rawCandidates": [
+    {
+      "funnel": "OEM",
+      "eventKey": "nissan-formula-e-gen4-livery-nismo-festival-2026-12-06",
+      "primaryUrl": "https://global.nissannews.com/en/releases/fans-unveil-nissan-formula-e-teams-gen4-livery-at-nismo-festival",
+      "publishedAt": "2026-12-06",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "本文確認済み。新規リバリーと競技車両仕様の発表で、SDV基盤・車載ソフトウェアの具体的変更ではないため日産カテゴリのみで扱う",
+      "score": 32,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 5
+      }
+    },
+    {
+      "funnel": "OEM",
+      "eventKey": "bmw-software-update-11-2026-3-24-functions-2026-11-25",
+      "primaryUrl": "https://electrive.com/2026/11/26/bmw-to-roll-out-a-new-software-update-in-december",
+      "publishedAt": "2026-11-26",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "既掲載のBMW Software Update 11/2026.3と同一イベント",
+      "duplicateOf": "bmw-software-update-11-2026-3-24-functions-2026-11-25",
+      "score": 33,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 6
+      }
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03",
+      "primaryUrl": "https://www.autosar.org/news-events/detail/release-event-r26-11",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "2026-12-03の日別データで既掲載済み",
+      "duplicateOf": "autosar-r26-11-cansec-secoc-encryption-release-2026-12-03",
+      "score": 34,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 7
+      }
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "eclipse-score-1-0-target-december-2026",
+      "primaryUrl": "https://eclipse.dev/score/",
+      "publishedAt": "2026-11-20",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "本文で確認できるのは1.0の目標時期で、12月6日時点の正式リリースは確認できない",
+      "score": 35,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 8
+      }
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "microchip-automotive-ethernet-switches-2026-11-17",
+      "primaryUrl": "https://www.microchip.com/en-us/about/news-releases/products/microchip-introduces-advanced-scalable-self-managed-automotive-ethernet-switch-families",
+      "publishedAt": "2026-11-17",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "公式本文確認済みだが収集窓外の既知発表で、当日新規性がない",
+      "score": 36,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 9
+      }
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "infineon-qualcomm-central-compute-2026-11-02",
+      "primaryUrl": "https://www.infineon.com/press-release/2026/infpr202611-023",
+      "publishedAt": "2026-11-02",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "公式本文確認済みだが収集窓外の既知発表で、当日新規性がない",
+      "score": 37,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 10
+      }
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "google-aaos-sdv-platform-2026-03",
+      "primaryUrl": "https://source.android.com/docs/automotive/sdv/sdv-system-architecture",
+      "publishedAt": "2026-03-24",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "既存監査に記録済みのAAOS SDVプラットフォーム情報",
+      "duplicateOf": "google-aaos-sdv-platform-2026-03",
+      "score": 32,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 5
+      }
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "microsoft-sdv-devops-reference-architecture",
+      "primaryUrl": "https://learn.microsoft.com/en-us/industry/mobility/architecture/software-defined-vehicle-reference-architecture-content",
+      "publishedAt": "2026-02-01",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "参照アーキテクチャ本文は確認できるが、掲載窓内の新規変更を確認できない",
+      "score": 33,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 6
+      }
+    },
+    {
+      "funnel": "RegSecurity",
+      "eventKey": "automotive-cybersecurity-r155-r156-reference",
+      "primaryUrl": "https://www.vehicle-certification-agency.gov.uk/connected-and-automated-vehicles/cyber-security-and-software-updating/",
+      "publishedAt": "2026-05-22",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "既存監査に記録済みのR155/R156参照情報",
+      "duplicateOf": "automotive-cybersecurity-r155-r156-reference",
+      "score": 34,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 7
+      }
+    },
+    {
+      "funnel": "RegSecurity",
+      "eventKey": "iso-24089-software-update-engineering-2023",
+      "primaryUrl": "https://www.iso.org/standard/77796.html",
+      "publishedAt": "2023-01-01",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "excluded",
+      "reason": "規格本文の基礎情報であり掲載窓内の改訂ではない",
+      "score": 35,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 8
+      }
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "sdv-sector-mini-ota-december-2026",
+      "primaryUrl": "https://sdvsector.com/archive/2026/12",
+      "publishedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "既掲載のMINI/BMW OTA更新と同一イベント",
+      "duplicateOf": "sdv-sector-mini-ota-december-2026",
+      "score": 36,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 9
+      }
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "sdv-atlas-autosar-r26-11",
+      "primaryUrl": "https://sdvatlas.com/news/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-07T07:02:10+09:00",
+      "observedAt": "2026-12-07T07:02:10+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "reason": "既掲載のAUTOSAR R26-11と同一イベント",
+      "duplicateOf": "sdv-atlas-autosar-r26-11",
+      "score": 37,
+      "scoreBreakdown": {
+        "sdvDirectness": 8,
+        "practicalImpact": 7,
+        "scale": 6,
+        "specificity": 6,
+        "novelty": 10
+      }
+    }
+  ]
+}
