@@ -1,27 +1,7 @@
 {
   "schema": "split-daily-v1",
-  "lastSuccessfulAt": "2026-12-05T11:14:04+09:00",
-  "lastAudit": "data/audits/2026-12-05-sdv.json",
-  "pendingBatch": {
-    "batchId": "daily-check-2026-12-07",
-    "date": "2026-12-07",
-    "stagedAt": "2026-12-07T07:02:10+09:00",
-    "status": "staged",
-    "runStartedAt": "2026-12-07T06:59:06+09:00",
-    "previousPendingRecovery": "data/recovery/2026-12-07-pending-batch-recovery.json",
-    "files": [
-      "data/days/2026-12-06.json",
-      "data/days/2026-12-07.json",
-      "data/audits/2026-12-06-sdv.json",
-      "data/audits/2026-12-07-sdv.json",
-      "data/audits/2026-12-06-monitors.json",
-      "data/audits/2026-12-07-monitors.json",
-      "data/audits/2026-12-06-nissan.json",
-      "data/audits/2026-12-07-nissan.json",
-      "data/weeks/2026-12-06.json",
-      "data/weeks/2026-12-07.json",
-      "data/index.json"
-    ]
-  },
+  "lastSuccessfulAt": "2026-12-07T07:07:13+09:00",
+  "lastAudit": "data/audits/2026-12-07-sdv.json",
+  "pendingBatch": null,
   "coverageWatermarkNote": "Last successful boundary is the verified completion time; the next collection starts 48 hours before it for audit overlap."
 }
