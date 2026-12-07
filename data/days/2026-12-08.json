@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-08",
+  "alerts": [
+    {
+      "id": "openai-codex-cloud-task-errors-resolved-20261208",
+      "eventKey": "openai-codex-cloud-start-resume-errors-resolved-2026-12-08",
+      "category": "Codex",
+      "topics": [
+        "Codex Cloud",
+        "Service incident",
+        "Task start",
+        "Task resume"
+      ],
+      "score": 82,
+      "scoreBreakdown": {
+        "userImpact": 33,
+        "novelty": 18,
+        "technicalImportance": 14,
+        "specificityAvailability": 13,
+        "industryImpact": 4
+      },
+      "title": "Codex Cloud、タスク開始・再開時の断続エラーが復旧",
+      "summary": "OpenAIはCodex Cloudでタスクの開始・再開時に断続的なエラーが発生していた障害を復旧済みとした。監視移行後も再発低減策を進め、12月8日2時38分（日本時間）に全影響サービスの正常化を確認した。利用枠の補償リセットや追加クレジットの告知は確認されていない",
+      "publishedAt": "2026/12/08",
+      "sourcePublishedAt": "2026-12-08T02:38:05+09:00",
+      "sourcePublishedAtPrecision": "timestamp",
+      "publicationDateNote": "OpenAI Statusの解決更新2026-12-07T17:38:05Zを日本時間へ換算",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "verifiedAt": "2026-12-08T07:09:36+09:00",
+      "source": {
+        "label": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+      }
+    },
+    {
+      "id": "openai-chatgpt-conversation-errors-resolved-20261208",
+      "eventKey": "openai-chatgpt-conversation-elevated-errors-resolved-2026-12-08",
+      "category": "AI",
+      "topics": [
+        "ChatGPT",
+        "Conversations",
+        "Service incident"
+      ],
+      "score": 80,
+      "scoreBreakdown": {
+        "userImpact": 34,
+        "novelty": 17,
+        "technicalImportance": 12,
+        "specificityAvailability": 13,
+        "industryImpact": 4
+      },
+      "title": "ChatGPT会話のエラー増加が復旧",
+      "summary": "OpenAIはChatGPTの会話機能でエラー率が上昇した障害について、緩和策を適用して監視後、12月8日2時33分（日本時間）に全影響サービスの正常化を確認した。影響コンポーネントはChatGPTのConversationsとして記録されている",
+      "publishedAt": "2026/12/08",
+      "sourcePublishedAt": "2026-12-08T02:33:52+09:00",
+      "sourcePublishedAtPrecision": "timestamp",
+      "publicationDateNote": "OpenAI Statusの解決更新2026-12-07T17:33:52Zを日本時間へ換算",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "verifiedAt": "2026-12-08T07:09:36+09:00",
+      "source": {
+        "label": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+      }
+    },
+    {
+      "id": "anthropic-sonnet-46-selector-removal-20261208",
+      "eventKey": "anthropic-sonnet-4-6-chat-selector-removal-2026-12-08",
+      "category": "AI",
+      "topics": [
+        "Claude",
+        "Sonnet 4.6",
+        "Sonnet 5.5",
+        "Model availability",
+        "Claude Code"
+      ],
+      "score": 85,
+      "scoreBreakdown": {
+        "userImpact": 34,
+        "novelty": 18,
+        "technicalImportance": 17,
+        "specificityAvailability": 13,
+        "industryImpact": 3
+      },
+      "title": "Claude、Free・Pro・Max・UltraでSonnet 4.6を選択肢から削除",
+      "summary": "Anthropicは12月8日からClaudeチャットとCoworkのFree、Pro、Max、UltraでSonnet 4.6をモデル選択肢から削除した。既存会話は継続時にSonnet 5.5または既定モデルへ移行し始める。Claude CodeのPro、Max、Ultraでは12月17日に削除予定。Team、Enterprise、APIは対象外",
+      "publishedAt": "2026/12/08",
+      "sourcePublishedAt": "2026-12-08",
+      "sourcePublishedAtPrecision": "official-effective-date",
+      "publicationDateNote": "Claude Help Center本文にチャットの適用開始日を明記",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "verifiedAt": "2026-12-08T07:09:36+09:00",
+      "source": {
+        "label": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list"
+      }
+    },
+    {
+      "id": "aaos-security-bulletin-december-2026-20261208",
+      "eventKey": "aaos-security-bulletin-2026-12-local-privilege-escalation",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "AAOS",
+        "Vehicle cybersecurity",
+        "Security patch",
+        "Privilege escalation"
+      ],
+      "score": 88,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 23,
+        "scale": 17,
+        "specificity": 14,
+        "novelty": 10
+      },
+      "title": "AAOS 12月セキュリティ告知、高深刻度の権限昇格脆弱性を修正",
+      "summary": "GoogleはAndroid Automotive OSの2026年12月セキュリティ告知を公開。System領域の高深刻度脆弱性は、追加の実行権限を必要とせずユーザー操作なしでローカル権限昇格につながり得る。2026-12-05以降のセキュリティパッチレベルで当月の修正を含む",
+      "publishedAt": "2026/12/07",
+      "sourcePublishedAt": "2026-12-07",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Android Security Bulletin一覧の公式公開日を確認",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "verifiedAt": "2026-12-08T07:09:36+09:00",
+      "source": {
+        "label": "Android Open Source Project",
+        "url": "https://source.android.com/docs/security/bulletin/aaos/2026/2026-12-01"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "panasonic-automotive-iso21434-certification-20261208",
+      "eventKey": "panasonic-automotive-iso-sae-21434-lifecycle-certification-2026-12-07",
+      "category": "SDV",
+      "topics": [
+        "SDV",
+        "ISO/SAE 21434",
+        "Vehicle cybersecurity",
+        "UN R155"
+      ],
+      "score": 49,
+      "scoreBreakdown": {
+        "sdvDirectness": 13,
+        "practicalImpact": 12,
+        "scale": 10,
+        "specificity": 9,
+        "novelty": 5
+      },
+      "title": "Panasonic Automotive、ISO/SAE 21434の第三者認証を取得",
+      "summary": "Panasonic Automotive Systemsは、企画・開発から運用、保守、廃棄まで製品ライフサイクル全体のサイバーセキュリティ工程について、TÜV SÜDからISO/SAE 21434:2021認証を取得したと発表。認証日は10月20日で、公式発表は12月7日",
+      "publishedAt": "2026/12/07",
+      "sourcePublishedAt": "2026-12-07",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "Panasonic公式リリースの公開日を確認",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "verifiedAt": "2026-12-08T07:09:36+09:00",
+      "source": {
+        "label": "Panasonic Newsroom Global",
+        "url": "https://news.panasonic.com/global/press/en261207-2"
+      }
+    },
+    {
+      "id": "nissan-new-skyline-preview-20261208",
+      "eventKey": "nissan-new-skyline-preview-event-announced-2026-12-07",
+      "category": "Nissan",
+      "topics": [
+        "Skyline",
+        "New model",
+        "Preview event"
+      ],
+      "score": 70,
+      "title": "日産、新型スカイラインを12月14日17時に先行披露へ",
+      "summary": "日産は公式SNSで、新型スカイラインの先行披露会を12月14日17時から生中継すると発表した。12月6日のNISMO Festivalでは擬装車を披露し、イヴァン・エスピノーサCEOが新型スカイラインであることを認めていた。仕様の正式公開前の予告段階",
+      "publishedAt": "2026/12/07",
+      "sourcePublishedAt": "2026-12-07T14:18:00+09:00",
+      "sourcePublishedAtPrecision": "report-timestamp",
+      "publicationDateNote": "日産公式SNS発表を埋め込んだCar Watch本文と公開時刻を確認",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "verifiedAt": "2026-12-08T07:09:36+09:00",
+      "source": {
+        "label": "Car Watch（日産公式SNS確認）",
+        "url": "https://car.watch.impress.co.jp/docs/news/2162498.html"
+      }
+    },
+    {
+      "id": "nissan-cdp-a-list-2026-20261208",
+      "eventKey": "nissan-cdp-climate-water-a-list-2026-12-07",
+      "category": "Nissan",
+      "topics": [
+        "CDP",
+        "Climate",
+        "Water security",
+        "Sustainability"
+      ],
+      "score": 45,
+      "title": "日産、CDPの気候変動・水セキュリティで3年連続Aリスト",
+      "summary": "日産はCDP2026で「気候変動」と「水セキュリティ」の両部門において3年連続でAリスト企業に認定された。気候変動では14年連続のリーダーシップレベル、水セキュリティでは8年連続のAリストとなる",
+      "publishedAt": "2026/12/07",
+      "sourcePublishedAt": "2026-12-07",
+      "sourcePublishedAtPrecision": "date",
+      "publicationDateNote": "日産公式ニュースルームの公開日を確認",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "verifiedAt": "2026-12-08T07:09:36+09:00",
+      "source": {
+        "label": "Nissan Global Newsroom",
+        "url": "https://global.nissannews.com/ja-JP/releases/261207-01-j"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "status": "update",
+      "summary": "ChatGPT会話障害の復旧とClaude Sonnet 4.6の選択肢変更を確認",
+      "checkedAt": "2026-12-08T07:09:36+09:00",
+      "alertCount": 2,
+      "referenceCount": 0
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "status": "update",
+      "summary": "公式経路とX経路を確認し、Codex Cloudのタスク開始・再開障害の復旧を確認",
+      "checkedAt": "2026-12-08T07:09:36+09:00",
+      "alertCount": 1,
+      "referenceCount": 0
+    },
+    {
+      "id": "sdv-nissan",
+      "name": "SDV",
+      "status": "update",
+      "summary": "6 funnelと追加Deep Scanを完了し、AAOSセキュリティ告知とISO/SAE 21434認証を確認",
+      "checkedAt": "2026-12-08T07:09:36+09:00",
+      "alertCount": 1,
+      "referenceCount": 1
+    },
+    {
+      "id": "residency",
+      "name": "主要国永住条件",
+      "status": "clear",
+      "summary": "カナダ、英国、ニュージーランド、豪州、ドイツ、米国、シンガポールの公式情報を確認し、掲載対象の新規変更なし",
+      "checkedAt": "2026-12-08T07:09:36+09:00",
+      "alertCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "nissan",
+      "name": "日産",
+      "status": "update",
+      "summary": "公式各地域ニュースと信頼できる報道を確認し、新型スカイライン予告とCDP Aリスト認定を確認",
+      "checkedAt": "2026-12-08T07:09:36+09:00",
+      "alertCount": 0,
+      "referenceCount": 2
+    }
+  ]
+}
