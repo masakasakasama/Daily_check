@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-08T07:09:36+09:00",
+  "completedAt": "2026-12-08T07:09:36+09:00",
+  "windowStart": "2026-12-05T07:07:13+09:00",
+  "publicationWindowStart": "2026-12-07T07:07:13+09:00",
+  "publicationWindowEnd": "2026-12-08T07:04:23+09:00",
+  "collectionComplete": true,
+  "candidateCount": 12,
+  "deepScanPerformed": true,
+  "deepScanReason": "前2日の日別SDV掲載が0件だったため、監査の保守性を優先して追加実行",
+  "deepScanQueries": [
+    {
+      "query": "Deep Scan Nissan Honda vehicle OS zonal OTA December 7 2026",
+      "sourceUrl": "https://global.honda/en/newsroom/news/2026/c260831beng.html",
+      "sourceFamily": "Deep OEM",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan BMW Mercedes Volkswagen software defined vehicle December 7 2026",
+      "sourceUrl": "https://sdvsector.com/",
+      "sourceFamily": "Deep OEM Europe",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan Toyota Arene vehicle software December 7 2026",
+      "sourceUrl": "https://www.woven.toyota/en/news/arene-expands-to-sequoia-and-tundra/",
+      "sourceFamily": "Deep Toyota",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan software defined vehicle news December 7 2026 OEM",
+      "sourceUrl": "https://sdvsector.com/",
+      "sourceFamily": "Deep cross news",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan AUTOSAR COVESA SOAFEE Eclipse S-CORE release December 7 2026",
+      "sourceUrl": "https://eclipse-score.github.io/score/main/introduction/index.html",
+      "sourceFamily": "Deep platform",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan QNX hypervisor Alloy Kore December 7 2026",
+      "sourceUrl": "https://alloykore.com/",
+      "sourceFamily": "Deep QNX",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan AAOS SDV middleware security bulletin December 7 2026",
+      "sourceUrl": "https://source.android.com/docs/security/bulletin/aaos/2026/2026-12-01",
+      "sourceFamily": "Deep AAOS",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan vehicle API SDK middleware December 7 2026",
+      "sourceUrl": "https://yoriito.dev/",
+      "sourceFamily": "Deep API",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan virtual ECU SIL HIL CI CD December 7 2026 automotive",
+      "sourceUrl": "https://www.asam.net/program-7/practical-guidelines-for-virtual-ecu-integration-and-sil-workflow-alignment-with-oem-and-suppliers/",
+      "sourceFamily": "Deep validation",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan automotive cybersecurity OTA December 7 2026",
+      "sourceUrl": "https://news.panasonic.com/global/press/en261207-2",
+      "sourceFamily": "Deep security",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan central compute zonal Ethernet December 7 2026 automotive",
+      "sourceUrl": "https://www.nxp.com/applications/AUTOMOTIVE-ZONE-CONTROLLER",
+      "sourceFamily": "Deep compute",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    },
+    {
+      "query": "Deep Scan SDV development platform cross ecosystem December 7 2026",
+      "sourceUrl": "https://www.linuxfoundation.org/press/automotive-grade-linux-releases-open-source-sodev-reference-platform-for-software-defined-vehicles-and-welcomes-five-new-members",
+      "sourceFamily": "Deep ecosystem",
+      "rawHitCount": 1,
+      "retrievalStatus": "success"
+    }
+  ],
+  "anomaly": false,
+  "funnels": [
+    {
+      "name": "OEM",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "OEM vehicle OS E/E architecture central compute zonal controller OTA December 7 2026 official",
+          "sourceUrl": "https://www.denso.com/global/en/news/newsroom/2026/20261204-g01/",
+          "sourceFamily": "OEM official patrol",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:global.toyota/en/newsroom OR site:group.mercedes-benz.com OR site:bmwgroup.com vehicle software OTA December 7 2026",
+          "sourceUrl": "https://newsroom.bmwgroup.com/global/mini-expands-its-digital-experience-new-features-for-navigation-charging-comfort-and-entertainment-over-the-air/",
+          "sourceFamily": "OEM vehicle software search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:global.honda/en/newsroom software vehicle connected December 7 2026",
+          "sourceUrl": "https://global.honda/en/newsroom/",
+          "sourceFamily": "Honda official patrol",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "site:global.nissannews.com December 7 2026 Nissan SDV",
+          "sourceUrl": "https://global.nissannews.com/en/channels/news-releases",
+          "sourceFamily": "Nissan official patrol",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 4,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 0,
+      "lateAuditOnlyCount": 2,
+      "pendingCount": 0
+    },
+    {
+      "name": "Platform",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "AUTOSAR Adaptive SOAFEE Eclipse SDV COVESA official December 7 2026",
+          "sourceUrl": "https://www.autosar.org/",
+          "sourceFamily": "Platform ecosystem search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AAOS vehicle API SDK automotive middleware hypervisor December 7 2026 official",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv/sdv-system-architecture",
+          "sourceFamily": "AAOS official search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AUTOSAR COVESA SOAFEE Eclipse S-CORE release December 7 2026",
+          "sourceUrl": "https://eclipse-score.github.io/score/main/introduction/index.html",
+          "sourceFamily": "Open-source platform search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "QNX automotive hypervisor vehicle OS December 7 2026",
+          "sourceUrl": "https://qnx.software/en/press-release",
+          "sourceFamily": "QNX official patrol",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 4,
+      "candidateCount": 2,
+      "adoptedCount": 1,
+      "excludedCount": 0,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "Tier1Semi",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "automotive Tier1 central compute HPC zonal ECU December 7 2026",
+          "sourceUrl": "https://news.panasonic.com/global/press/en261207-2",
+          "sourceFamily": "Tier1 compute search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle semiconductor automotive Ethernet cockpit software December 7 2026 official",
+          "sourceUrl": "https://www.microchip.com/en-us/about/news-releases/products/microchip-introduces-advanced-scalable-self-managed-automotive-ethernet-switch-families",
+          "sourceFamily": "Semiconductor official search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "central compute zonal controller automotive Ethernet news December 7 2026",
+          "sourceUrl": "https://www.nxp.com/applications/AUTOMOTIVE-ZONE-CONTROLLER",
+          "sourceFamily": "Zonal architecture search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive middleware SDV Tier1 December 7 2026 Bosch Continental Aumovio",
+          "sourceUrl": "https://www.denso.com/global/en/news/",
+          "sourceFamily": "Tier1 middleware search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 4,
+      "candidateCount": 2,
+      "adoptedCount": 1,
+      "excludedCount": 0,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "CloudOS",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "virtual ECU SIL HIL automotive CI/CD December 7 2026 official",
+          "sourceUrl": "https://learn.microsoft.com/azure/architecture/industries/automotive/software-defined-vehicle-reference-architecture",
+          "sourceFamily": "Virtual ECU search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive cloud development platform vehicle software December 7 2026 AWS Microsoft official",
+          "sourceUrl": "https://aws.amazon.com/automotive/software-defined-vehicle/",
+          "sourceFamily": "Cloud platform official patrol",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "AAOS SDV virtual machine middleware December 7 2026",
+          "sourceUrl": "https://source.android.com/docs/automotive/sdv/sdv-system-architecture",
+          "sourceFamily": "Cloud OS search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive virtual ECU SIL HIL CI CD news December 7 2026",
+          "sourceUrl": "https://www.asam.net/program-7/practical-guidelines-for-virtual-ecu-integration-and-sil-workflow-alignment-with-oem-and-suppliers/",
+          "sourceFamily": "Toolchain cross search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 4,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    },
+    {
+      "name": "RegSecurity",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "UNECE R155 R156 ISO 21434 ISO 24089 December 7 2026 official",
+          "sourceUrl": "https://news.panasonic.com/global/press/en261207-2",
+          "sourceFamily": "Regulation official patrol",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle cybersecurity software update regulation connected vehicle December 7 2026",
+          "sourceUrl": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+          "sourceFamily": "Connected vehicle regulation search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive cybersecurity OTA software updates December 7 2026",
+          "sourceUrl": "https://source.android.com/docs/security/bulletin/aaos/2026/2026-12-01",
+          "sourceFamily": "Automotive security search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "ISO 24089 vehicle software update engineering December 7 2026",
+          "sourceUrl": "https://www.iso.org/standard/77796.html",
+          "sourceFamily": "ISO official patrol",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 4,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 1,
+      "lateAuditOnlyCount": 1,
+      "pendingCount": 0
+    },
+    {
+      "name": "Cross",
+      "retrievalStatus": "complete",
+      "queries": [
+        {
+          "query": "software-defined vehicle news December 7 2026 OEM Tier1 platform security",
+          "sourceUrl": "https://sdvsector.com/",
+          "sourceFamily": "Cross technology search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "vehicle OS middleware central compute zonal OTA December 7 2026",
+          "sourceUrl": "https://sdvsector.com/topic/software-platforms-and-os",
+          "sourceFamily": "Cross news search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "automotive SDV development platform virtual ECU December 7 2026",
+          "sourceUrl": "https://learn.microsoft.com/azure/architecture/industries/automotive/software-defined-vehicle-reference-architecture",
+          "sourceFamily": "Cross ecosystem search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        },
+        {
+          "query": "connected vehicle in-vehicle Ethernet cockpit software December 7 2026",
+          "sourceUrl": "https://sdvsector.com/topic/e-e-architecture",
+          "sourceFamily": "Cross OEM search",
+          "rawHitCount": 1,
+          "retrievalStatus": "success"
+        }
+      ],
+      "rawHitCount": 4,
+      "candidateCount": 2,
+      "adoptedCount": 0,
+      "excludedCount": 0,
+      "duplicateCount": 2,
+      "lateAuditOnlyCount": 0,
+      "pendingCount": 0
+    }
+  ],
+  "rawCandidates": [
+    {
+      "funnel": "OEM",
+      "eventKey": "denso-software-three-function-units-2026-12-04",
+      "primaryUrl": "https://www.denso.com/global/en/news/newsroom/2026/20261204-g01/",
+      "publishedAt": "2026-12-04",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "reason": "公式本文を確認したが前回成功境界より前の公開であり、DENSOのソフトウェア組織再編は監査専用",
+      "score": 54,
+      "scoreBreakdown": {
+        "sdvDirectness": 15,
+        "practicalImpact": 12,
+        "scale": 12,
+        "specificity": 9,
+        "novelty": 6
+      }
+    },
+    {
+      "funnel": "OEM",
+      "eventKey": "mini-software-update-11-2026-worldwide-rollout",
+      "primaryUrl": "https://newsroom.bmwgroup.com/global/mini-expands-its-digital-experience-new-features-for-navigation-charging-comfort-and-entertainment-over-the-air/",
+      "publishedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "reason": "世界展開開始日は12月7日だが公式発表自体は前回成功境界より前であり監査専用",
+      "score": 62,
+      "scoreBreakdown": {
+        "sdvDirectness": 20,
+        "practicalImpact": 17,
+        "scale": 12,
+        "specificity": 9,
+        "novelty": 4
+      }
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "aaos-security-bulletin-2026-12-local-privilege-escalation",
+      "primaryUrl": "https://source.android.com/docs/security/bulletin/aaos/2026/2026-12-01",
+      "publishedAt": "2026-12-07",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-important",
+      "reason": "公式本文でAAOS向け高深刻度脆弱性とパッチレベルを確認し、SDV基盤の実務影響が大きい",
+      "score": 88,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 23,
+        "scale": 17,
+        "specificity": 14,
+        "novelty": 10
+      }
+    },
+    {
+      "funnel": "Platform",
+      "eventKey": "eclipse-score-1-0-target-december-2026",
+      "primaryUrl": "https://eclipse-score.github.io/score/main/introduction/index.html",
+      "publishedAt": "2026-11-20",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "eclipse-score-1-0-target-december-2026",
+      "reason": "既存監査と同一のS-CORE 1.0目標情報で、新たな正式リリースは確認できない",
+      "score": 35,
+      "scoreBreakdown": {
+        "sdvDirectness": 16,
+        "practicalImpact": 6,
+        "scale": 5,
+        "specificity": 5,
+        "novelty": 3
+      }
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "panasonic-automotive-iso-sae-21434-lifecycle-certification-2026-12-07",
+      "primaryUrl": "https://news.panasonic.com/global/press/en261207-2",
+      "publishedAt": "2026-12-07",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "adopted-reference",
+      "reason": "公式本文でISO/SAE 21434の認証範囲と日付を確認。SDVサイバーセキュリティ工程に直接関係する",
+      "score": 49,
+      "scoreBreakdown": {
+        "sdvDirectness": 13,
+        "practicalImpact": 12,
+        "scale": 10,
+        "specificity": 9,
+        "novelty": 5
+      }
+    },
+    {
+      "funnel": "Tier1Semi",
+      "eventKey": "microchip-automotive-ethernet-switches-2026-11-17",
+      "primaryUrl": "https://www.microchip.com/en-us/about/news-releases/products/microchip-introduces-advanced-scalable-self-managed-automotive-ethernet-switch-families",
+      "publishedAt": "2026-11-17",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "microchip-automotive-ethernet-switches-2026-11-17",
+      "reason": "既存監査・掲載履歴にある同一製品発表",
+      "score": 36,
+      "scoreBreakdown": {
+        "sdvDirectness": 11,
+        "practicalImpact": 8,
+        "scale": 7,
+        "specificity": 6,
+        "novelty": 4
+      }
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "google-aaos-sdv-platform-2026-03",
+      "primaryUrl": "https://source.android.com/docs/automotive/sdv/sdv-system-architecture",
+      "publishedAt": "2026-03-24",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "google-aaos-sdv-platform-2026-03",
+      "reason": "既存監査に記録済みのAAOS SDVアーキテクチャ情報",
+      "score": 32,
+      "scoreBreakdown": {
+        "sdvDirectness": 15,
+        "practicalImpact": 5,
+        "scale": 5,
+        "specificity": 4,
+        "novelty": 3
+      }
+    },
+    {
+      "funnel": "CloudOS",
+      "eventKey": "microsoft-sdv-devops-reference-architecture",
+      "primaryUrl": "https://learn.microsoft.com/azure/architecture/industries/automotive/software-defined-vehicle-reference-architecture",
+      "publishedAt": "2026-02-01",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "microsoft-sdv-devops-reference-architecture",
+      "reason": "既存監査に記録済みの参照アーキテクチャで掲載窓内の新規変更なし",
+      "score": 33,
+      "scoreBreakdown": {
+        "sdvDirectness": 14,
+        "practicalImpact": 6,
+        "scale": 5,
+        "specificity": 5,
+        "novelty": 3
+      }
+    },
+    {
+      "funnel": "RegSecurity",
+      "eventKey": "china-new-technology-vehicle-conditional-admission-2026-12-04",
+      "primaryUrl": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+      "publishedAt": "2026-12-04T16:29:00+08:00",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "reason": "公式本文を確認したが前回成功境界より前の公開。新技術車両の附条件准入制度は監査専用",
+      "score": 60,
+      "scoreBreakdown": {
+        "sdvDirectness": 14,
+        "practicalImpact": 16,
+        "scale": 14,
+        "specificity": 10,
+        "novelty": 6
+      }
+    },
+    {
+      "funnel": "RegSecurity",
+      "eventKey": "iso-24089-software-update-engineering-2023",
+      "primaryUrl": "https://www.iso.org/standard/77796.html",
+      "publishedAt": "2023-01-01",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "iso-24089-software-update-engineering-2023",
+      "reason": "既存監査に記録済みの規格参照情報",
+      "score": 35,
+      "scoreBreakdown": {
+        "sdvDirectness": 12,
+        "practicalImpact": 7,
+        "scale": 7,
+        "specificity": 6,
+        "novelty": 3
+      }
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "denso-software-three-function-units-2026-12-04-cross",
+      "primaryUrl": "https://sdvsector.com/topic/software-platforms-and-os",
+      "publishedAt": "2026-12-07",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "denso-software-three-function-units-2026-12-04",
+      "reason": "SDV Sectorの記事は12月7日だが原典のDENSO公式発表と同一イベント",
+      "score": 36,
+      "scoreBreakdown": {
+        "sdvDirectness": 12,
+        "practicalImpact": 7,
+        "scale": 7,
+        "specificity": 6,
+        "novelty": 4
+      }
+    },
+    {
+      "funnel": "Cross",
+      "eventKey": "aaos-security-bulletin-2026-12-cross",
+      "primaryUrl": "https://source.android.com/docs/security/bulletin/aaos/2026/2026-12-01",
+      "publishedAt": "2026-12-07",
+      "firstSeenAt": "2026-12-08T07:09:36+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "verified": true,
+      "decision": "duplicate",
+      "duplicateOf": "aaos-security-bulletin-2026-12-local-privilege-escalation",
+      "reason": "RegSecurity・Platformで採用したAAOSセキュリティ告知と同一イベント",
+      "score": 88,
+      "scoreBreakdown": {
+        "sdvDirectness": 24,
+        "practicalImpact": 23,
+        "scale": 17,
+        "specificity": 14,
+        "novelty": 10
+      }
+    }
+  ]
+}
