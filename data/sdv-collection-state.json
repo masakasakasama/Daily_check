@@ -29,7 +29,24 @@
     }
   },
   "unresolvedWindows": [],
-  "pendingBatch": null,
+  "pendingBatch": {
+    "id": "daily-check-2026-12-08T07:04:23+09:00",
+    "date": "2026-12-08",
+    "stagedAt": "2026-12-08T07:09:36+09:00",
+    "status": "staged",
+    "windowStart": "2026-12-05T07:07:13+09:00",
+    "publicationWindowStart": "2026-12-07T07:07:13+09:00",
+    "publicationWindowEnd": "2026-12-08T07:04:23+09:00",
+    "targets": [
+      "data/days/2026-12-08.json",
+      "data/audits/2026-12-08-monitors.json",
+      "data/audits/2026-12-08-sdv.json",
+      "data/audits/2026-12-08-nissan.json",
+      "data/weeks/2026-12-08.json",
+      "data/daily-checks.json",
+      "data/index.json"
+    ]
+  },
   "lastAudit": "data/audits/2026-12-07-sdv.json",
   "nextWindowRule": "per-funnel lastSuccessfulAt minus 48 hours",
   "weeklyBackfill": "last 7 days",
