@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-08T07:09:36+09:00",
+  "collectionComplete": true,
+  "scope": "日産独自の新車、技術、リコール、生産、経営、人事、販売など。SDV関連性は必須ではない。",
+  "sourcesChecked": [
+    "https://global.nissannews.com/en/channels/news-releases",
+    "https://global.nissannews.com/ja-JP/channels/news",
+    "https://usa.nissannews.com/en-US/",
+    "https://europe.nissannews.com/en-GB/"
+  ],
+  "searches": [
+    {
+      "query": "site:global.nissannews.com/en/releases December 7 2026 Nissan",
+      "recordedAt": "2026-12-08T07:09:36+09:00"
+    },
+    {
+      "query": "site:global.nissannews.com/ja-JP/releases 2026/12/07 日産",
+      "recordedAt": "2026-12-08T07:09:36+09:00"
+    },
+    {
+      "query": "site:usa.nissannews.com OR site:europe.nissannews.com Nissan December 7 2026",
+      "recordedAt": "2026-12-08T07:09:36+09:00"
+    },
+    {
+      "query": "Nissan new vehicle technology recall production management sales December 7 2026",
+      "recordedAt": "2026-12-08T07:09:36+09:00"
+    },
+    {
+      "query": "日産 新車 技術 リコール 生産 経営 人事 販売 2026年12月7日",
+      "recordedAt": "2026-12-08T07:09:36+09:00"
+    }
+  ],
+  "candidates": [
+    {
+      "eventKey": "nissan-new-skyline-preview-event-announced-2026-12-07",
+      "sourceUrl": "https://car.watch.impress.co.jp/docs/news/2162498.html",
+      "publishedAt": "2026-12-07T14:18:00+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "decision": "adopted-reference",
+      "reason": "本文と埋め込み公式SNSで日時・対象を確認し、既出の年度内発表予告とは異なる具体的な先行披露日時として採用"
+    },
+    {
+      "eventKey": "nissan-cdp-climate-water-a-list-2026-12-07",
+      "sourceUrl": "https://global.nissannews.com/ja-JP/releases/261207-01-j",
+      "publishedAt": "2026-12-07",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "decision": "adopted-reference",
+      "reason": "日産公式本文で2026年評価、連続年数、対象2部門を確認"
+    },
+    {
+      "eventKey": "nissan-new-skyline-nismo-festival-camouflage-2026-12-06",
+      "sourceUrl": "https://car.watch.impress.co.jp/docs/news/2162306.html",
+      "publishedAt": "2026-12-06T18:12:00+09:00",
+      "observedAt": "2026-12-08T07:09:36+09:00",
+      "bodyVerified": true,
+      "discoveredLate": true,
+      "decision": "late-audit-only",
+      "reason": "前日公開の擬装車披露は監査専用。12月7日の具体的な披露会告知と重複掲載しない"
+    }
+  ]
+}
